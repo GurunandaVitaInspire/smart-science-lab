@@ -34,6 +34,8 @@ export interface SushiConveyorMenuProps extends React.ComponentProps<"section"> 
   items: ConveyorDish[];
   eyebrow?: string;
   heading?: string;
+  /** Small credit line shown right under the heading. */
+  byline?: string;
   /** Shown under the belt while no plate is picked out. */
   caption?: string;
   /** Call to action rendered under the caption. */
@@ -228,6 +230,7 @@ export function SushiConveyorMenu({
   items,
   eyebrow,
   heading,
+  byline,
   caption,
   action,
   speed = 26,
@@ -730,10 +733,11 @@ export function SushiConveyorMenu({
   const g = geo;
   const control = "inline-flex size-8 items-center justify-center rounded-full border border-border bg-card text-muted-foreground shadow-sm outline-none transition-colors hover:text-foreground focus-visible:ring-2 focus-visible:ring-ring motion-reduce:transition-none";
 
-  const header = (eyebrow || heading || tiers.length > 0) && (
+  const header = (eyebrow || heading || byline || tiers.length > 0) && (
     <div className={wide ? "flex flex-col items-start gap-4 text-left" : "flex flex-col items-center gap-2 px-2 text-center"}>
       {eyebrow && <p className="text-[11px] font-medium uppercase tracking-[0.28em] text-muted-foreground">{eyebrow}</p>}
       {heading && <h2 className={`text-balance font-medium tracking-tight ${wide ? "text-4xl leading-[1.1] xl:text-[2.75rem]" : "text-2xl md:text-3xl"}`}>{heading}</h2>}
+      {byline && <p data-byline className="-mt-1 text-sm font-medium text-muted-foreground">{byline}</p>}
       {tiers.length > 0 && (
         <ul aria-hidden="true" data-legend className={`mt-1 flex flex-wrap items-center gap-x-3.5 gap-y-1.5 text-[11px] tabular-nums text-muted-foreground ${wide ? "justify-start" : "justify-center"} ${narrow ? "max-w-[15rem]" : ""}`}>
           {tiers.map((entry) => (

@@ -1,5 +1,7 @@
 # Smart Science Lab · Atoms & Molecules (Class IX)
 
+**V.V. Ramana Murthy, M.Sc, B.Ed. · ZPHS, Gurajanapalli**
+
 3D chemistry games for digital boards and phones. There are 5 games and 100 questions, taken from *AtomsMolecules-List-of-Questions.pdf*, plus a 3D Element Lab for elements 1 to 30.
 
 | Game | What the child does | Count |
@@ -95,7 +97,7 @@ npm run build      # production files in dist/
 Or from this folder with the CLI: `npx vercel` (preview) and then `npx vercel --prod`.
 
 ## Home page
-The home page is a conveyor belt (the `SushiConveyorMenu` component from 21st.dev, in `src/components/ui/sushi-conveyor-menu.tsx`, unchanged). Each game is a plate going round. The plate pictures are drawn at start-up from the game's own 3D model on a ceramic dish (`src/three/plates.js`), so no image files are needed. The plate ring colour shows difficulty: Explore, Warm-up, Practice, Tricky, Challenge. Hover stops the belt, a flick spins it, and clicking a plate opens it. **Play** then asks for a quick round or the full game.
+The home page is a conveyor belt (the `SushiConveyorMenu` component from 21st.dev, in `src/components/ui/sushi-conveyor-menu.tsx`; the only addition is a `byline` under the heading for the credit line). Each game is a plate going round. The plate pictures are drawn at start-up from the game's own 3D model on a ceramic dish (`src/three/plates.js`), so no image files are needed. The plate ring colour shows difficulty: Explore, Warm-up, Practice, Tricky, Challenge. Hover stops the belt, a flick spins it, and clicking a plate opens it. **Play** then asks for a quick round or the full game.
 
 The sun/moon button switches between dark and light themes, and the choice is remembered.
 

@@ -95,6 +95,7 @@ function homeScreen() {
   });
   const strings = {
     eyebrow: t('Class IX · Atoms & Molecules'), heading: t('Every chemistry game comes round on the belt.'),
+    byline: 'V.V. Ramana Murthy, M.Sc, B.Ed. · ZPHS, Gurajanapalli', // the creator's name, the same in every language
     caption: t('Hover to stop the belt, flick it to spin, pick a plate to play.'),
     start: t('Start with elements'), lab: t('Element Lab'),
     legend: { 1: t('Explore'), 2: t('Warm-up'), 3: t('Practice'), 4: t('Tricky'), 5: t('Challenge') },

@@ -17,6 +17,7 @@ export interface HomeGame {
 export interface HomeStrings {
   eyebrow: string;
   heading: string;
+  byline?: string;
   caption: string;
   start: string;
   lab: string;
@@ -52,6 +53,7 @@ function Home({ games, images, strings, onPlay, onPeek }: HomeProps) {
       legend={strings.legend}
       eyebrow={strings.eyebrow}
       heading={strings.heading}
+      byline={strings.byline}
       caption={strings.caption}
       autoplay
       interval={3400}

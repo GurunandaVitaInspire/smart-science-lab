@@ -19,7 +19,7 @@
 - Questions and options are shuffled every time. Each game offers a **Quick round (10)** or a **Full game**.
 - Stars per game: at least 90% right first time gives ★★★, 70% gives ★★, 40% gives ★. Best scores are saved in the browser.
 - Every 3D model follows the cursor or finger. Drag to spin it, tap to "poke" it, and scroll to zoom in the Lab.
-- Music and sound effects are generated in the browser, so there are no audio files and they work offline. The device voice also works offline. Each has an on/off button, and there is a full-screen button for the board.
+- Music and sound effects are generated in the browser, so they need no audio files and work offline. The English device voice also works offline. Telugu plays recorded clips, which are kept in the browser after they are first heard. Each has an on/off button, and there is a full-screen button for the board.
 - Direct links for teachers: `/#elements`, `/#latin`, `/#ions`, `/#cross`, `/#laws`, `/#lab`
 
 ## Two ways to play (Element Quiz, Ions, Laws & Masses)
@@ -34,17 +34,18 @@
 
 ## Telugu (తెలుగు)
 - The **EN / తె** button in the top bar switches every screen, question, explanation and lesson between English and Telugu. The choice is remembered.
-- Built-in Telugu text is in `src/i18n/te.json` (691 lines, keyed by the English text). It uses the AP SCERT Class IX terms (మూలకం, పరమాణు సంఖ్య, సంయోజకత, అయాను…). Chemical symbols and formulas stay as they are. **It was machine-written, so a Telugu-medium teacher should read through it.** Corrections go straight into that file.
+- Built-in Telugu text is in `src/i18n/te.json` (689 lines, keyed by the English text). It uses the AP SCERT Class IX terms (మూలకం, పరమాణు సంఖ్య, సంయోజకత, అయాను…). Chemical symbols and formulas stay as they are. **It was machine-written, so a Telugu-medium teacher should read through it.** Corrections go straight into that file.
 - Optionally, Settings → Bhashini → *Bhashini machine translation* swaps the built-in text for Bhashini translations (cached in the browser).
 
-## Voices: device, ElevenLabs, Bhashini
+## Voices: recorded, device, ElevenLabs, Bhashini
 | Engine | English | Telugu | Needs |
 |---|---|---|---|
+| Recorded voice (Auto) | – | ✓ (Telugu mixed with English) | nothing |
 | Device voice | ✓ | only if the device has a Telugu voice (most Windows PCs do not) | nothing |
 | ElevenLabs | ✓ | ✓ with `eleven_v3` / `eleven_v4` / `eleven_v4_turbo` models | API key |
 | Bhashini (MeitY) | – | ✓ | ULCA user ID + API key from bhashini.gov.in |
 
-**Auto** (the default) uses Bhashini, then ElevenLabs, then the device voice for Telugu, and ElevenLabs (if set up) or the device voice for English. Clips are cached in the browser so each line is downloaded once.
+**Auto** (the default) plays the recorded voice for Telugu, and uses ElevenLabs (if set up) or the device voice for English. Choosing another engine in Settings replaces the recordings with that voice. Clips are cached in the browser so each line is downloaded once.
 
 Keys can be entered in **Settings** (kept only in that browser), or set once on the server so students never see them:
 
@@ -56,6 +57,11 @@ BHASHINI_PIPELINE_ID=64392f96daac500b55c543cd   # optional
 ```
 
 Put them in Vercel (steps below), or in `.env.local` when running on your own computer. The serverless functions in `api/` (`eleven.js`, `bhashini.js`, `status.js`) call ElevenLabs and Bhashini, so the keys never reach the page.
+
+### Recorded Telugu clips
+- `public/voice/te/001.mp3` … `726.mp3`: one clip per line of `voice-script/telugu-voice-script.md`. The app joins clips while playing (question number + question + options…).
+- `src/i18n/te-voice.json` says which clips each spoken line uses. `voice-script/timestamps.csv` shows where each clip sits in the original recording.
+- To replace a line, record it again and save it over the mp3 with the same number. Then change `te1` in `src/speech.js` (for example to `te2`) so browsers that already saved the old clip fetch the new one.
 
 ### Adding the keys in Vercel (step by step)
 1. Get the keys:
@@ -117,7 +123,7 @@ src/
   home/            Home.tsx (games on the belt)
   data/            elements.js (1–30), questions.js (all 100 questions),
                    notes.js (why each answer choice is right or wrong), lessons.js (topic lessons, how to play)
-  i18n/            te.json (Telugu text)
+  i18n/            te.json (Telugu text), te-voice.json (which recorded clips each line plays)
   three/           engine.js, models.js, plates.js, textures.js
   games/           quiz.js (Games 1, 3, 5), latin.js, cross.js, lab.js, session.js
   index.css        Tailwind + shadcn theme (light and dark)

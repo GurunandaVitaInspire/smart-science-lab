@@ -1,0 +1,27 @@
+Element Quiz. ఒకటి నుంచి ముప్పై వరకు ఉన్న elements పేర్లు, symbols, atomic numbers ఇందులో నేర్చుకుంటావు.
+
+Latin Names. ప్రతి element ని దాని Latin పేరు, symbol దగ్గరికి drag చెయ్యాలి.
+
+Ions. పద్నాలుగు ions కి valency, పేరు, formula కనిపెట్టాలి.
+
+Criss-Cross. Valencies ని cross చేసి, brackets పెట్టి, cut down చేసి, formula తయారు చెయ్యాలి.
+
+Laws and Masses. Conservation of mass, constant proportions, Dalton చెప్పిన theory, atomicity, molecular mass, ఇవన్నీ ఇందులో ఉన్నాయి.
+
+Element Lab. ముప్పై elements ని 3D లో తిప్పి చూడు. నిజమైన element ఎలా ఉంటుందో, దాని atom ఎలా ఉంటుందో తెలుసుకో.
+
+ఎలా ఆడాలో విను. Element గురించి వచ్చిన ప్రశ్నని చదువు. సరైన జవాబుని tap చెయ్యి. Capital, small అక్షరాలని జాగ్రత్తగా చూడు. జవాబు చెప్పాక ఆ element atom ని 3D లో చూడొచ్చు.
+
+ఎలా ఆడాలో విను. ఒక Latin పేరుని దాని element దగ్గరికి drag చెయ్యి. లేదా ముందు పేరుని tap చేసి, తర్వాత box ని tap చెయ్యి. Board మొత్తం పూర్తి చేస్తే glitter stars గెలుస్తావు.
+
+ఎలా ఆడాలో విను. Ion కి valency, పేరు, లేదా formula కనిపెట్టు. ఎర్రగా మెరిస్తే అది positive ion, అంటే cation. నీలంగా మెరిస్తే అది negative ion, అంటే anion. 3D ion ని తిప్పి, దాని atoms ని చూడు.
+
+ఎలా ఆడాలో విను. ప్రతి valency number ని అవతలి ion దగ్గరికి drag చెయ్యి. ఒక group రెండు లేదా మూడు సార్లు వస్తే brackets పెట్టు. రెండు సంఖ్యలు ఒకటే అయితే cut down చెయ్యి. చివర్లో ఫార్ములా సిద్ధం button ని tap చేస్తే compound తయారవుతుంది.
+
+ఎలా ఆడాలో విను. Chemistry laws మీద వచ్చే ప్రశ్నలకి జవాబులు చెప్పు. కొన్ని ప్రశ్నలకి number keypad ఉంటుంది. Atomic masses అన్నీ 3D models మీద కనిపిస్తాయి.
+
+ఇప్పుడు ఆడుతూ నేర్చుకో, లేదా నీ జ్ఞానాన్ని పరీక్షించుకో, ఈ రెండిట్లో ఒక mode ని ఎంచుకో.
+
+ఆడుతూ నేర్చుకో. ప్రతి ప్రశ్న దగ్గర నీకు help దొరుకుతుంది. నువ్వు జవాబు చెప్పిన తర్వాత, ప్రతి option ని చదివి వివరిస్తాను.
+
+నీ జ్ఞానాన్ని పరీక్షించుకో. Hints ఏమీ ఉండవు, ప్రతి ప్రశ్నకి ఒక్క జవాబు మాత్రమే ఎంచుకోవాలి. Correct అయినా, wrong అయినా, చివర్లో అన్ని జవాబులని వివరిస్తాను.

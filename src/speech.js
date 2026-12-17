@@ -1,15 +1,19 @@
 // Speech for every line in the app, in English or Telugu.
+// Telugu plays recorded clips (public/voice/te, see voice-script/), English is spoken live.
 // Engines: the device's own voice, ElevenLabs (eleven_v3/v4 speak Telugu) or Bhashini.
 // Cloud clips are cached in the browser (Cache Storage), so a line costs credits only once.
 import { settings, hasEleven, hasBhashini, keyHeaders } from './settings.js';
 import { getLang } from './i18n.js';
+import TE_CLIPS from './i18n/te-voice.json'; // what is said → numbers of the recorded clips
 
 let enabled = true;
 export const setVoiceEnabled = on => { enabled = on; if (!on) stop(); };
 
 const listeners = new Set();
 export const onSpeakChange = fn => { listeners.add(fn); return () => listeners.delete(fn); };
-const emit = on => listeners.forEach(fn => fn(on));
+let speaking = false;
+export const isSpeaking = () => speaking;
+const emit = on => { speaking = on; listeners.forEach(fn => fn(on)); };
 
 let token = 0, player = null, warned = new Set();
 function warn(msg) {
@@ -20,13 +24,12 @@ function warn(msg) {
 
 /* ---------- which engine ---------- */
 const deviceVoices = () => (window.speechSynthesis ? speechSynthesis.getVoices() : []);
-export const hasDeviceVoice = lang => deviceVoices().some(v => v.lang?.toLowerCase().startsWith(lang));
 export function engineFor(lang) {
   const e = settings.engine;
   if (e === 'eleven') return hasEleven() ? 'eleven' : 'device';
   if (e === 'bhashini') return hasBhashini() ? 'bhashini' : 'device';
   if (e === 'device') return 'device';
-  // auto: Telugu → Bhashini, then ElevenLabs, then a Telugu device voice; English → ElevenLabs if set up
+  // auto: Telugu lines with no recording → Bhashini, then ElevenLabs, then a Telugu device voice; English → ElevenLabs if set up
   if (lang === 'te') return hasBhashini() ? 'bhashini' : hasEleven() ? 'eleven' : 'device';
   return hasEleven() ? 'eleven' : 'device';
 }
@@ -124,6 +127,22 @@ async function cloudClip(engine, text, lang) {
   });
 }
 
+/* ---------- recorded Telugu ---------- */
+/** The recorded clips for a line, or null when it has to be spoken live. */
+const recorded = (clips, lang) => (clips && lang === 'te' && settings.engine === 'auto' ? clips.flatMap(k => TE_CLIPS[k] || []) : null);
+// change "te1" when clips are re-recorded, so browsers fetch the new ones
+const clipBlob = n => cached(`te1/${n}`, async () => {
+  const r = await fetch(`/voice/te/${n}.mp3`);
+  if (!r.ok) throw new Error('API Recorded voice not found.');
+  return r.blob();
+});
+async function playClips(nums, my) {
+  const blobs = nums.map(clipBlob);
+  blobs.forEach(b => b.catch(() => {})); // a failure is reported when its turn comes
+  for (const b of blobs) if (!(await playBlob(await b, my))) return false;
+  return true;
+}
+
 /* ---------- playing ---------- */
 function playBlob(blob, my) {
   return new Promise(resolve => {
@@ -135,6 +154,7 @@ function playBlob(blob, my) {
     const done = ok => { URL.revokeObjectURL(url); if (player === a) player = null; resolve(ok); };
     a.onended = () => done(true);
     a.onerror = () => done(false);
+    a.onpause = () => { if (!a.ended) done(false); }; // stopped half way
     a.play().catch(() => done(false));
   });
 }
@@ -153,7 +173,7 @@ function deviceSay(text, lang, my) {
     const ss = window.speechSynthesis;
     const voice = pickVoice(lang);
     if (!ss || (lang !== 'en' && !voice)) {
-      if (lang === 'te') warn('This device has no Telugu voice. Add an ElevenLabs or Bhashini key in Settings to hear Telugu.');
+      if (lang === 'te') warn('This device has no Telugu voice. Choose Auto in Settings to hear the recorded Telugu voice.');
       return resolve(false);
     }
     // long text is cut into sentences (some browsers stop after ~15 s)
@@ -181,34 +201,18 @@ export function stop() {
 }
 
 /** Say one line (interrupts anything already playing). Resolves true when it was heard to the end. */
-export async function say(text, { lang = getLang(), onend } = {}) {
+export async function say(text, { lang = getLang(), onend, clips } = {}) {
   stop();
-  const my = token;
-  if (!enabled || !text) { onend?.(); return false; }
-  const words = speakable(text, lang);
-  const engine = engineFor(lang);
-  emit(true);
-  let ok = false;
-  try {
-    if (engine === 'device') ok = await deviceSay(words, lang, my);
-    else {
-      const blob = await cloudClip(engine, words, lang);
-      ok = await playBlob(blob, my);
-    }
-  } catch (e) {
-    warn((e?.message || 'Voice service failed').replace(/^API /, '') + ' Using the device voice instead.');
-    if (my === token) ok = await deviceSay(words, lang, my);
-  }
-  if (my === token) emit(false);
+  const ok = await sayKeep({ text, clips }, lang, token);
   onend?.();
   return ok;
 }
 
-/** Say several lines one after another; onitem(i) fires as each starts. Returns false if interrupted. */
+/** Say several lines ({ text, clips }) one after another; onitem(i) fires as each starts. Returns false if interrupted. */
 export async function sequence(lines, { onitem, lang = getLang() } = {}) {
   stop();
   const my = token;
-  prefetch(lines, lang);
+  prefetch(lines, lang, my);
   for (let i = 0; i < lines.length; i++) {
     if (my !== token) return false;
     onitem?.(i);
@@ -218,27 +222,32 @@ export async function sequence(lines, { onitem, lang = getLang() } = {}) {
   }
   return true;
 }
-async function sayKeep(text, lang, my) {
+async function sayKeep({ text, clips }, lang, my) {
   if (!enabled || !text) return false;
-  const words = speakable(text, lang), engine = engineFor(lang);
+  const words = speakable(text, lang), engine = engineFor(lang), nums = recorded(clips, lang);
   emit(true);
   let ok = false;
   try {
-    if (engine === 'device') ok = await deviceSay(words, lang, my);
+    if (nums) ok = await playClips(nums, my);
+    else if (engine === 'device') ok = await deviceSay(words, lang, my);
     else ok = await playBlob(await cloudClip(engine, words, lang), my);
   } catch (e) {
     warn((e?.message || 'Voice service failed').replace(/^API /, '') + ' Using the device voice instead.');
-    ok = await deviceSay(words, lang, my);
+    if (my === token) ok = await deviceSay(words, lang, my);
   }
   if (my === token) emit(false);
   return ok;
 }
 
-/** Fetch cloud clips ahead of time so the next lines start without a pause. */
-export function prefetch(lines, lang = getLang()) {
+/** Fetch clips ahead of time so the next lines start without a pause. */
+function prefetch(lines, lang, my) {
   const engine = engineFor(lang);
-  if (engine === 'device' || !enabled) return;
-  (async () => { for (const l of lines) { try { await cloudClip(engine, speakable(l, lang), lang); } catch { return; } } })();
+  if (!enabled) return;
+  (async () => {
+    for (const { text, clips } of lines) {
+      const nums = recorded(clips, lang);
+      if (my !== token || (!nums && engine === 'device')) return;
+      try { await (nums ? Promise.all(nums.map(clipBlob)) : cloudClip(engine, speakable(text, lang), lang)); } catch { return; }
+    }
+  })();
 }
-
-export const isEnabled = () => enabled;

@@ -242,9 +242,9 @@ class AudioEngine {
   }
 
   /* ---------- voice (spoken through the speech service, in the chosen language) ---------- */
-  say(text, { onend } = {}) {
+  say(text, { onend, clips } = {}) {
     if (!this.voiceOn) { onend?.(); return false; }
-    speech.say(t(text), { onend });
+    speech.say(t(text), { onend, clips });
     return true;
   }
   hush() { speech.stop(); }

@@ -78,7 +78,7 @@ export function mountLab(body) {
       `${t(c.label)}, ${t(e.state)}.`,
       view === 'atom' ? t('It has {p} protons, {n} neutrons and {e} electrons, in shells {s}.', { p: e.z, n: e.neutrons, e: e.z, s: e.shells.join(', ') }) : '',
       t(e.fact),
-    ].filter(Boolean).join(' '));
+    ].filter(Boolean).join(' '), { clips: [`lab:${e.z}`, ...(view === 'atom' ? [`atom:${e.z}`] : [])] });
   }
 
   table.addEventListener('click', e => {

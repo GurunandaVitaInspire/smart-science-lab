@@ -1,0 +1,1451 @@
+Smart Science Lab కి welcome! Belt మీద నుంచి నీకు నచ్చిన game ని ఎంచుకో.
+
+హాయ్, నేను రవి! నేను నీ lab buddy ని. ఈ రోజు మనం games ఆడుతూ Atoms and Molecules నేర్చుకుందాం. రా, నీకు అన్నీ చూపిస్తాను!
+
+ఇది game belt. దీని మీద ఉన్న ప్రతి plate ఒక game. Belt ని ఆపాలంటే దాని మీద mouse ఉంచు, తిప్పాలంటే పక్కకి జరుపు, game ని open చెయ్యాలంటే plate ని tap చెయ్యి.
+
+ఇవి ring colours. Plate చుట్టూ ఉన్న ring colour చూస్తే, ఆ game ఎంత కష్టమో నీకు తెలుస్తుంది. Easy నుంచి challenge వరకు అన్నీ ఉన్నాయి.
+
+ఇక్కడ ఐదు games ఉన్నాయి. Element Quiz, Latin Names, Ions, Criss-Cross, ఇంకా Laws and Masses. ప్రతి game లో నువ్వు గెలిచిన stars ఇక్కడే కనిపిస్తాయి.
+
+ఇది Element Lab. దీన్ని open చేస్తే, ముప్పై elements ని 3D లో తిప్పి చూడొచ్చు. అవి నిజంగా ఎలా ఉంటాయో, వాటి atoms లోపల ఎలా ఉంటాయో తెలుసుకోవచ్చు.
+
+ఆడటానికి రెండు పద్ధతులు ఉన్నాయి. ఆడుతూ నేర్చుకో అనే mode లో, ప్రతి జవాబుని అప్పటికప్పుడే వివరిస్తాను. నీ జ్ఞానాన్ని పరీక్షించుకో అనే mode లో, ముందు నువ్వే జవాబులు చెప్పాలి, చివర్లో అన్నీ వివరిస్తాను.
+
+ఇవి నీ controls. ఇక్కడ English, తెలుగు మధ్య మార్చుకోవచ్చు. Light, dark కూడా మార్చుకోవచ్చు. Music, sounds, నా voice, వీటిని on లేదా off చెయ్యొచ్చు. Voice settings కావాలంటే gear button ని నొక్కు.
+
+ఇక ఆడదాం! మూలకాలతో మొదలుపెట్టు అనే button ని tap చెయ్యి, లేదా belt మీద నీకు నచ్చిన plate ని ఎంచుకో. నేను మళ్ళీ కావాలంటే, గైడ్ button నొక్కి పిలువు.
+
+బాగా enjoy చెయ్యి, చిన్న scientist!
+
+హలో! నేను రవి, నీ lab buddy ని. రా, మనం కలిసి chemistry నేర్చుకుందాం.
+
+Element Quiz. ఒకటి నుంచి ముప్పై వరకు ఉన్న elements పేర్లు, symbols, atomic numbers ఇందులో నేర్చుకుంటావు.
+
+Latin Names. ప్రతి element ని దాని Latin పేరు, symbol దగ్గరికి drag చెయ్యాలి.
+
+Ions. పద్నాలుగు ions కి valency, పేరు, formula కనిపెట్టాలి.
+
+Criss-Cross. Valencies ని cross చేసి, brackets పెట్టి, cut down చేసి, formula తయారు చెయ్యాలి.
+
+Laws and Masses. Conservation of mass, constant proportions, Dalton చెప్పిన theory, atomicity, molecular mass, ఇవన్నీ ఇందులో ఉన్నాయి.
+
+Element Lab. ముప్పై elements ని 3D లో తిప్పి చూడు. నిజమైన element ఎలా ఉంటుందో, దాని atom ఎలా ఉంటుందో తెలుసుకో.
+
+ఎలా ఆడాలో విను. Element గురించి వచ్చిన ప్రశ్నని చదువు. సరైన జవాబుని tap చెయ్యి. Capital, small అక్షరాలని జాగ్రత్తగా చూడు. జవాబు చెప్పాక ఆ element atom ని 3D లో చూడొచ్చు.
+
+ఎలా ఆడాలో విను. ఒక Latin పేరుని దాని element దగ్గరికి drag చెయ్యి. లేదా ముందు పేరుని tap చేసి, తర్వాత box ని tap చెయ్యి. Board మొత్తం పూర్తి చేస్తే glitter stars గెలుస్తావు.
+
+ఎలా ఆడాలో విను. Ion కి valency, పేరు, లేదా formula కనిపెట్టు. ఎర్రగా మెరిస్తే అది positive ion, అంటే cation. నీలంగా మెరిస్తే అది negative ion, అంటే anion. 3D ion ని తిప్పి, దాని atoms ని చూడు.
+
+ఎలా ఆడాలో విను. ప్రతి valency number ని అవతలి ion దగ్గరికి drag చెయ్యి. ఒక group రెండు లేదా మూడు సార్లు వస్తే brackets పెట్టు. రెండు సంఖ్యలు ఒకటే అయితే cut down చెయ్యి. చివర్లో ఫార్ములా సిద్ధం button ని tap చేస్తే compound తయారవుతుంది.
+
+ఎలా ఆడాలో విను. Chemistry laws మీద వచ్చే ప్రశ్నలకి జవాబులు చెప్పు. కొన్ని ప్రశ్నలకి number keypad ఉంటుంది. Atomic masses అన్నీ 3D models మీద కనిపిస్తాయి.
+
+ఇప్పుడు ఆడుతూ నేర్చుకో, లేదా నీ జ్ఞానాన్ని పరీక్షించుకో, ఈ రెండిట్లో ఒక mode ని ఎంచుకో.
+
+ఆడుతూ నేర్చుకో. ప్రతి ప్రశ్న దగ్గర నీకు help దొరుకుతుంది. నువ్వు జవాబు చెప్పిన తర్వాత, ప్రతి option ని చదివి వివరిస్తాను.
+
+నీ జ్ఞానాన్ని పరీక్షించుకో. Hints ఏమీ ఉండవు, ప్రతి ప్రశ్నకి ఒక్క జవాబు మాత్రమే ఎంచుకోవాలి. Correct అయినా, wrong అయినా, చివర్లో అన్ని జవాబులని వివరిస్తాను.
+
+Element అంటే ఏమిటి? Element అంటే తెలుగులో మూలకం. ఒకే రకమైన atoms తో తయారైన pure substance ని element అంటారు. Hydrogen, oxygen, iron, gold, ఇవన్నీ elements. Scientists కి మొత్తం నూట పద్దెనిమిది elements తెలుసు. ఈ game లో నువ్వు మొదటి ముప్పై elements నేర్చుకుంటావు.
+
+Atomic number, అంటే పరమాణు సంఖ్య. ప్రతి atom మధ్యలో nucleus ఉంటుంది, దానిలో protons ఉంటాయి. ఎన్ని protons ఉన్నాయో, అదే దాని atomic number. Hydrogen లో ఒక proton ఉంది, కాబట్టి దాని atomic number one. Carbon లో ఆరు protons ఉన్నాయి, కాబట్టి దాని atomic number six.
+
+Atomic number వేరు, atomic mass వేరు. ఈ రెండింటినీ కలిపేసి confuse అవ్వకు. Carbon atomic number six, కానీ దాని atomic mass twelve. ఎందుకంటే mass లో neutrons ని కూడా లెక్కపెడతారు. ఈ game లో చాలా trick జవాబులు నిజానికి atomic masses, కాబట్టి జాగ్రత్త!
+
+Symbols, అంటే సంకేతాలు. ప్రతి element కి ఒకటి లేదా రెండు అక్షరాలతో చిన్న symbol ఉంటుంది. మొదటి అక్షరం ఎప్పుడూ capital లోనే ఉంటుంది. రెండో అక్షరం ఎప్పుడూ small లోనే ఉంటుంది. ఉదాహరణకి, Sodium symbol capital N, small A. రెండూ capital గా రాసినా తప్పే, రెండూ small గా రాసినా తప్పే.
+
+ఒకేలా కనిపించే symbols. ఇక్కడ జాగ్రత్తగా ఉండు! Capital C, small O అంటే cobalt. కానీ C, O రెండూ capital అయితే అది carbon monoxide, అంటే carbon, oxygen కలిసిన compound. Capital M, small G అంటే magnesium. Capital M, small N అంటే manganese. ఒక్క చిన్న అక్షరం మారితే చాలు, element మొత్తం మారిపోతుంది!
+
+ఇక ఆడదాం! ప్రతి ప్రశ్నని చదువు, నిజమైన element ని 3D లో చూడు, తర్వాత జవాబుని ఎంచుకో. నువ్వు జవాబు చెప్పాక, ఆ element atom కనిపిస్తుంది. దానిలో ఉన్న protons, neutrons, electrons అన్నీ చూడొచ్చు.
+
+కొన్ని symbols ఎందుకు వింతగా ఉంటాయి? చాలా symbols వాటి English పేరు నుంచే వస్తాయి, oxygen కి O లాగా. కానీ కొన్ని symbols పాత Latin పేర్ల నుంచి వచ్చాయి. అందుకే sodium symbol N A అని, iron symbol F E అని ఉంటుంది.
+
+ఐదు Latin పేర్లు, మొదటి భాగం. Gold అంటే బంగారం, Latin లో Aurum, symbol A U. Silver అంటే వెండి, Latin లో Argentum, symbol A G. Iron అంటే ఇనుము, Latin లో Ferrum, symbol F E. Sodium ని Latin లో Natrium అంటారు, symbol N A. Potassium ని Latin లో Kalium అంటారు, symbol K.
+
+ఐదు Latin పేర్లు, రెండో భాగం. Copper అంటే రాగి, Latin లో Cuprum, symbol C U. Mercury అంటే పాదరసం, Latin లో Hydrargyrum, symbol H G. Lead అంటే సీసం, Latin లో Plumbum, symbol P B. Tin అంటే తగరం, Latin లో Stannum, symbol S N. Tungsten ని Latin లో Wolfram అంటారు, symbol W.
+
+గుర్తుపెట్టుకోవడానికి ఒక చిన్న trick. పూర్వం plumbers, lead pipes తో పని చేసేవాళ్ళు. Lead ని Latin లో Plumbum అంటారు, ఆ link గుర్తుపెట్టుకో. Ferrous అనే మాట కూడా Ferrum నుంచే వచ్చింది. ఇలాంటి links వెతుక్కుంటే, symbols చాలా easy గా గుర్తుంటాయి.
+
+ఇక ఆడదాం! ప్రతి Latin పేరుని దాని element దగ్గరికి drag చెయ్యి. లేదా ముందు పేరుని tap చేసి, తర్వాత box ని tap చెయ్యి. తప్పు box లో వేస్తే అది వెనక్కి వచ్చేస్తుంది, సరైన box మెరుస్తుంది.
+
+Ion అంటే ఏమిటి? Electric charge ఉన్న atom ని, లేదా atoms group ని ion అంటారు. తెలుగులో దీన్ని అయాను అంటాం. Atoms తమ electrons ని పోగొట్టుకున్నప్పుడు, లేదా కొత్త electrons ని తీసుకున్నప్పుడు ions గా మారతాయి.
+
+Cations, ఇంకా anions. ఒక atom electrons ని పోగొట్టుకుంటే, అది positive గా మారుతుంది. Positive ion ని cation అంటారు, N A plus, లేదా M G, two plus లాగా. ఒక atom electrons ని తీసుకుంటే, అది negative గా మారుతుంది. Negative ion ని anion అంటారు, C L minus, లేదా O, two minus లాగా.
+
+Valency, అంటే సంయోజకత. Ion మీద ఎంత charge ఉందో, అదే దాని valency. N A plus కి valency one. C A, two plus కి valency two. A L, three plus కి valency three. Valency చెప్పేటప్పుడు plus, minus చూడనవసరం లేదు, number ని మాత్రమే చూడాలి.
+
+Polyatomic ions. కొన్ని ions లో చాలా atoms ఒక group గా కలిసి ఉండి, ఒకే charge ని పంచుకుంటాయి. వాటినే polyatomic ions అంటారు. అవి ఏంటంటే, N H four, one plus, ammonium. O H minus, hydroxide. N O three, one minus, nitrate. S O four, two minus, sulphate. C O three, two minus, carbonate. P O four, three minus, phosphate.
+
+అందరూ పడిపోయే ఒక trap. N O three, one minus లో three అంటే, మూడు oxygen atoms ఉన్నాయని అర్థం. అది charge కాదు. దాని charge one minus, కాబట్టి nitrate valency one. ఎప్పుడూ charge నే చూడాలి, గుర్తుపెట్టుకో.
+
+పేరు చివర ఐడ్ అని వచ్చే ions. ఒకే non-metal atom తో వచ్చిన ion పేరు, చివర్లో ఐడ్ అని ముగుస్తుంది. Chlorine, chloride గా మారుతుంది. Oxygen, oxide గా మారుతుంది. Oxygen ఉన్న groups పేర్లు చాలాసార్లు ఏట్ అని ముగుస్తాయి, nitrate, sulphate లాగా.
+
+Formula ని ఎలా తయారు చెయ్యాలి? ఏ compound కి అయినా, మొత్తం మీద charge ఉండదు. కాబట్టి positive ions, negative ions రెండూ balance అవ్వాలి. ప్రతి ion ఎన్ని కావాలో, criss-cross method తో మనం తెలుసుకోవచ్చు.
+
+Step one, ions ని రాయడం. ముందు cation ని రాయి, తర్వాత anion ని రాయి. వాటి valency కూడా రాయి. Aluminium oxide ని చూద్దాం. A L, three plus కి valency three. O, two minus కి valency two.
+
+Step two, cross చెయ్యడం. ప్రతి valency ని అవతలి ion వైపు తీసుకెళ్ళి, దాని కింద రాయాలి. Aluminium దగ్గర ఉన్న three, oxygen కిందకి వెళ్తుంది. Oxygen దగ్గర ఉన్న two, aluminium కిందకి వెళ్తుంది. అప్పుడు మనకి A L two O three వస్తుంది.
+
+Step three, brackets. O H, లేదా S O four లాంటి group రెండు లేదా మూడు సార్లు వస్తే, దాన్ని brackets లో పెట్టాలి. ఉదాహరణకి, C A, bracket లో O H, two. Group ఒక్కసారి మాత్రమే వస్తే, brackets అవసరం లేదు.
+
+Step four, cut down చెయ్యడం, అంటే సూక్ష్మీకరించడం. రెండు సంఖ్యలు ఒకటే అయితే, వాటిని cut down చెయ్యాలి. Calcium oxide కి ముందు C A two O two వస్తుంది. Cut down చేశాక, అది C A O అవుతుంది. Number one ని మనం ఎప్పుడూ రాయము.
+
+ఇక ఆడదాం! ప్రతి valency number ని అవతలి వైపుకి drag చెయ్యి. అవసరమైతే brackets పెట్టు, లేదా cut down చెయ్యి. అంతా అయిపోయాక, ఫార్ములా సిద్ధం అనే button ని tap చెయ్యి.
+
+Law of conservation of mass, అంటే ద్రవ్యరాశి నిత్యత్వ నియమం. Chemical reaction లో mass కొత్తగా పుట్టదు, ఉన్నది నాశనం అవ్వదు అని Antoine Lavoisier నిరూపించారు. Products మొత్తం mass, reactants మొత్తం mass కి సమానంగా ఉంటుంది.
+
+Law of constant proportions, అంటే స్థిర అనుపాత నియమం. ఒక compound లో elements ఎప్పుడూ ఒకే mass ratio లో ఉంటాయని Joseph Proust నిరూపించారు. నీళ్ళలో hydrogen, oxygen ఎప్పుడూ one is to eight mass ratio లోనే ఉంటాయి. ఆ నీళ్ళు ఎక్కడి నుంచి వచ్చినా సరే.
+
+Dalton atomic theory. John Dalton ఏం చెప్పారంటే, ప్రతి పదార్థం atoms అనే చిన్న చిన్న particles తో తయారైంది. Reaction లో atoms ని కొత్తగా పుట్టించలేం, నాశనం చెయ్యలేం. ఒకే element లోని atoms అన్నీ ఒకేలా ఉంటాయి. Atoms చిన్న whole number ratio లో కలిసి compounds ని తయారు చేస్తాయి.
+
+Atomicity, అంటే పరమాణుకత. ఒక element molecule లో ఎన్ని atoms ఉన్నాయో, అదే దాని atomicity. Argon లో ఒకే ఒక్క atom ఉంటుంది, కాబట్టి అది monoatomic. Chlorine, C L two, diatomic. Ozone, O three, triatomic. Phosphorus, P four, tetra-atomic.
+
+Molecular mass, అంటే అణు ద్రవ్యరాశి. ఒక molecule లో ఉన్న అన్ని atoms mass ని కలిపితే, molecular mass వస్తుంది. నీళ్ళు, అంటే H two O. One plus one plus sixteen, మొత్తం eighteen U. Carbon dioxide, అంటే C O two. Twelve plus sixteen plus sixteen, మొత్తం forty-four U.
+
+ఇక ఆడదాం! ప్రశ్నలకి జవాబులు చెప్పు. కొన్నింటికి number keypad ఉంటుంది. అక్కడ number ని type చేసి, సరిచూడు అనే button ని నొక్కు. ప్రతి ప్రశ్నతో పాటు atomic masses కూడా కనిపిస్తాయి.
+
+Awesome! అదిరిపోయింది!
+
+Brilliant! భలే చెప్పావు!
+
+Super! చాలా బాగుంది!
+
+Excellent! శభాష్!
+
+అంతే! సరిగ్గా పట్టేశావు!
+
+Fantastic! అదరగొట్టావు!
+
+Great job! చాలా బాగా చేశావు!
+
+Wow, correct! కరెక్ట్‌గా చెప్పావు!
+
+Perfect! ఒక్క తప్పు కూడా లేదు!
+
+Superb! నీకు తిరుగే లేదు!
+
+ప్రశ్న నంబర్
+
+Option A.
+
+Option B.
+
+Option C.
+
+Option D.
+
+ఇప్పుడు ప్రతి జవాబుని ఒక్కొక్కటిగా చూద్దాం.
+
+ఇది correct.
+
+ఇది correct కాదు.
+
+అయ్యో, అది కాదు. సరైన జవాబు ఏంటంటే,
+
+దాన్ని tap చేసి నేర్చుకో.
+
+దాన్ని keypad మీద type చేసి, సరిచూడు button ని నొక్కు.
+
+నీ జవాబుని keypad మీద type చేసి, సరిచూడు button ని నొక్కు.
+
+ఇప్పుడు నీకు తెలిసిపోయింది!
+
+Zero.
+
+One.
+
+Two.
+
+Three.
+
+Four.
+
+Five.
+
+Six.
+
+Seven.
+
+Eight.
+
+Nine.
+
+Ten.
+
+Eleven.
+
+Twelve.
+
+Thirteen.
+
+Fourteen.
+
+Fifteen.
+
+Sixteen.
+
+Seventeen.
+
+Eighteen.
+
+Nineteen.
+
+Twenty.
+
+Twenty-one.
+
+Twenty-two.
+
+Twenty-three.
+
+Twenty-four.
+
+Twenty-five.
+
+Twenty-six.
+
+Twenty-seven.
+
+Twenty-eight.
+
+Twenty-nine.
+
+Thirty.
+
+Thirty-one.
+
+Eleven point three grams.
+
+Forty-four grams.
+
+Twenty-four grams.
+
+Eighteen U.
+
+Forty-four U.
+
+Seventeen U.
+
+Ninety-eight U.
+
+Fifty-eight point five U.
+
+Hydrogen.
+
+Helium.
+
+Lithium.
+
+Carbon.
+
+Nitrogen.
+
+Oxygen.
+
+Fluorine.
+
+Sodium.
+
+Silicon.
+
+Phosphorus.
+
+Sulphur.
+
+Chlorine.
+
+Potassium.
+
+Calcium.
+
+Scandium.
+
+Titanium.
+
+Vanadium.
+
+Chromium.
+
+Iron, అంటే ఇనుము.
+
+Cobalt.
+
+Copper, అంటే రాగి.
+
+Silver, అంటే వెండి.
+
+Gold, అంటే బంగారం.
+
+Mercury, అంటే పాదరసం.
+
+Lead, అంటే సీసం.
+
+Tin, అంటే తగరం.
+
+Tungsten.
+
+Capital H, small E.
+
+Capital H, capital E.
+
+Small H, small E.
+
+Capital H.
+
+Capital B.
+
+Small B.
+
+Capital B, small O.
+
+Capital B, small R.
+
+Capital N.
+
+Small N.
+
+Capital N, small I.
+
+Capital N, small E.
+
+Capital F.
+
+Small F.
+
+Capital F, small L.
+
+Capital F, small E.
+
+Capital N, small A.
+
+Capital N, capital A.
+
+Small N, capital A.
+
+Capital S, small O.
+
+Capital M, small G.
+
+Capital M, capital G.
+
+Capital M, small N.
+
+Small M, capital G.
+
+Capital C, small L.
+
+Capital C, capital L.
+
+Small C, small L.
+
+Capital C.
+
+Capital K.
+
+Small K.
+
+Capital P.
+
+Capital P, small O.
+
+Capital C, small A.
+
+Capital C, capital A.
+
+Small C, capital A.
+
+Capital T, small I.
+
+Capital T, capital I.
+
+Small T, small I.
+
+Capital T.
+
+Capital M, capital N.
+
+Capital M, small A.
+
+Capital C, small O.
+
+Capital C, capital O.
+
+Small C, small O.
+
+Capital C, small B.
+
+Capital Z, small N.
+
+Capital Z, capital N.
+
+Small Z, small N.
+
+Capital Z.
+
+Ammonium ion.
+
+Ammonia.
+
+Nitrate ion.
+
+Nitride ion.
+
+C A, two plus.
+
+C A plus.
+
+C A, two minus.
+
+C, two plus.
+
+Chloride ion.
+
+Chlorate ion.
+
+Chloro ion.
+
+O H minus.
+
+O H plus.
+
+H plus.
+
+O, two minus.
+
+Carbonate ion.
+
+Carbon dioxide.
+
+Carbide ion.
+
+Hydrogen carbonate ion.
+
+N O three, one minus.
+
+N O two, one minus.
+
+N O three, two minus.
+
+N, three minus.
+
+Cation, కాటయాను.
+
+Anion, ఆనయాను.
+
+Z N, two plus.
+
+Z N plus.
+
+Z N, three plus.
+
+Z N, two minus.
+
+Oxide ion.
+
+Ozone.
+
+Hydroxide ion.
+
+S O four, two minus.
+
+S O three, two minus.
+
+S, two minus.
+
+S O four, one minus.
+
+Phosphate ion.
+
+Phosphide ion.
+
+Phosphite ion.
+
+N H four, one plus.
+
+N A plus.
+
+C L minus.
+
+M G, two plus.
+
+N H three.
+
+N H four, one minus.
+
+C O three, two minus.
+
+A L, three plus.
+
+Antoine Lavoisier.
+
+Joseph Proust.
+
+John Dalton.
+
+Berzelius.
+
+One hundred fifty-two point three six grams.
+
+One hundred fifty-two point three six grams కంటే ఎక్కువ.
+
+One hundred fifty-two point three six grams కంటే తక్కువ.
+
+Zero grams.
+
+Avogadro.
+
+One is to eight.
+
+Two is to one.
+
+One is to sixteen.
+
+Eight is to one.
+
+True, నిజం.
+
+False, తప్పు.
+
+Monoatomic, ఏకపరమాణుక.
+
+Diatomic, ద్విపరమాణుక.
+
+Triatomic, త్రిపరమాణుక.
+
+Tetra-atomic, చతుఃపరమాణుక.
+
+Atomic number one ఉన్న element ఏది?
+
+Helium కి symbol ఏమిటి?
+
+Capital L, small I, ఈ symbol ఉన్న element కి atomic number ఎంత?
+
+Beryllium కి atomic number ఎంత?
+
+Boron కి symbol ఏమిటి?
+
+Capital C, ఈ symbol ఉన్న element కి atomic number ఎంత?
+
+Nitrogen కి symbol ఏమిటి?
+
+Atomic number eight ఉన్న element ఏది?
+
+Fluorine కి symbol ఏమిటి?
+
+Capital N, small E, ఈ symbol ఉన్న element కి atomic number ఎంత?
+
+Sodium కి symbol ఏమిటి?
+
+Magnesium కి symbol ఏమిటి?
+
+Aluminium కి atomic number ఎంత?
+
+Capital S, small I, ఇది ఏ element కి symbol?
+
+Phosphorus కి atomic number ఎంత?
+
+Atomic number sixteen ఉన్న element ఏది?
+
+Chlorine కి symbol ఏమిటి?
+
+Capital A, small R, ఈ symbol ఉన్న element కి atomic number ఎంత?
+
+Potassium కి symbol ఏమిటి?
+
+Calcium కి symbol ఏమిటి?
+
+Atomic number twenty-one ఉన్న element ఏది?
+
+Titanium కి symbol ఏమిటి?
+
+Capital V, ఇది ఏ element కి symbol?
+
+Chromium కి atomic number ఎంత?
+
+Manganese కి symbol ఏమిటి?
+
+Capital F, small E, ఇది ఏ element కి symbol?
+
+Cobalt కి symbol ఏమిటి?
+
+Capital N, small I, ఈ symbol ఉన్న element కి atomic number ఎంత?
+
+Capital C, small U, ఇది ఏ element కి symbol?
+
+Zinc కి symbol ఏమిటి?
+
+Hydrogen symbol, capital H. ఇది మొట్టమొదటి element, అన్నిటికంటే తేలికైనది కూడా ఇదే.
+
+Helium symbol, capital H, small E. మొదటి అక్షరం capital, రెండో అక్షరం small. H ఒక్కటే ఉంటే అది Hydrogen అవుతుంది.
+
+Lithium atomic number three. దానిలో మూడు protons, మూడు electrons ఉంటాయి.
+
+Beryllium అనేది నాలుగో element, కాబట్టి దాని atomic number four.
+
+Boron symbol, capital B. ఒకే అక్షరం ఉన్న symbol ఎప్పుడూ capital లోనే ఉంటుంది. B R అంటే Bromine, అది వేరే element.
+
+Carbon అనేది ఆరో element, కాబట్టి దాని atomic number six. Twelve అనేది దాని atomic mass, atomic number కాదు.
+
+Nitrogen symbol, capital N. N I అంటే Nickel, N E అంటే Neon.
+
+Oxygen అనేది ఎనిమిదో element. దాని symbol capital O.
+
+Fluorine symbol, capital F. F E అంటే Iron, అంటే ఇనుము.
+
+Neon అనేది పదో element, కాబట్టి దాని atomic number ten.
+
+Sodium symbol, capital N, small A. ఇది Natrium అనే Latin పేరు నుంచి వచ్చింది. మొదటి అక్షరం capital, రెండో అక్షరం small.
+
+Magnesium symbol, capital M, small G. M N అంటే Manganese, అది వేరే element.
+
+Aluminium అనేది పదమూడో element, కాబట్టి దాని atomic number thirteen. Twenty-seven అనేది దాని atomic mass.
+
+S I అంటే Silicon. Silver symbol A G, Sulphur symbol S, Sodium symbol N A.
+
+Phosphorus అనేది పదిహేనో element, కాబట్టి దాని atomic number fifteen. Thirty-one అనేది దాని atomic mass.
+
+Sulphur అనేది పదహారో element. దాని symbol capital S.
+
+Chlorine symbol, capital C, small L. C ఒక్కటే ఉంటే అది Carbon అవుతుంది.
+
+Argon అనేది పద్దెనిమిదో element, కాబట్టి దాని atomic number eighteen.
+
+Potassium symbol, capital K. ఇది Kalium అనే Latin పేరు నుంచి వచ్చింది. P అంటే Phosphorus.
+
+Calcium symbol ఇలా రాయాలి, capital C, small A.
+
+Scandium అనేది ఇరవై ఒకటో element. ఇరవయ్యో element అయిన Calcium తర్వాత వెంటనే ఇదే వస్తుంది.
+
+Titanium symbol ఇలా రాయాలి, capital T, small I.
+
+V అంటే Vanadium, అది ఇరవై మూడో element. Tungsten symbol W.
+
+Chromium అనేది ఇరవై నాలుగో element, కాబట్టి దాని atomic number twenty-four.
+
+Manganese symbol, capital M, small N. M G అంటే Magnesium.
+
+F E అంటే Iron, అంటే ఇనుము. ఇది Ferrum అనే Latin పేరు నుంచి వచ్చింది. Fluorine symbol F.
+
+Capital C, small O అంటే Cobalt. C, O రెండూ capital అయితే అది Carbon monoxide, అంటే Carbon, Oxygen కలిసిన compound!
+
+Nickel అనేది ఇరవై ఎనిమిదో element, కాబట్టి దాని atomic number twenty-eight.
+
+C U అంటే Copper, అంటే రాగి. ఇది Cuprum అనే Latin పేరు నుంచి వచ్చింది.
+
+Zinc symbol, capital Z, small N. ఇది ముప్పయ్యో element.
+
+మొదటి అక్షరం మాత్రమే capital లో ఉండాలి, రెండో అక్షరం ఎప్పుడూ small లోనే ఉండాలి. సరైన symbol,
+
+Symbol ఎప్పుడూ capital అక్షరంతోనే మొదలవ్వాలి. సరైన symbol,
+
+ఒకే అక్షరం ఉన్న symbol ని ఎప్పుడూ capital లోనే రాయాలి. సరైన symbol,
+
+Capital, small అక్షరాలు తారుమారు అయ్యాయి. మొదటిది capital, రెండోది small ఉండాలి. సరైన symbol,
+
+ఈ symbol ఏ element కీ లేదు. సరైన symbol,
+
+Helium కి atomic number two. మనం అడిగింది అది కాదు.
+
+Lithium కి atomic number three. మనం అడిగింది అది కాదు.
+
+Oxygen కి atomic number eight. మనం అడిగింది అది కాదు.
+
+Capital H అనేది Hydrogen symbol. అది వేరే element.
+
+Beryllium కి atomic number four. మనం అడిగింది అది కాదు.
+
+Boron కి atomic number five. మనం అడిగింది అది కాదు.
+
+Carbon కి atomic number six. మనం అడిగింది అది కాదు.
+
+Capital B, small R అనేది Bromine symbol. అది వేరే element.
+
+Nitrogen కి atomic number seven. మనం అడిగింది అది కాదు.
+
+Twelve అనేది Carbon కి atomic mass, atomic number కాదు.
+
+Capital N, small I అనేది Nickel symbol. అది వేరే element.
+
+Capital N, small E అనేది Neon symbol. అది వేరే element.
+
+Fluorine కి atomic number nine. మనం అడిగింది అది కాదు.
+
+Capital F, small L అనేది Flerovium symbol. అది వేరే element.
+
+Capital F, small E అనేది Iron symbol. అది వేరే element.
+
+Sodium కి atomic number eleven. మనం అడిగింది అది కాదు.
+
+Capital M, small N అనేది Manganese symbol. అది వేరే element.
+
+Magnesium కి atomic number twelve. మనం అడిగింది అది కాదు.
+
+Silicon కి atomic number fourteen. మనం అడిగింది అది కాదు.
+
+Twenty-seven అనేది Aluminium కి atomic mass, atomic number కాదు.
+
+Silver కి symbol ఇది కాదు. దాని symbol, capital A, small G.
+
+Sulphur కి symbol ఇది కాదు. దాని symbol, capital S.
+
+Sodium కి symbol ఇది కాదు. దాని symbol, capital N, small A.
+
+Sulphur కి atomic number sixteen. మనం అడిగింది అది కాదు.
+
+Thirty-one అనేది Phosphorus కి atomic mass, atomic number కాదు.
+
+Phosphorus కి atomic number fifteen. మనం అడిగింది అది కాదు.
+
+Chlorine కి atomic number seventeen. మనం అడిగింది అది కాదు.
+
+Capital C అనేది Carbon symbol. అది వేరే element.
+
+Potassium కి atomic number nineteen. మనం అడిగింది అది కాదు.
+
+Calcium కి atomic number twenty. మనం అడిగింది అది కాదు.
+
+Capital P అనేది Phosphorus symbol. అది వేరే element.
+
+Capital P, small O అనేది Polonium symbol. అది వేరే element.
+
+Titanium కి atomic number twenty-two. మనం అడిగింది అది కాదు.
+
+Tungsten కి symbol ఇది కాదు. దాని symbol, capital W.
+
+Titanium కి symbol ఇది కాదు. దాని symbol, capital T, small I.
+
+Chromium కి symbol ఇది కాదు. దాని symbol, capital C, small R.
+
+Vanadium కి atomic number twenty-three. మనం అడిగింది అది కాదు.
+
+Manganese కి atomic number twenty-five. మనం అడిగింది అది కాదు.
+
+Iron కి atomic number twenty-six. మనం అడిగింది అది కాదు.
+
+Capital M, small G అనేది Magnesium symbol. అది వేరే element.
+
+Fluorine కి symbol ఇది కాదు. దాని symbol, capital F.
+
+Lead కి symbol ఇది కాదు. దాని symbol, capital P, small B.
+
+Copper కి symbol ఇది కాదు. దాని symbol, capital C, small U.
+
+Cobalt కి atomic number twenty-seven. మనం అడిగింది అది కాదు.
+
+Copper కి atomic number twenty-nine. మనం అడిగింది అది కాదు.
+
+Zinc కి atomic number thirty. మనం అడిగింది అది కాదు.
+
+Calcium కి symbol ఇది కాదు. దాని symbol, capital C, small A.
+
+Cobalt కి symbol ఇది కాదు. దాని symbol, capital C, small O.
+
+N A plus కి valency ఎంత?
+
+N H four, one plus ని ఏమని పిలుస్తారు?
+
+Calcium ion కి formula ఏమిటి?
+
+S O four, two minus కి valency ఎంత?
+
+C L minus ని ఏమని పిలుస్తారు?
+
+Hydroxide ion కి formula ఏమిటి?
+
+A L, three plus కి valency ఎంత?
+
+C O three, two minus ని ఏమని పిలుస్తారు?
+
+Nitrate ion కి formula ఏమిటి?
+
+M G, two plus ని cation అంటారా, లేక anion అంటారా?
+
+P O four, three minus కి valency ఎంత?
+
+Zinc ion కి formula ఏమిటి?
+
+O, two minus ని ఏమని పిలుస్తారు?
+
+Sulphate ion కి formula ఏమిటి?
+
+K plus కి valency ఎంత?
+
+P O four, three minus ని ఏమని పిలుస్తారు?
+
+వీటిలో polyatomic ion ఏది?
+
+Ammonium ion కి formula ఏమిటి?
+
+N O three, one minus కి valency ఎంత? జాగ్రత్త, మూడు oxygens ఉన్నాయి!
+
+వీటిలో valency two ఉన్న ion ఏది?
+
+Charge one plus అంటే valency one. Sodium ఒక electron ని ఇచ్చేస్తుంది.
+
+N H four, one plus అనేది ammonium ion. Ammonia అంటే N H three, దానికి charge ఉండదు, అది neutral molecule.
+
+Calcium రెండు electrons ని ఇచ్చేస్తుంది, కాబట్టి దాని ion C A, two plus.
+
+మొత్తం group కి charge two minus, కాబట్టి valency two. అక్కడ ఉన్న four, oxygen atoms ఎన్ని ఉన్నాయో మాత్రమే చెబుతుంది.
+
+Chlorine atom ఒక electron ని తీసుకుని, chloride ion గా మారుతుంది.
+
+Hydroxide ion అంటే O H minus. ఇది రెండు atoms ఉన్న group, దీని valency one.
+
+Charge three plus అంటే valency three.
+
+C O three, two minus అనేది carbonate ion. Hydrogen carbonate అంటే H C O three, one minus.
+
+Nitrate ion అంటే N O three, one minus, దాని valency one. N O two, one minus అంటే nitrite.
+
+Positive ion ని cation అంటారు. Negative ion ని anion అంటారు.
+
+Phosphate కి charge three minus, కాబట్టి దాని valency three.
+
+Zinc ion అంటే Z N, two plus, దాని valency two.
+
+Oxygen atom రెండు electrons ని తీసుకుని, oxide ion గా మారుతుంది.
+
+Sulphate అంటే S O four, two minus. S O three, two minus అంటే sulphite, S, two minus అంటే sulphide.
+
+Charge one plus అంటే valency one.
+
+P O four, three minus అనేది phosphate ion.
+
+N H four, one plus లో ఒక nitrogen, నాలుగు hydrogens కలిసి ఒక group గా ఉంటాయి. ఆ group మొత్తానికి ఒకే charge ఉంటుంది.
+
+Ammonium ion అంటే N H four, one plus. N H three అంటే ammonia gas.
+
+మూడు oxygens ని కాదు, charge ని చూడాలి. N O three, one minus కి charge one minus, కాబట్టి valency one.
+
+Carbonate, C O three, two minus కి charge two minus, కాబట్టి దాని valency two.
+
+Valency two అవ్వాలంటే charge two plus ఉండాలి, M G, two plus లాగా.
+
+Valency three అవ్వాలంటే charge three plus ఉండాలి, A L, three plus లాగా.
+
+Valency zero అనేది, ions గా మారని atoms కి మాత్రమే ఉంటుంది, noble gases లాగా. N A plus కి charge ఉంది, కాబట్టి దాని valency zero కాదు.
+
+Ammonia అంటే N H three. అది charge లేని neutral gas.
+
+Nitrate అంటే N O three, one minus. అది nitrogen, oxygen తో తయారైంది.
+
+Nitride అంటే N, three minus. అది మూడు electrons ని తీసుకున్న ఒకే nitrogen atom.
+
+Calcium ఒక electron ని కాదు, రెండు electrons ని పోగొట్టుకుంటుంది. కాబట్టి దాని charge two plus.
+
+Minus sign అంటే electrons ని తీసుకున్నట్టు. Calcium లాంటి metals electrons ని పోగొట్టుకుని positive గా మారతాయి.
+
+C అంటే carbon. Calcium symbol, capital C, small A.
+
+Charge two minus ఉంది, కాబట్టి valency two, one కాదు.
+
+Sulphate లో three ఎక్కడా లేదు. Charge ని చూడు, అది two minus.
+
+Four అనేది oxygen atoms ఎన్ని ఉన్నాయో చెబుతుంది, valency కాదు.
+
+Chlorine అంటే అసలు element, C L two gas. దాని ion పేరు చివర్లో ఐడ్ అని వస్తుంది.
+
+Chlorate అంటే C L O three, one minus. దానిలో oxygen కూడా ఉంటుంది.
+
+Chloro ion అనేది అసలు లేదు. ఒకే non-metal atom ఉన్న ion పేరు ఐడ్ తో ముగుస్తుంది.
+
+Hydroxide కి negative charge ఉంటుంది, positive కాదు.
+
+H plus అంటే hydrogen ion. Hydroxide లో oxygen కూడా ఉంటుంది.
+
+O, two minus అంటే oxide ion. Hydroxide లో oxygen, hydrogen రెండూ కలిసి ఉంటాయి, O H minus.
+
+A L, three plus కి charge three plus, కాబట్టి దాని valency three, one కాదు.
+
+A L, three plus కి charge three plus, కాబట్టి దాని valency three, two కాదు.
+
+Aluminium ఎప్పుడూ four plus ion గా మారదు. దాని charge three plus.
+
+Carbon dioxide అంటే C O two. అది neutral gas, ion కాదు.
+
+Carbide ion లో carbon మాత్రమే ఉంటుంది, oxygen ఉండదు.
+
+Hydrogen carbonate అంటే H C O three, one minus. దానిలో hydrogen ఉంటుంది, దాని charge one minus.
+
+N O two, one minus అంటే nitrite ion. దానిలో రెండు oxygen atoms మాత్రమే ఉంటాయి.
+
+Nitrate కి charge one minus, two minus కాదు.
+
+N, three minus అంటే nitride ion. దానిలో oxygen ఉండదు.
+
+Anion అంటే negative ion. M G, two plus కి plus sign ఉంది, కాబట్టి అది cation.
+
+Phosphate కి charge three minus, కాబట్టి దాని valency three, one కాదు.
+
+Phosphate కి charge three minus, కాబట్టి దాని valency three, two కాదు.
+
+Zinc రెండు electrons ని పోగొట్టుకుంటుంది, కాబట్టి దాని charge two plus, one plus కాదు.
+
+Zinc ఎప్పుడూ three plus ion గా మారదు. దాని valency two.
+
+Zinc ఒక metal. Metals electrons ని పోగొట్టుకుని positive గా మారతాయి, కాబట్టి sign plus ఉండాలి.
+
+Oxygen అంటే అసలు element, O two gas. అది ion కాదు.
+
+Ozone అంటే O three. అది మూడు oxygen atoms ఉన్న molecule, దానికి charge ఉండదు.
+
+Hydroxide అంటే O H minus. దానిలో hydrogen కూడా ఉంటుంది, దాని charge one minus.
+
+S O three, two minus అంటే sulphite ion. దానిలో మూడు oxygen atoms ఉంటాయి.
+
+S, two minus అంటే sulphide ion. దానిలో oxygen ఉండదు.
+
+Sulphate కి charge two minus, one minus కాదు.
+
+Valency two అవ్వాలంటే charge two plus ఉండాలి. K plus కి one plus మాత్రమే ఉంది.
+
+Valency three అవ్వాలంటే charge three plus ఉండాలి. K plus కి one plus మాత్రమే ఉంది.
+
+K plus కి charge ఉంది, కాబట్టి దాని valency zero కాదు.
+
+Phosphide అంటే P, three minus. దానిలో phosphorus మాత్రమే ఉంటుంది, oxygen ఉండదు.
+
+Phosphorus అంటే అసలు element, ion కాదు.
+
+Phosphite లో, phosphate కంటే ఒక oxygen atom తక్కువ ఉంటుంది.
+
+N A plus లో ఒకే ఒక్క atom ఉంది, అది sodium. కాబట్టి ఇది simple ion.
+
+C L minus లో ఒకే ఒక్క atom ఉంది, అది chlorine. కాబట్టి ఇది simple ion.
+
+M G, two plus లో ఒకే ఒక్క atom ఉంది, అది magnesium. కాబట్టి ఇది simple ion.
+
+N H three అంటే ammonia. అది charge లేని neutral molecule.
+
+Ammonium ion కి positive charge ఉంటుంది, N H four, one plus.
+
+N, three minus అంటే nitride ion, అది ammonium కాదు.
+
+Charge one minus మాత్రమే ఉంది, కాబట్టి valency one.
+
+Three అనేది oxygen atoms ఎన్ని ఉన్నాయో చెబుతుంది. అది valency కాదు.
+
+N O three, one minus లో four ఎక్కడా లేదు. Charge ని చూడు, అది one minus.
+
+O H minus కి charge one minus, కాబట్టి దాని valency one.
+
+N O three, one minus కి charge one minus, కాబట్టి దాని valency one.
+
+A L, three plus కి charge three plus, కాబట్టి దాని valency three.
+
+Law of conservation of mass ని ఎవరు చెప్పారు?
+
+Five point three grams sodium carbonate, six grams ethanoic acid తో react అవుతుంది. అప్పుడు వచ్చే products మొత్తం mass ఎంత?
+
+మన Digital Lab లో, mix చెయ్యక ముందు closed flask బరువు one hundred fifty-two point three six grams. Mix చేశాక దాని బరువు ఎంత ఉంటుంది?
+
+Twelve grams carbon, thirty-two grams oxygen లో పూర్తిగా మండింది. అప్పుడు వచ్చే carbon dioxide mass ఎంత?
+
+Law of constant proportions ని ఎవరు చెప్పారు?
+
+నీళ్ళలో hydrogen, oxygen mass ratio ఎంత?
+
+Hydrogen, oxygen one is to eight mass ratio లో కలుస్తాయి. మూడు grams hydrogen కి ఎన్ని grams oxygen కావాలి?
+
+ఇది నిజమా, తప్పా? ప్రతి పదార్థం atoms అనే చాలా చిన్న particles తో తయారైంది.
+
+ఇది నిజమా, తప్పా? Chemical reaction లో atoms ని కొత్తగా పుట్టించవచ్చు, లేదా నాశనం చెయ్యవచ్చు.
+
+ఇది నిజమా, తప్పా? ఒక element లోని atoms అన్నీ mass లో, chemical properties లో ఒకేలా ఉంటాయి.
+
+ఇది నిజమా, తప్పా? Atoms చిన్న whole number ratio లో కలిసి compounds ని తయారు చేస్తాయి.
+
+Argon, symbol A R. దీని atomicity ఎంత?
+
+Chlorine, C L two. దీని atomicity ఎంత?
+
+Ozone, O three. దీని atomicity ఎంత?
+
+Phosphorus, P four. దీని atomicity ఎంత?
+
+H two O కి molecular mass ఎంత? Hydrogen mass one, oxygen mass sixteen.
+
+C O two కి molecular mass ఎంత? Carbon mass twelve, oxygen mass sixteen.
+
+N H three కి molecular mass ఎంత? Nitrogen mass fourteen, hydrogen mass one.
+
+H two S O four కి molecular mass ఎంత? Hydrogen mass one, sulphur mass thirty-two, oxygen mass sixteen.
+
+N A C L కి formula unit mass ఎంత? Sodium mass twenty-three, chlorine mass thirty-five point five.
+
+Chemical reaction లో mass కొత్తగా పుట్టదు, నాశనం అవ్వదు అని Lavoisier నిరూపించారు.
+
+Five point three plus six, మొత్తం eleven point three grams. Mass ఏమీ మారలేదు.
+
+Mass కొత్తగా పుట్టదు, నాశనం అవ్వదు. కాబట్టి closed flask బరువు మారదు, one hundred fifty-two point three six grams గానే ఉంటుంది.
+
+Twelve plus thirty-two, మొత్తం forty-four grams carbon dioxide వస్తుంది.
+
+Proust చెప్పింది ఏంటంటే, ఒక compound లో elements ఎప్పుడూ ఒకే fixed mass ratio లో ఉంటాయి.
+
+Two is to one అనేది atoms ratio. Mass పరంగా చూస్తే, two is to sixteen, అంటే one is to eight.
+
+మూడు ఎనిమిదులు ఇరవై నాలుగు. కాబట్టి twenty-four grams oxygen కావాలి.
+
+ఇది Dalton atomic theory లో మొట్టమొదటి point.
+
+Atoms కొత్తగా పుట్టవు, నాశనం అవ్వవు. అందుకే reaction లో mass మారదు.
+
+ఇది Dalton atomic theory లో చెప్పిన ఒక point.
+
+Argon లాంటి noble gases ఒక్కొక్క atom గా, విడివిడిగా ఉంటాయి.
+
+C L two లో, ప్రతి molecule కి రెండు atoms ఉంటాయి.
+
+ఒక ozone molecule లో మూడు oxygen atoms ఉంటాయి.
+
+P four లో, ప్రతి molecule కి నాలుగు atoms ఉంటాయి.
+
+రెండు hydrogens కి two, ఒక oxygen కి sixteen. మొత్తం eighteen U.
+
+ఒక carbon కి twelve, రెండు oxygens కి thirty-two. మొత్తం forty-four U.
+
+ఒక nitrogen కి fourteen, మూడు hydrogens కి three. మొత్తం seventeen U.
+
+రెండు hydrogens కి two, ఒక sulphur కి thirty-two, నాలుగు oxygens కి sixty-four. మొత్తం ninety-eight U.
+
+Sodium కి twenty-three, chlorine కి thirty-five point five. మొత్తం fifty-eight point five U.
+
+Proust చెప్పింది law of constant proportions.
+
+Dalton చెప్పింది atomic theory.
+
+Elements ని అక్షరాలతో, symbols గా రాయాలని చెప్పింది Berzelius.
+
+Closed flask లోకి కొత్తగా ఏదీ వెళ్ళదు, కాబట్టి mass పెరగదు.
+
+Closed flask నుంచి ఏదీ బయటికి పోదు, కాబట్టి mass తగ్గదు.
+
+పదార్థం ఎప్పుడూ మాయం అవ్వదు. Flask కి, దానిలో ఉన్న వాటికి ఇంకా mass ఉంటుంది.
+
+Lavoisier చెప్పింది law of conservation of mass.
+
+Avogadro number, ఇంకా gases గురించి చెప్పిన law వల్ల Avogadro famous అయ్యారు.
+
+Two is to one అనేది H two O లో ఉన్న atoms ratio. అది mass ratio కాదు.
+
+ఒక oxygen atom mass sixteen, కానీ నీళ్ళలో రెండు hydrogen atoms ఉంటాయి. కాబట్టి two is to sixteen, అంటే one is to eight.
+
+ఇది తిరగబడింది. Oxygen బరువైనది, కాబట్టి hydrogen, oxygen ratio one is to eight.
+
+ప్రతి పదార్థం atoms అనే చిన్న particles తో తయారైందని Dalton చెప్పారు, కాబట్టి ఈ statement నిజం.
+
+Chemical reaction లో atoms ఎప్పుడూ కొత్తగా పుట్టవు, నాశనం అవ్వవు. కాబట్టి ఈ statement తప్పు.
+
+ఒకే element లోని atoms అన్నీ mass లో, properties లో ఒకేలా ఉంటాయని Dalton చెప్పారు, కాబట్టి ఈ statement నిజం.
+
+Atoms నిజంగానే చిన్న whole number ratio లో కలుస్తాయి, కాబట్టి ఈ statement నిజం.
+
+Monoatomic అంటే, ప్రతి molecule లో ఒకే ఒక్క atom ఉండాలి.
+
+Diatomic అంటే, ప్రతి molecule లో రెండు atoms ఉండాలి.
+
+Triatomic అంటే, ప్రతి molecule లో మూడు atoms ఉండాలి.
+
+Tetra-atomic అంటే, ప్రతి molecule లో నాలుగు atoms ఉండాలి.
+
+కానీ argon లో ఒకే ఒక్క atom ఉంటుంది.
+
+కానీ chlorine లో రెండు atoms ఉంటాయి.
+
+కానీ ozone లో మూడు atoms ఉంటాయి.
+
+కానీ phosphorus లో నాలుగు atoms ఉంటాయి.
+
+Board A. ప్రతి Latin పేరుని దాని element దగ్గరికి drag చెయ్యి. ఈ board లో ఉన్నవి, Gold, Silver, Iron, Sodium, Potassium.
+
+Board B. ప్రతి Latin పేరుని దాని element దగ్గరికి drag చెయ్యి. ఈ board లో ఉన్నవి, Copper, Mercury, Lead, Tin, Tungsten.
+
+Aurum. ఇప్పుడు Aurum కి సరిపోయే element box ని tap చెయ్యి.
+
+Argentum. ఇప్పుడు Argentum కి సరిపోయే element box ని tap చెయ్యి.
+
+Ferrum. ఇప్పుడు Ferrum కి సరిపోయే element box ని tap చెయ్యి.
+
+Natrium. ఇప్పుడు Natrium కి సరిపోయే element box ని tap చెయ్యి.
+
+Kalium. ఇప్పుడు Kalium కి సరిపోయే element box ని tap చెయ్యి.
+
+Cuprum. ఇప్పుడు Cuprum కి సరిపోయే element box ని tap చెయ్యి.
+
+Hydrargyrum. ఇప్పుడు Hydrargyrum కి సరిపోయే element box ని tap చెయ్యి.
+
+Plumbum. ఇప్పుడు Plumbum కి సరిపోయే element box ని tap చెయ్యి.
+
+Stannum. ఇప్పుడు Stannum కి సరిపోయే element box ని tap చెయ్యి.
+
+Wolfram. ఇప్పుడు Wolfram కి సరిపోయే element box ని tap చెయ్యి.
+
+Gold, అంటే బంగారం. దీన్ని Latin లో Aurum అంటారు. అందుకే దీని symbol capital A, small U.
+
+Silver, అంటే వెండి. దీన్ని Latin లో Argentum అంటారు. అందుకే దీని symbol capital A, small G.
+
+Iron, అంటే ఇనుము. దీన్ని Latin లో Ferrum అంటారు. అందుకే దీని symbol capital F, small E.
+
+Sodium. దీన్ని Latin లో Natrium అంటారు. అందుకే దీని symbol capital N, small A.
+
+Potassium. దీన్ని Latin లో Kalium అంటారు. అందుకే దీని symbol capital K.
+
+Copper, అంటే రాగి. దీన్ని Latin లో Cuprum అంటారు. అందుకే దీని symbol capital C, small U.
+
+Mercury, అంటే పాదరసం. దీన్ని Latin లో Hydrargyrum అంటారు. అందుకే దీని symbol capital H, small G.
+
+Lead, అంటే సీసం. దీన్ని Latin లో Plumbum అంటారు. అందుకే దీని symbol capital P, small B.
+
+Tin, అంటే తగరం. దీన్ని Latin లో Stannum అంటారు. అందుకే దీని symbol capital S, small N.
+
+Tungsten. దీన్ని Latin లో Wolfram అంటారు. అందుకే దీని symbol capital W.
+
+అది కాదు. Aurum అంటే Gold. మెరుస్తున్న box కనిపిస్తుందా? దాన్ని అక్కడికి drag చెయ్యి.
+
+అది కాదు. Argentum అంటే Silver. మెరుస్తున్న box కనిపిస్తుందా? దాన్ని అక్కడికి drag చెయ్యి.
+
+అది కాదు. Ferrum అంటే Iron. మెరుస్తున్న box కనిపిస్తుందా? దాన్ని అక్కడికి drag చెయ్యి.
+
+అది కాదు. Natrium అంటే Sodium. మెరుస్తున్న box కనిపిస్తుందా? దాన్ని అక్కడికి drag చెయ్యి.
+
+అది కాదు. Kalium అంటే Potassium. మెరుస్తున్న box కనిపిస్తుందా? దాన్ని అక్కడికి drag చెయ్యి.
+
+అది కాదు. Cuprum అంటే Copper. మెరుస్తున్న box కనిపిస్తుందా? దాన్ని అక్కడికి drag చెయ్యి.
+
+అది కాదు. Hydrargyrum అంటే Mercury. మెరుస్తున్న box కనిపిస్తుందా? దాన్ని అక్కడికి drag చెయ్యి.
+
+అది కాదు. Plumbum అంటే Lead. మెరుస్తున్న box కనిపిస్తుందా? దాన్ని అక్కడికి drag చెయ్యి.
+
+అది కాదు. Stannum అంటే Tin. మెరుస్తున్న box కనిపిస్తుందా? దాన్ని అక్కడికి drag చెయ్యి.
+
+అది కాదు. Wolfram అంటే Tungsten. మెరుస్తున్న box కనిపిస్తుందా? దాన్ని అక్కడికి drag చెయ్యి.
+
+దీనికి సరిపోయే Latin పేరు ఏది?
+
+Board పూర్తయింది! ఐదూ సరిగ్గా match చేశావు. ఇదిగో, నీకోసం glitter stars!
+
+ముందు ఒక Latin పేరుని ఎంచుకో. దాన్ని drag చెయ్యి, లేదా tap చేసి, తర్వాత box ని tap చెయ్యి.
+
+Sodium chloride కి formula తయారు చెయ్యి. N A plus కి valency one. C L minus కి valency one.
+
+Potassium hydroxide కి formula తయారు చెయ్యి. K plus కి valency one. O H minus కి valency one.
+
+Ammonium chloride కి formula తయారు చెయ్యి. N H four, one plus కి valency one. C L minus కి valency one.
+
+Magnesium chloride కి formula తయారు చెయ్యి. M G, two plus కి valency two. C L minus కి valency one.
+
+Calcium hydroxide కి formula తయారు చెయ్యి. C A, two plus కి valency two. O H minus కి valency one.
+
+Zinc nitrate కి formula తయారు చెయ్యి. Z N, two plus కి valency two. N O three, one minus కి valency one.
+
+Aluminium chloride కి formula తయారు చెయ్యి. A L, three plus కి valency three. C L minus కి valency one.
+
+Aluminium hydroxide కి formula తయారు చెయ్యి. A L, three plus కి valency three. O H minus కి valency one.
+
+Sodium oxide కి formula తయారు చెయ్యి. N A plus కి valency one. O, two minus కి valency two.
+
+Potassium sulphate కి formula తయారు చెయ్యి. K plus కి valency one. S O four, two minus కి valency two.
+
+Ammonium sulphate కి formula తయారు చెయ్యి. N H four, one plus కి valency one. S O four, two minus కి valency two.
+
+Sodium carbonate కి formula తయారు చెయ్యి. N A plus కి valency one. C O three, two minus కి valency two.
+
+Calcium oxide కి formula తయారు చెయ్యి. C A, two plus కి valency two. O, two minus కి valency two.
+
+Magnesium sulphate కి formula తయారు చెయ్యి. M G, two plus కి valency two. S O four, two minus కి valency two.
+
+Zinc carbonate కి formula తయారు చెయ్యి. Z N, two plus కి valency two. C O three, two minus కి valency two.
+
+Aluminium oxide కి formula తయారు చెయ్యి. A L, three plus కి valency three. O, two minus కి valency two.
+
+Aluminium sulphate కి formula తయారు చెయ్యి. A L, three plus కి valency three. S O four, two minus కి valency two.
+
+Calcium phosphate కి formula తయారు చెయ్యి. C A, two plus కి valency two. P O four, three minus కి valency three.
+
+Sodium phosphate కి formula తయారు చెయ్యి. N A plus కి valency one. P O four, three minus కి valency three.
+
+Aluminium phosphate కి formula తయారు చెయ్యి. A L, three plus కి valency three. P O four, three minus కి valency three.
+
+మెరుస్తున్న బాణం గుర్తు వెంట, ప్రతి valency number ని అవతలి ion దగ్గరికి drag చెయ్యి. లేదా ముందు number ని tap చేసి, తర్వాత box ని tap చెయ్యి.
+
+ప్రతి valency ని అవతలి ion దగ్గరికి drag చెయ్యి. ఇదే criss-cross.
+
+కరెక్ట్! ఈ number sodium కిందకి వెళ్తుంది. ఇప్పుడు రెండో number ని పెట్టు!
+
+కరెక్ట్! ఈ number potassium కిందకి వెళ్తుంది. ఇప్పుడు రెండో number ని పెట్టు!
+
+కరెక్ట్! ఈ number ammonium కిందకి వెళ్తుంది. ఇప్పుడు రెండో number ని పెట్టు!
+
+కరెక్ట్! ఈ number calcium కిందకి వెళ్తుంది. ఇప్పుడు రెండో number ని పెట్టు!
+
+కరెక్ట్! ఈ number magnesium కిందకి వెళ్తుంది. ఇప్పుడు రెండో number ని పెట్టు!
+
+కరెక్ట్! ఈ number zinc కిందకి వెళ్తుంది. ఇప్పుడు రెండో number ని పెట్టు!
+
+కరెక్ట్! ఈ number aluminium కిందకి వెళ్తుంది. ఇప్పుడు రెండో number ని పెట్టు!
+
+కరెక్ట్! ఈ number chloride కిందకి వెళ్తుంది. ఇప్పుడు రెండో number ని పెట్టు!
+
+కరెక్ట్! ఈ number hydroxide కిందకి వెళ్తుంది. ఇప్పుడు రెండో number ని పెట్టు!
+
+కరెక్ట్! ఈ number nitrate కిందకి వెళ్తుంది. ఇప్పుడు రెండో number ని పెట్టు!
+
+కరెక్ట్! ఈ number oxide కిందకి వెళ్తుంది. ఇప్పుడు రెండో number ని పెట్టు!
+
+కరెక్ట్! ఈ number sulphate కిందకి వెళ్తుంది. ఇప్పుడు రెండో number ని పెట్టు!
+
+కరెక్ట్! ఈ number carbonate కిందకి వెళ్తుంది. ఇప్పుడు రెండో number ని పెట్టు!
+
+కరెక్ట్! ఈ number phosphate కిందకి వెళ్తుంది. ఇప్పుడు రెండో number ని పెట్టు!
+
+Cross చెయ్యాలి! Sodium valency, అవతల మెరుస్తున్న box లోకి వెళ్ళాలి.
+
+Cross చెయ్యాలి! Potassium valency, అవతల మెరుస్తున్న box లోకి వెళ్ళాలి.
+
+Cross చెయ్యాలి! Ammonium valency, అవతల మెరుస్తున్న box లోకి వెళ్ళాలి.
+
+Cross చెయ్యాలి! Calcium valency, అవతల మెరుస్తున్న box లోకి వెళ్ళాలి.
+
+Cross చెయ్యాలి! Magnesium valency, అవతల మెరుస్తున్న box లోకి వెళ్ళాలి.
+
+Cross చెయ్యాలి! Zinc valency, అవతల మెరుస్తున్న box లోకి వెళ్ళాలి.
+
+Cross చెయ్యాలి! Aluminium valency, అవతల మెరుస్తున్న box లోకి వెళ్ళాలి.
+
+Cross చెయ్యాలి! Chloride valency, అవతల మెరుస్తున్న box లోకి వెళ్ళాలి.
+
+Cross చెయ్యాలి! Hydroxide valency, అవతల మెరుస్తున్న box లోకి వెళ్ళాలి.
+
+Cross చెయ్యాలి! Nitrate valency, అవతల మెరుస్తున్న box లోకి వెళ్ళాలి.
+
+Cross చెయ్యాలి! Oxide valency, అవతల మెరుస్తున్న box లోకి వెళ్ళాలి.
+
+Cross చెయ్యాలి! Sulphate valency, అవతల మెరుస్తున్న box లోకి వెళ్ళాలి.
+
+Cross చెయ్యాలి! Carbonate valency, అవతల మెరుస్తున్న box లోకి వెళ్ళాలి.
+
+Cross చెయ్యాలి! Phosphate valency, అవతల మెరుస్తున్న box లోకి వెళ్ళాలి.
+
+చాలా బాగా cross చేశావు! ఇప్పుడు ఏం చెయ్యాలి? Brackets పెట్టాలా, cut down చెయ్యాలా, లేక formula ready అయిపోయిందా?
+
+ఇప్పుడు ఈ number ఎక్కడికి వెళ్ళాలో, ఆ box ని tap చెయ్యి.
+
+ముందు ఒక valency number ని ఎంచుకో, తర్వాత ఈ box ని tap చెయ్యి.
+
+Group చుట్టూ brackets పెట్టేశాం. ఇంకా ఏమైనా చెయ్యాలా?
+
+Two is to two, cut down చేస్తే one is to one అయింది. ఇంకా ఏమైనా చెయ్యాలా?
+
+Three is to three, cut down చేస్తే one is to one అయింది. ఇంకా ఏమైనా చెయ్యాలా?
+
+ముందు cut down చెయ్యి, ఎందుకంటే రెండు సంఖ్యలు ఒకటే.
+
+Brackets ఇప్పటికే పెట్టేశాం.
+
+ఇక్కడ brackets అవసరం లేదు. Atoms group రెండు లేదా మూడు సార్లు వచ్చినప్పుడు మాత్రమే brackets పెట్టాలి.
+
+ఇప్పటికే cut down చేసేశాం.
+
+ఇక్కడ cut down చెయ్యలేం. రెండు సంఖ్యలు ఒకటే అయినప్పుడు మాత్రమే cut down చెయ్యాలి, two, two లాగా.
+
+Formula ఇంకా ready కాలేదు. రెండు సంఖ్యలు ఒకటే ఉన్నాయి, కాబట్టి ముందు cut down చెయ్యి.
+
+Formula ఇంకా ready కాలేదు. ఒక atoms group ఒకటి కంటే ఎక్కువ సార్లు వచ్చింది, కాబట్టి brackets పెట్టాలి.
+
+భలే, నువ్వే సరిచేశావు!
+
+Number one ని మనం ఎప్పుడూ రాయము, గుర్తుపెట్టుకో.
+
+Sodium chloride కి formula, N A C L. ఇక్కడ గుర్తుపెట్టుకోవాల్సింది ఏంటంటే, one ని రాయనవసరం లేదు.
+
+Potassium hydroxide కి formula, K O H. ఇక్కడ గుర్తుపెట్టుకోవాల్సింది ఏంటంటే, one ని రాయనవసరం లేదు.
+
+Ammonium chloride కి formula, N H four C L. ఇక్కడ గుర్తుపెట్టుకోవాల్సింది ఏంటంటే, group ఒక్కసారే వస్తే bracket అవసరం లేదు.
+
+Magnesium chloride కి formula, M G C L two. ఇక్కడ గుర్తుపెట్టుకోవాల్సింది ఏంటంటే, సంఖ్యలని నేరుగా రాస్తే చాలు.
+
+Calcium hydroxide కి formula, C A, bracket లో O H, two. ఇక్కడ గుర్తుపెట్టుకోవాల్సింది ఏంటంటే, group కి brackets పెట్టాలి.
+
+Zinc nitrate కి formula, Z N, bracket లో N O three, two. ఇక్కడ గుర్తుపెట్టుకోవాల్సింది ఏంటంటే, group కి brackets పెట్టాలి.
+
+Aluminium chloride కి formula, A L C L three. ఇక్కడ గుర్తుపెట్టుకోవాల్సింది ఏంటంటే, సంఖ్యలని నేరుగా రాస్తే చాలు.
+
+Aluminium hydroxide కి formula, A L, bracket లో O H, three. ఇక్కడ గుర్తుపెట్టుకోవాల్సింది ఏంటంటే, group కి brackets పెట్టాలి.
+
+Sodium oxide కి formula, N A two O. ఇక్కడ గుర్తుపెట్టుకోవాల్సింది ఏంటంటే, సంఖ్యలని నేరుగా రాస్తే చాలు.
+
+Potassium sulphate కి formula, K two S O four. ఇక్కడ గుర్తుపెట్టుకోవాల్సింది ఏంటంటే, group ఒక్కసారే వస్తే bracket అవసరం లేదు.
+
+Ammonium sulphate కి formula, bracket లో N H four, two, S O four. ఇక్కడ గుర్తుపెట్టుకోవాల్సింది ఏంటంటే, cation కి bracket పెట్టాలి.
+
+Sodium carbonate కి formula, N A two C O three. ఇక్కడ గుర్తుపెట్టుకోవాల్సింది ఏంటంటే, సంఖ్యలని నేరుగా రాస్తే చాలు.
+
+Calcium oxide కి formula, C A O. ఇక్కడ గుర్తుపెట్టుకోవాల్సింది ఏంటంటే, two, two ని cut down చెయ్యాలి.
+
+Magnesium sulphate కి formula, M G S O four. ఇక్కడ గుర్తుపెట్టుకోవాల్సింది ఏంటంటే, two, two ని cut down చెయ్యాలి.
+
+Zinc carbonate కి formula, Z N C O three. ఇక్కడ గుర్తుపెట్టుకోవాల్సింది ఏంటంటే, two, two ని cut down చెయ్యాలి.
+
+Aluminium oxide కి formula, A L two O three. ఇక్కడ గుర్తుపెట్టుకోవాల్సింది ఏంటంటే, సంఖ్యలని నేరుగా రాస్తే చాలు.
+
+Aluminium sulphate కి formula, A L two, bracket లో S O four, three. ఇక్కడ గుర్తుపెట్టుకోవాల్సింది ఏంటంటే, group కి brackets పెట్టాలి.
+
+Calcium phosphate కి formula, C A three, bracket లో P O four, two. ఇక్కడ గుర్తుపెట్టుకోవాల్సింది ఏంటంటే, group కి brackets పెట్టాలి.
+
+Sodium phosphate కి formula, N A three P O four. ఇక్కడ గుర్తుపెట్టుకోవాల్సింది ఏంటంటే, group ఒక్కసారే వస్తే bracket అవసరం లేదు.
+
+Aluminium phosphate కి formula, A L P O four. ఇక్కడ గుర్తుపెట్టుకోవాల్సింది ఏంటంటే, three, three ని cut down చెయ్యాలి.
+
+Hydrogen. దీని symbol capital H. Atomic number one, atomic mass one. ఇది ఒక non-metal, gas రూపంలో ఉంటుంది. ఇది అన్నిటికంటే తేలికైన element. మన సూర్యుడి లాంటి నక్షత్రాలు ఎక్కువగా hydrogen తోనే తయారయ్యాయి!
+
+Helium. దీని symbol capital H, small E. Atomic number two, atomic mass four. ఇది ఒక noble gas, gas రూపంలో ఉంటుంది. ఇది గాలి కంటే తేలిక, అందుకే helium balloons పైకి ఎగురుతాయి.
+
+Lithium. దీని symbol capital L, small I. Atomic number three, atomic mass seven. ఇది ఒక alkali metal, solid రూపంలో ఉంటుంది. ఇది అన్నిటికంటే తేలికైన metal. నీ phone battery లో ఉండేది ఇదే.
+
+Beryllium. దీని symbol capital B, small E. Atomic number four, atomic mass nine. ఇది ఒక alkaline earth metal, solid రూపంలో ఉంటుంది. ఇది తేలికైన, గట్టి metal. Space telescopes లో వాడతారు.
+
+Boron. దీని symbol capital B. Atomic number five, atomic mass eleven. ఇది ఒక metalloid, solid రూపంలో ఉంటుంది. Lab లో వాడే, వేడిని తట్టుకునే glass తయారీలో దీన్ని వాడతారు.
+
+Carbon. దీని symbol capital C. Atomic number six, atomic mass twelve. ఇది ఒక non-metal, solid రూపంలో ఉంటుంది. Pencil లో ఉండే graphite, ఇంకా diamond, ఈ రెండూ pure carbon తోనే తయారవుతాయి!
+
+Nitrogen. దీని symbol capital N. Atomic number seven, atomic mass fourteen. ఇది ఒక non-metal, gas రూపంలో ఉంటుంది. మనం పీల్చే గాలిలో దాదాపు seventy-eight percent ఇదే ఉంటుంది.
+
+Oxygen. దీని symbol capital O. Atomic number eight, atomic mass sixteen. ఇది ఒక non-metal, gas రూపంలో ఉంటుంది. మనం ఊపిరి పీల్చడానికి oxygen కావాలి. మంట మండడానికి కూడా oxygen కావాలి.
+
+Fluorine. దీని symbol capital F. Atomic number nine, atomic mass nineteen. ఇది ఒక halogen, gas రూపంలో ఉంటుంది. Toothpaste లో ఉండే fluoride, నీ పళ్ళని గట్టిగా ఉంచుతుంది.
+
+Neon. దీని symbol capital N, small E. Atomic number ten, atomic mass twenty. ఇది ఒక noble gas, gas రూపంలో ఉంటుంది. Neon signs లో కనిపించే ఎరుపు, orange కాంతి దీని వల్లే వస్తుంది.
+
+Sodium. దీని symbol capital N, small A. Atomic number eleven, atomic mass twenty-three. ఇది ఒక alkali metal, solid రూపంలో ఉంటుంది. ఇది ఎంత మెత్తగా ఉంటుందంటే, దీన్ని కత్తితో కోయవచ్చు. దీన్ని ఎప్పుడూ oil లో ఉంచుతారు!
+
+Magnesium. దీని symbol capital M, small G. Atomic number twelve, atomic mass twenty-four. ఇది ఒక alkaline earth metal, solid రూపంలో ఉంటుంది. ఇది కళ్ళు మిరుమిట్లు గొలిపే తెల్లని మంటతో మండుతుంది. Fireworks లో వాడతారు.
+
+Aluminium. దీని symbol capital A, small L. Atomic number thirteen, atomic mass twenty-seven. ఇది ఒక metal, solid రూపంలో ఉంటుంది. ఇది తేలికగా, మెరుస్తూ ఉంటుంది. Foil, cans, aeroplanes తయారీలో వాడతారు.
+
+Silicon. దీని symbol capital S, small I. Atomic number fourteen, atomic mass twenty-eight. ఇది ఒక metalloid, solid రూపంలో ఉంటుంది. Computer chips ని దీనితోనే తయారు చేస్తారు.
+
+Phosphorus. దీని symbol capital P. Atomic number fifteen, atomic mass thirty-one. ఇది ఒక non-metal, solid రూపంలో ఉంటుంది. ప్రతి అగ్గిపెట్టె పక్కన ఉండే ఎర్రటి పట్టీలో red phosphorus ఉంటుంది.
+
+Sulphur. దీని symbol capital S. Atomic number sixteen, atomic mass thirty-two. ఇది ఒక non-metal, solid రూపంలో ఉంటుంది. ఇది volcanoes దగ్గర దొరికే, మెరిసే పసుపు రంగు పదార్థం.
+
+Chlorine. దీని symbol capital C, small L. Atomic number seventeen, atomic mass thirty-five point five. ఇది ఒక halogen, gas రూపంలో ఉంటుంది. దీని రంగు పసుపు, ఆకుపచ్చ కలిసినట్టు ఉంటుంది. తాగే నీళ్ళని safe గా చెయ్యడానికి వాడతారు.
+
+Argon. దీని symbol capital A, small R. Atomic number eighteen, atomic mass forty. ఇది ఒక noble gas, gas రూపంలో ఉంటుంది. Filament కాలిపోకుండా ఉండటానికి, light bulbs లో దీన్ని నింపుతారు.
+
+Potassium. దీని symbol capital K. Atomic number nineteen, atomic mass thirty-nine. ఇది ఒక alkali metal, solid రూపంలో ఉంటుంది. అరటిపళ్ళలో ఇది ఎక్కువగా ఉంటుంది. నీ muscles కి చాలా మంచిది.
+
+Calcium. దీని symbol capital C, small A. Atomic number twenty, atomic mass forty. ఇది ఒక alkaline earth metal, solid రూపంలో ఉంటుంది. నీ ఎముకల్లో, పళ్ళలో calcium నిండుగా ఉంటుంది.
+
+Scandium. దీని symbol capital S, small C. Atomic number twenty-one, atomic mass forty-five. ఇది ఒక transition metal, solid రూపంలో ఉంటుంది. దీన్ని aluminium తో కలిపి, గట్టి bicycle frames తయారు చేస్తారు.
+
+Titanium. దీని symbol capital T, small I. Atomic number twenty-two, atomic mass forty-eight. ఇది ఒక transition metal, solid రూపంలో ఉంటుంది. ఇది గట్టిగా, తేలికగా ఉంటుంది. Jets లో, bone implants లో వాడతారు.
+
+Vanadium. దీని symbol capital V. Atomic number twenty-three, atomic mass fifty-one. ఇది ఒక transition metal, solid రూపంలో ఉంటుంది. చాలా గట్టి tools తయారు చెయ్యడానికి, దీన్ని steel లో కలుపుతారు.
+
+Chromium. దీని symbol capital C, small R. Atomic number twenty-four, atomic mass fifty-two. ఇది ఒక transition metal, solid రూపంలో ఉంటుంది. Chrome plating చేసిన వస్తువులు అద్దంలా మెరిసేది దీని వల్లే.
+
+Manganese. దీని symbol capital M, small N. Atomic number twenty-five, atomic mass fifty-five. ఇది ఒక transition metal, solid రూపంలో ఉంటుంది. Steel ని గట్టిగా చెయ్యడానికి దీన్ని వాడతారు, railway tracks లో లాగా.
+
+Iron, అంటే ఇనుము. దీని symbol capital F, small E. Atomic number twenty-six, atomic mass fifty-six. ఇది ఒక transition metal, solid రూపంలో ఉంటుంది. నీ రక్తంలో ఉండే iron, oxygen ని శరీరం మొత్తానికి మోసుకెళ్తుంది.
+
+Cobalt. దీని symbol capital C, small O. Atomic number twenty-seven, atomic mass fifty-nine. ఇది ఒక transition metal, solid రూపంలో ఉంటుంది. ఇది glass కి, మట్టి పాత్రలకి ముదురు నీలం రంగు ఇస్తుంది.
+
+Nickel. దీని symbol capital N, small I. Atomic number twenty-eight, atomic mass fifty-nine. ఇది ఒక transition metal, solid రూపంలో ఉంటుంది. దీన్ని coins లో, stainless steel లో వాడతారు.
+
+Copper, అంటే రాగి. దీని symbol capital C, small U. Atomic number twenty-nine, atomic mass sixty-three point five. ఇది ఒక transition metal, solid రూపంలో ఉంటుంది. మన ఇంట్లో దాదాపు ప్రతి wire లో current ని మోసుకెళ్ళేది ఇదే.
+
+Zinc. దీని symbol capital Z, small N. Atomic number thirty, atomic mass sixty-five. ఇది ఒక transition metal, solid రూపంలో ఉంటుంది. దీని పూత వేస్తే, iron కి తుప్పు పట్టదు.
+
+Hydrogen atom లో ఒక proton, ఒక electron ఉంటాయి. Neutrons అసలు ఉండవు. ఒకే shell లో ఉండే electrons, ఒకటి.
+
+Helium atom లో రెండు protons, రెండు neutrons, రెండు electrons ఉంటాయి. ఒకే shell లో ఉండే electrons, రెండు.
+
+Lithium atom లో మూడు protons, నాలుగు neutrons, మూడు electrons ఉంటాయి. వరుసగా ఒక్కో shell లో ఉండే electrons, రెండు, ఒకటి.
+
+Beryllium atom లో నాలుగు protons, ఐదు neutrons, నాలుగు electrons ఉంటాయి. వరుసగా ఒక్కో shell లో ఉండే electrons, రెండు, రెండు.
+
+Boron atom లో ఐదు protons, ఆరు neutrons, ఐదు electrons ఉంటాయి. వరుసగా ఒక్కో shell లో ఉండే electrons, రెండు, మూడు.
+
+Carbon atom లో ఆరు protons, ఆరు neutrons, ఆరు electrons ఉంటాయి. వరుసగా ఒక్కో shell లో ఉండే electrons, రెండు, నాలుగు.
+
+Nitrogen atom లో ఏడు protons, ఏడు neutrons, ఏడు electrons ఉంటాయి. వరుసగా ఒక్కో shell లో ఉండే electrons, రెండు, ఐదు.
+
+Oxygen atom లో ఎనిమిది protons, ఎనిమిది neutrons, ఎనిమిది electrons ఉంటాయి. వరుసగా ఒక్కో shell లో ఉండే electrons, రెండు, ఆరు.
+
+Fluorine atom లో తొమ్మిది protons, పది neutrons, తొమ్మిది electrons ఉంటాయి. వరుసగా ఒక్కో shell లో ఉండే electrons, రెండు, ఏడు.
+
+Neon atom లో పది protons, పది neutrons, పది electrons ఉంటాయి. వరుసగా ఒక్కో shell లో ఉండే electrons, రెండు, ఎనిమిది.
+
+Sodium atom లో పదకొండు protons, పన్నెండు neutrons, పదకొండు electrons ఉంటాయి. వరుసగా ఒక్కో shell లో ఉండే electrons, రెండు, ఎనిమిది, ఒకటి.
+
+Magnesium atom లో పన్నెండు protons, పన్నెండు neutrons, పన్నెండు electrons ఉంటాయి. వరుసగా ఒక్కో shell లో ఉండే electrons, రెండు, ఎనిమిది, రెండు.
+
+Aluminium atom లో పదమూడు protons, పద్నాలుగు neutrons, పదమూడు electrons ఉంటాయి. వరుసగా ఒక్కో shell లో ఉండే electrons, రెండు, ఎనిమిది, మూడు.
+
+Silicon atom లో పద్నాలుగు protons, పద్నాలుగు neutrons, పద్నాలుగు electrons ఉంటాయి. వరుసగా ఒక్కో shell లో ఉండే electrons, రెండు, ఎనిమిది, నాలుగు.
+
+Phosphorus atom లో పదిహేను protons, పదహారు neutrons, పదిహేను electrons ఉంటాయి. వరుసగా ఒక్కో shell లో ఉండే electrons, రెండు, ఎనిమిది, ఐదు.
+
+Sulphur atom లో పదహారు protons, పదహారు neutrons, పదహారు electrons ఉంటాయి. వరుసగా ఒక్కో shell లో ఉండే electrons, రెండు, ఎనిమిది, ఆరు.
+
+Chlorine atom లో పదిహేడు protons, పందొమ్మిది neutrons, పదిహేడు electrons ఉంటాయి. వరుసగా ఒక్కో shell లో ఉండే electrons, రెండు, ఎనిమిది, ఏడు.
+
+Argon atom లో పద్దెనిమిది protons, ఇరవై రెండు neutrons, పద్దెనిమిది electrons ఉంటాయి. వరుసగా ఒక్కో shell లో ఉండే electrons, రెండు, ఎనిమిది, ఎనిమిది.
+
+Potassium atom లో పందొమ్మిది protons, ఇరవై neutrons, పందొమ్మిది electrons ఉంటాయి. వరుసగా ఒక్కో shell లో ఉండే electrons, రెండు, ఎనిమిది, ఎనిమిది, ఒకటి.
+
+Calcium atom లో ఇరవై protons, ఇరవై neutrons, ఇరవై electrons ఉంటాయి. వరుసగా ఒక్కో shell లో ఉండే electrons, రెండు, ఎనిమిది, ఎనిమిది, రెండు.
+
+Scandium atom లో ఇరవై ఒక్క protons, ఇరవై నాలుగు neutrons, ఇరవై ఒక్క electrons ఉంటాయి. వరుసగా ఒక్కో shell లో ఉండే electrons, రెండు, ఎనిమిది, తొమ్మిది, రెండు.
+
+Titanium atom లో ఇరవై రెండు protons, ఇరవై ఆరు neutrons, ఇరవై రెండు electrons ఉంటాయి. వరుసగా ఒక్కో shell లో ఉండే electrons, రెండు, ఎనిమిది, పది, రెండు.
+
+Vanadium atom లో ఇరవై మూడు protons, ఇరవై ఎనిమిది neutrons, ఇరవై మూడు electrons ఉంటాయి. వరుసగా ఒక్కో shell లో ఉండే electrons, రెండు, ఎనిమిది, పదకొండు, రెండు.
+
+Chromium atom లో ఇరవై నాలుగు protons, ఇరవై ఎనిమిది neutrons, ఇరవై నాలుగు electrons ఉంటాయి. వరుసగా ఒక్కో shell లో ఉండే electrons, రెండు, ఎనిమిది, పదమూడు, ఒకటి.
+
+Manganese atom లో ఇరవై ఐదు protons, ముప్పై neutrons, ఇరవై ఐదు electrons ఉంటాయి. వరుసగా ఒక్కో shell లో ఉండే electrons, రెండు, ఎనిమిది, పదమూడు, రెండు.
+
+Iron atom లో ఇరవై ఆరు protons, ముప్పై neutrons, ఇరవై ఆరు electrons ఉంటాయి. వరుసగా ఒక్కో shell లో ఉండే electrons, రెండు, ఎనిమిది, పద్నాలుగు, రెండు.
+
+Cobalt atom లో ఇరవై ఏడు protons, ముప్పై రెండు neutrons, ఇరవై ఏడు electrons ఉంటాయి. వరుసగా ఒక్కో shell లో ఉండే electrons, రెండు, ఎనిమిది, పదిహేను, రెండు.
+
+Nickel atom లో ఇరవై ఎనిమిది protons, ముప్పై ఒక్క neutrons, ఇరవై ఎనిమిది electrons ఉంటాయి. వరుసగా ఒక్కో shell లో ఉండే electrons, రెండు, ఎనిమిది, పదహారు, రెండు.
+
+Copper atom లో ఇరవై తొమ్మిది protons, ముప్పై ఐదు neutrons, ఇరవై తొమ్మిది electrons ఉంటాయి. వరుసగా ఒక్కో shell లో ఉండే electrons, రెండు, ఎనిమిది, పద్దెనిమిది, ఒకటి.
+
+Zinc atom లో ముప్పై protons, ముప్పై ఐదు neutrons, ముప్పై electrons ఉంటాయి. వరుసగా ఒక్కో shell లో ఉండే electrons, రెండు, ఎనిమిది, పద్దెనిమిది, రెండు.
+
+Fantastic! నువ్వు మూడు stars గెలిచావు!
+
+Great work! నీకు రెండు stars వచ్చాయి!
+
+మంచి ప్రయత్నం! నీకు ఒక star వచ్చింది. మళ్ళీ ఆడి ఇంకా ఎక్కువ stars గెలుచుకో!
+
+Practice చేస్తూ ఉండు, నువ్వు తప్పకుండా ఇంకా బాగా చేస్తావు!
+
+మొత్తం ప్రశ్నలు,
+
+మొదటిసారే నువ్వు correct గా చెప్పినవి,
+
+వాటిలో నువ్వు correct గా చెప్పినవి,
+
+నువ్వు superstar scientist వి!
+
+Great work, చాలా బాగా చేశావు!
+
+మంచి ప్రయత్నం, ఇంకొంచెం practice చెయ్యి!
+
+Practice చేస్తూనే ఉండు, తప్పకుండా వస్తుంది!
+
+ప్రతి జవాబు ఎందుకు correct, ఎందుకు wrong అని వినాలంటే, అన్ని వివరణలు విను అనే button ని tap చెయ్యి.
+
+నువ్వు ఎంచుకున్న జవాబు,
+
+అది correct!
+
+అది correct కాదు. సరైన జవాబు,

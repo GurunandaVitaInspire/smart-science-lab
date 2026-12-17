@@ -90,18 +90,22 @@ function toggleFull() {
 }
 
 /** Next button with a countdown bar that presses itself. */
-export function autoNext(btn, ms, fn) {
+export function autoNext(btn, ms, fn, told) {
   let done = false, timer = null;
   const go = () => { if (done) return; done = true; clearTimeout(timer); fn(); };
-  btn.style.setProperty('--t', ms + 'ms');
-  btn.classList.remove('counting'); void btn.offsetWidth; btn.classList.add('counting');
   btn.onclick = () => { audio.tap(); go(); };
   const tick = () => {
     if (done) return;
     if (document.hidden || !btn.isConnected || btn.offsetParent === null) { timer = setTimeout(tick, 800); return; }
     go();
   };
-  timer = setTimeout(tick, ms);
+  const count = () => {
+    if (done) return;
+    btn.style.setProperty('--t', ms + 'ms');
+    btn.classList.remove('counting'); void btn.offsetWidth; btn.classList.add('counting');
+    timer = setTimeout(tick, ms);
+  };
+  if (told) told.then(count); else count(); // told: what is being read aloud, so it is never cut off
   return { cancel() { done = true; clearTimeout(timer); btn.classList.remove('counting'); }, go };
 }
 

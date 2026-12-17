@@ -1,0 +1,5640 @@
+{
+ "lines": [
+  {
+   "n": "001",
+   "part": 1,
+   "key": "welcome",
+   "en": "Welcome to Smart Science Lab! Pick a game from the belt.",
+   "te": "Smart Science Lab కి welcome! Belt మీద నుంచి నీకు నచ్చిన game ని ఎంచుకో."
+  },
+  {
+   "n": "002",
+   "part": 1,
+   "key": "tour:0",
+   "en": "Hi, I'm Ravi! I'm your lab buddy. Today we will learn Atoms and Molecules by playing games. Let me show you around!",
+   "te": "హాయ్, నేను రవి! నేను నీ lab buddy ని. ఈ రోజు మనం games ఆడుతూ Atoms and Molecules నేర్చుకుందాం. రా, నీకు అన్నీ చూపిస్తాను!"
+  },
+  {
+   "n": "003",
+   "part": 1,
+   "key": "tour:1",
+   "en": "The game belt. Every plate on this belt is a game. Hover to stop it, flick it to spin, and tap a plate to open it.",
+   "te": "ఇది game belt. దీని మీద ఉన్న ప్రతి plate ఒక game. Belt ని ఆపాలంటే దాని మీద mouse ఉంచు, తిప్పాలంటే పక్కకి జరుపు, game ని open చెయ్యాలంటే plate ని tap చెయ్యి."
+  },
+  {
+   "n": "004",
+   "part": 1,
+   "key": "tour:2",
+   "en": "Ring colours. The colour of a plate's ring tells you how hard the game is, from Explore to Challenge.",
+   "te": "ఇవి ring colours. Plate చుట్టూ ఉన్న ring colour చూస్తే, ఆ game ఎంత కష్టమో నీకు తెలుస్తుంది. Easy నుంచి challenge వరకు అన్నీ ఉన్నాయి."
+  },
+  {
+   "n": "005",
+   "part": 1,
+   "key": "tour:3",
+   "en": "Five games. Element Quiz, Latin Names, Ions, Criss-Cross, and Laws and Masses. The stars you win in each game show here.",
+   "te": "ఇక్కడ ఐదు games ఉన్నాయి. Element Quiz, Latin Names, Ions, Criss-Cross, ఇంకా Laws and Masses. ప్రతి game లో నువ్వు గెలిచిన stars ఇక్కడే కనిపిస్తాయి."
+  },
+  {
+   "n": "006",
+   "part": 1,
+   "key": "tour:4",
+   "en": "Element Lab. Open the Element Lab to spin all 30 elements in 3D: how they really look, and how their atoms are built.",
+   "te": "ఇది Element Lab. దీన్ని open చేస్తే, ముప్పై elements ని 3D లో తిప్పి చూడొచ్చు. అవి నిజంగా ఎలా ఉంటాయో, వాటి atoms లోపల ఎలా ఉంటాయో తెలుసుకోవచ్చు."
+  },
+  {
+   "n": "007",
+   "part": 1,
+   "key": "tour:5",
+   "en": "Two ways to play. Play while you learn explains every answer choice as you go. Test your knowledge lets you answer on your own, then explains every answer at the end.",
+   "te": "ఆడటానికి రెండు పద్ధతులు ఉన్నాయి. ఆడుతూ నేర్చుకో అనే mode లో, ప్రతి జవాబుని అప్పటికప్పుడే వివరిస్తాను. నీ జ్ఞానాన్ని పరీక్షించుకో అనే mode లో, ముందు నువ్వే జవాబులు చెప్పాలి, చివర్లో అన్నీ వివరిస్తాను."
+  },
+  {
+   "n": "008",
+   "part": 1,
+   "key": "tour:6",
+   "en": "Your controls. Switch between English and Telugu, light and dark, and turn the music, sounds or my voice on and off. The gear opens Settings for voices.",
+   "te": "ఇవి నీ controls. ఇక్కడ English, తెలుగు మధ్య మార్చుకోవచ్చు. Light, dark కూడా మార్చుకోవచ్చు. Music, sounds, నా voice, వీటిని on లేదా off చెయ్యొచ్చు. Voice settings కావాలంటే gear button ని నొక్కు."
+  },
+  {
+   "n": "009",
+   "part": 1,
+   "key": "tour:7",
+   "en": "Let's play! Tap Start with elements, or pick any plate on the belt. You can call me again with the Guide button.",
+   "te": "ఇక ఆడదాం! మూలకాలతో మొదలుపెట్టు అనే button ని tap చెయ్యి, లేదా belt మీద నీకు నచ్చిన plate ని ఎంచుకో. నేను మళ్ళీ కావాలంటే, గైడ్ button నొక్కి పిలువు."
+  },
+  {
+   "n": "010",
+   "part": 1,
+   "key": "tour:end",
+   "en": "Have fun, scientist!",
+   "te": "బాగా enjoy చెయ్యి, చిన్న scientist!"
+  },
+  {
+   "n": "011",
+   "part": 1,
+   "key": "test",
+   "en": "Hello! I am Ravi, your lab buddy. Let us learn chemistry together.",
+   "te": "హలో! నేను రవి, నీ lab buddy ని. రా, మనం కలిసి chemistry నేర్చుకుందాం."
+  },
+  {
+   "n": "012",
+   "part": 2,
+   "key": "peek:elements",
+   "en": "Element Quiz. Names, symbols and atomic numbers of elements 1 to 30.",
+   "te": "Element Quiz. ఒకటి నుంచి ముప్పై వరకు ఉన్న elements పేర్లు, symbols, atomic numbers ఇందులో నేర్చుకుంటావు."
+  },
+  {
+   "n": "013",
+   "part": 2,
+   "key": "peek:latin",
+   "en": "Latin Names. Drag each element to its Latin name and symbol.",
+   "te": "Latin Names. ప్రతి element ని దాని Latin పేరు, symbol దగ్గరికి drag చెయ్యాలి."
+  },
+  {
+   "n": "014",
+   "part": 2,
+   "key": "peek:ions",
+   "en": "Ions. Valency, name and formula of 14 ions.",
+   "te": "Ions. పద్నాలుగు ions కి valency, పేరు, formula కనిపెట్టాలి."
+  },
+  {
+   "n": "015",
+   "part": 2,
+   "key": "peek:cross",
+   "en": "Criss-Cross. Cross the valencies, add brackets, cut down and build the formula.",
+   "te": "Criss-Cross. Valencies ని cross చేసి, brackets పెట్టి, cut down చేసి, formula తయారు చెయ్యాలి."
+  },
+  {
+   "n": "016",
+   "part": 2,
+   "key": "peek:laws",
+   "en": "Laws & Masses. Conservation of mass, constant proportions, Dalton, atomicity and molecular mass.",
+   "te": "Laws and Masses. Conservation of mass, constant proportions, Dalton చెప్పిన theory, atomicity, molecular mass, ఇవన్నీ ఇందులో ఉన్నాయి."
+  },
+  {
+   "n": "017",
+   "part": 2,
+   "key": "peek:lab",
+   "en": "Element Lab. Spin elements 1 to 30 in 3D: how the real element looks, and its atom.",
+   "te": "Element Lab. ముప్పై elements ని 3D లో తిప్పి చూడు. నిజమైన element ఎలా ఉంటుందో, దాని atom ఎలా ఉంటుందో తెలుసుకో."
+  },
+  {
+   "n": "018",
+   "part": 2,
+   "key": "how:elements",
+   "en": "How to play. Read the question about the element. Tap the right answer. Watch the capital and small letters. Answer to see the atom of the element in 3D.",
+   "te": "ఎలా ఆడాలో విను. Element గురించి వచ్చిన ప్రశ్నని చదువు. సరైన జవాబుని tap చెయ్యి. Capital, small అక్షరాలని జాగ్రత్తగా చూడు. జవాబు చెప్పాక ఆ element atom ని 3D లో చూడొచ్చు."
+  },
+  {
+   "n": "019",
+   "part": 2,
+   "key": "how:latin",
+   "en": "How to play. Drag a Latin name to its element. Or tap a name, then tap the box. Finish a board to win glitter stars.",
+   "te": "ఎలా ఆడాలో విను. ఒక Latin పేరుని దాని element దగ్గరికి drag చెయ్యి. లేదా ముందు పేరుని tap చేసి, తర్వాత box ని tap చెయ్యి. Board మొత్తం పూర్తి చేస్తే glitter stars గెలుస్తావు."
+  },
+  {
+   "n": "020",
+   "part": 2,
+   "key": "how:ions",
+   "en": "How to play. Find the valency, name or formula of the ion. Red glow is a positive ion (cation), blue glow a negative ion (anion). Spin the 3D ion to see its atoms.",
+   "te": "ఎలా ఆడాలో విను. Ion కి valency, పేరు, లేదా formula కనిపెట్టు. ఎర్రగా మెరిస్తే అది positive ion, అంటే cation. నీలంగా మెరిస్తే అది negative ion, అంటే anion. 3D ion ని తిప్పి, దాని atoms ని చూడు."
+  },
+  {
+   "n": "021",
+   "part": 2,
+   "key": "how:cross",
+   "en": "How to play. Drag each valency number across to the other ion. Add brackets for a group taken 2 or 3 times. Cut down if both numbers are the same. Tap \"Formula ready\" to make the compound.",
+   "te": "ఎలా ఆడాలో విను. ప్రతి valency number ని అవతలి ion దగ్గరికి drag చెయ్యి. ఒక group రెండు లేదా మూడు సార్లు వస్తే brackets పెట్టు. రెండు సంఖ్యలు ఒకటే అయితే cut down చెయ్యి. చివర్లో ఫార్ములా సిద్ధం button ని tap చేస్తే compound తయారవుతుంది."
+  },
+  {
+   "n": "022",
+   "part": 2,
+   "key": "how:laws",
+   "en": "How to play. Answer questions on the laws of chemistry. Some questions use a number keypad. Atomic masses are shown on the 3D models.",
+   "te": "ఎలా ఆడాలో విను. Chemistry laws మీద వచ్చే ప్రశ్నలకి జవాబులు చెప్పు. కొన్ని ప్రశ్నలకి number keypad ఉంటుంది. Atomic masses అన్నీ 3D models మీద కనిపిస్తాయి."
+  },
+  {
+   "n": "023",
+   "part": 2,
+   "key": "how:mode",
+   "en": "Choose Play while you learn, or Test your knowledge.",
+   "te": "ఇప్పుడు ఆడుతూ నేర్చుకో, లేదా నీ జ్ఞానాన్ని పరీక్షించుకో, ఈ రెండిట్లో ఒక mode ని ఎంచుకో."
+  },
+  {
+   "n": "024",
+   "part": 2,
+   "key": "mode:learn",
+   "en": "Play while you learn. Get help at every question. After each answer, every choice is explained, aloud and in writing.",
+   "te": "ఆడుతూ నేర్చుకో. ప్రతి ప్రశ్న దగ్గర నీకు help దొరుకుతుంది. నువ్వు జవాబు చెప్పిన తర్వాత, ప్రతి option ని చదివి వివరిస్తాను."
+  },
+  {
+   "n": "025",
+   "part": 2,
+   "key": "mode:test",
+   "en": "Test your knowledge. Choose one answer for each question with no hints. At the end, every answer is explained, right and wrong.",
+   "te": "నీ జ్ఞానాన్ని పరీక్షించుకో. Hints ఏమీ ఉండవు, ప్రతి ప్రశ్నకి ఒక్క జవాబు మాత్రమే ఎంచుకోవాలి. Correct అయినా, wrong అయినా, చివర్లో అన్ని జవాబులని వివరిస్తాను."
+  },
+  {
+   "n": "026",
+   "part": 3,
+   "key": "lesson:elements:0",
+   "en": "What is an element? An element is a pure substance made of only one kind of atom. Hydrogen, oxygen, iron and gold are elements. Scientists know 118 elements, and in this game you will learn the first 30.",
+   "te": "Element అంటే ఏమిటి? Element అంటే తెలుగులో మూలకం. ఒకే రకమైన atoms తో తయారైన pure substance ని element అంటారు. Hydrogen, oxygen, iron, gold, ఇవన్నీ elements. Scientists కి మొత్తం నూట పద్దెనిమిది elements తెలుసు. ఈ game లో నువ్వు మొదటి ముప్పై elements నేర్చుకుంటావు."
+  },
+  {
+   "n": "027",
+   "part": 3,
+   "key": "lesson:elements:1",
+   "en": "Atomic number. Every atom has protons in its centre, called the nucleus. The number of protons is the atomic number. Hydrogen has 1 proton, so its atomic number is 1. Carbon has 6, so its atomic number is 6.",
+   "te": "Atomic number, అంటే పరమాణు సంఖ్య. ప్రతి atom మధ్యలో nucleus ఉంటుంది, దానిలో protons ఉంటాయి. ఎన్ని protons ఉన్నాయో, అదే దాని atomic number. Hydrogen లో ఒక proton ఉంది, కాబట్టి దాని atomic number one. Carbon లో ఆరు protons ఉన్నాయి, కాబట్టి దాని atomic number six."
+  },
+  {
+   "n": "028",
+   "part": 3,
+   "key": "lesson:elements:2",
+   "en": "Atomic number is not atomic mass. Do not mix up atomic number and atomic mass. Carbon has atomic number 6 but atomic mass 12, because the mass also counts the neutrons. Many trick answers in this game are atomic masses.",
+   "te": "Atomic number వేరు, atomic mass వేరు. ఈ రెండింటినీ కలిపేసి confuse అవ్వకు. Carbon atomic number six, కానీ దాని atomic mass twelve. ఎందుకంటే mass లో neutrons ని కూడా లెక్కపెడతారు. ఈ game లో చాలా trick జవాబులు నిజానికి atomic masses, కాబట్టి జాగ్రత్త!"
+  },
+  {
+   "n": "029",
+   "part": 3,
+   "key": "lesson:elements:3",
+   "en": "Symbols. Each element has a short symbol of one or two letters. The first letter is always a capital letter. The second letter is always small. So sodium is capital N, small a: Na. Never NA or na.",
+   "te": "Symbols, అంటే సంకేతాలు. ప్రతి element కి ఒకటి లేదా రెండు అక్షరాలతో చిన్న symbol ఉంటుంది. మొదటి అక్షరం ఎప్పుడూ capital లోనే ఉంటుంది. రెండో అక్షరం ఎప్పుడూ small లోనే ఉంటుంది. ఉదాహరణకి, Sodium symbol capital N, small A. రెండూ capital గా రాసినా తప్పే, రెండూ small గా రాసినా తప్పే."
+  },
+  {
+   "n": "030",
+   "part": 3,
+   "key": "lesson:elements:4",
+   "en": "Symbols that look alike. Be careful: Co is cobalt, but CO with two capitals is carbon monoxide, a compound of carbon and oxygen. Mg is magnesium and Mn is manganese. One small letter changes the element.",
+   "te": "ఒకేలా కనిపించే symbols. ఇక్కడ జాగ్రత్తగా ఉండు! Capital C, small O అంటే cobalt. కానీ C, O రెండూ capital అయితే అది carbon monoxide, అంటే carbon, oxygen కలిసిన compound. Capital M, small G అంటే magnesium. Capital M, small N అంటే manganese. ఒక్క చిన్న అక్షరం మారితే చాలు, element మొత్తం మారిపోతుంది!"
+  },
+  {
+   "n": "031",
+   "part": 3,
+   "key": "lesson:elements:5",
+   "en": "Let us play. Read each question, look at the real element in 3D, and pick the answer. After each answer you will see the atom of that element, with its protons, neutrons and electrons.",
+   "te": "ఇక ఆడదాం! ప్రతి ప్రశ్నని చదువు, నిజమైన element ని 3D లో చూడు, తర్వాత జవాబుని ఎంచుకో. నువ్వు జవాబు చెప్పాక, ఆ element atom కనిపిస్తుంది. దానిలో ఉన్న protons, neutrons, electrons అన్నీ చూడొచ్చు."
+  },
+  {
+   "n": "032",
+   "part": 3,
+   "key": "lesson:latin:0",
+   "en": "Why some symbols look strange. Most symbols come from the English name, like O for oxygen. But some come from old Latin names. That is why the symbol of sodium is Na and the symbol of iron is Fe.",
+   "te": "కొన్ని symbols ఎందుకు వింతగా ఉంటాయి? చాలా symbols వాటి English పేరు నుంచే వస్తాయి, oxygen కి O లాగా. కానీ కొన్ని symbols పాత Latin పేర్ల నుంచి వచ్చాయి. అందుకే sodium symbol N A అని, iron symbol F E అని ఉంటుంది."
+  },
+  {
+   "n": "033",
+   "part": 3,
+   "key": "lesson:latin:1",
+   "en": "Five Latin names, part one. Gold is Aurum, so its symbol is Au. Silver is Argentum, Ag. Iron is Ferrum, Fe. Sodium is Natrium, Na. Potassium is Kalium, K.",
+   "te": "ఐదు Latin పేర్లు, మొదటి భాగం. Gold అంటే బంగారం, Latin లో Aurum, symbol A U. Silver అంటే వెండి, Latin లో Argentum, symbol A G. Iron అంటే ఇనుము, Latin లో Ferrum, symbol F E. Sodium ని Latin లో Natrium అంటారు, symbol N A. Potassium ని Latin లో Kalium అంటారు, symbol K."
+  },
+  {
+   "n": "034",
+   "part": 3,
+   "key": "lesson:latin:2",
+   "en": "Five Latin names, part two. Copper is Cuprum, Cu. Mercury is Hydrargyrum, Hg. Lead is Plumbum, Pb. Tin is Stannum, Sn. Tungsten is Wolfram, W.",
+   "te": "ఐదు Latin పేర్లు, రెండో భాగం. Copper అంటే రాగి, Latin లో Cuprum, symbol C U. Mercury అంటే పాదరసం, Latin లో Hydrargyrum, symbol H G. Lead అంటే సీసం, Latin లో Plumbum, symbol P B. Tin అంటే తగరం, Latin లో Stannum, symbol S N. Tungsten ని Latin లో Wolfram అంటారు, symbol W."
+  },
+  {
+   "n": "035",
+   "part": 3,
+   "key": "lesson:latin:3",
+   "en": "A memory trick. Plumbers once worked with lead pipes, which is why lead is Plumbum. Ferrum gives us the word ferrous. Look for these links and the symbols become easy.",
+   "te": "గుర్తుపెట్టుకోవడానికి ఒక చిన్న trick. పూర్వం plumbers, lead pipes తో పని చేసేవాళ్ళు. Lead ని Latin లో Plumbum అంటారు, ఆ link గుర్తుపెట్టుకో. Ferrous అనే మాట కూడా Ferrum నుంచే వచ్చింది. ఇలాంటి links వెతుక్కుంటే, symbols చాలా easy గా గుర్తుంటాయి."
+  },
+  {
+   "n": "036",
+   "part": 3,
+   "key": "lesson:latin:4",
+   "en": "Let us play. Drag each Latin name to its element, or tap a name and then tap the box. A wrong drop jumps back and the right box glows.",
+   "te": "ఇక ఆడదాం! ప్రతి Latin పేరుని దాని element దగ్గరికి drag చెయ్యి. లేదా ముందు పేరుని tap చేసి, తర్వాత box ని tap చెయ్యి. తప్పు box లో వేస్తే అది వెనక్కి వచ్చేస్తుంది, సరైన box మెరుస్తుంది."
+  },
+  {
+   "n": "037",
+   "part": 3,
+   "key": "lesson:ions:0",
+   "en": "What is an ion? An ion is an atom or a group of atoms that carries an electric charge. Atoms become ions when they lose or gain electrons.",
+   "te": "Ion అంటే ఏమిటి? Electric charge ఉన్న atom ని, లేదా atoms group ని ion అంటారు. తెలుగులో దీన్ని అయాను అంటాం. Atoms తమ electrons ని పోగొట్టుకున్నప్పుడు, లేదా కొత్త electrons ని తీసుకున్నప్పుడు ions గా మారతాయి."
+  },
+  {
+   "n": "038",
+   "part": 3,
+   "key": "lesson:ions:1",
+   "en": "Cations and anions. When an atom loses electrons it becomes positive. A positive ion is a cation, like Na^+ and Mg^2+. When an atom gains electrons it becomes negative. A negative ion is an anion, like Cl^− and O^2−.",
+   "te": "Cations, ఇంకా anions. ఒక atom electrons ని పోగొట్టుకుంటే, అది positive గా మారుతుంది. Positive ion ని cation అంటారు, N A plus, లేదా M G, two plus లాగా. ఒక atom electrons ని తీసుకుంటే, అది negative గా మారుతుంది. Negative ion ని anion అంటారు, C L minus, లేదా O, two minus లాగా."
+  },
+  {
+   "n": "039",
+   "part": 3,
+   "key": "lesson:ions:2",
+   "en": "Valency. The valency of an ion is the size of its charge. Na^+ has valency 1, Ca^2+ has valency 2 and Al^3+ has valency 3. The sign does not matter for valency, only the number.",
+   "te": "Valency, అంటే సంయోజకత. Ion మీద ఎంత charge ఉందో, అదే దాని valency. N A plus కి valency one. C A, two plus కి valency two. A L, three plus కి valency three. Valency చెప్పేటప్పుడు plus, minus చూడనవసరం లేదు, number ని మాత్రమే చూడాలి."
+  },
+  {
+   "n": "040",
+   "part": 3,
+   "key": "lesson:ions:3",
+   "en": "Polyatomic ions. Some ions are groups of atoms that stay together and share one charge. These are polyatomic ions: NH4^+ ammonium, OH^− hydroxide, NO3^− nitrate, SO4^2− sulphate, CO3^2− carbonate and PO4^3− phosphate.",
+   "te": "Polyatomic ions. కొన్ని ions లో చాలా atoms ఒక group గా కలిసి ఉండి, ఒకే charge ని పంచుకుంటాయి. వాటినే polyatomic ions అంటారు. అవి ఏంటంటే, N H four, one plus, ammonium. O H minus, hydroxide. N O three, one minus, nitrate. S O four, two minus, sulphate. C O three, two minus, carbonate. P O four, three minus, phosphate."
+  },
+  {
+   "n": "041",
+   "part": 3,
+   "key": "lesson:ions:4",
+   "en": "A common trap. In NO3^− the 3 tells you there are three oxygen atoms. It is not the charge. The charge is 1−, so the valency of nitrate is 1. Always read the charge.",
+   "te": "అందరూ పడిపోయే ఒక trap. N O three, one minus లో three అంటే, మూడు oxygen atoms ఉన్నాయని అర్థం. అది charge కాదు. దాని charge one minus, కాబట్టి nitrate valency one. ఎప్పుడూ charge నే చూడాలి, గుర్తుపెట్టుకో."
+  },
+  {
+   "n": "042",
+   "part": 3,
+   "key": "lesson:ions:5",
+   "en": "Names that end in -ide. A single non-metal ion gets the ending -ide. Chlorine becomes chloride, oxygen becomes oxide. Groups with oxygen often end in -ate, like nitrate and sulphate.",
+   "te": "పేరు చివర ఐడ్ అని వచ్చే ions. ఒకే non-metal atom తో వచ్చిన ion పేరు, చివర్లో ఐడ్ అని ముగుస్తుంది. Chlorine, chloride గా మారుతుంది. Oxygen, oxide గా మారుతుంది. Oxygen ఉన్న groups పేర్లు చాలాసార్లు ఏట్ అని ముగుస్తాయి, nitrate, sulphate లాగా."
+  },
+  {
+   "n": "043",
+   "part": 3,
+   "key": "lesson:cross:0",
+   "en": "Building a formula. A compound has no overall charge. So the positive and negative ions must balance. The criss-cross method finds how many of each ion we need.",
+   "te": "Formula ని ఎలా తయారు చెయ్యాలి? ఏ compound కి అయినా, మొత్తం మీద charge ఉండదు. కాబట్టి positive ions, negative ions రెండూ balance అవ్వాలి. ప్రతి ion ఎన్ని కావాలో, criss-cross method తో మనం తెలుసుకోవచ్చు."
+  },
+  {
+   "n": "044",
+   "part": 3,
+   "key": "lesson:cross:1",
+   "en": "Step one: write the ions. Write the cation first and the anion second, with their valencies. For aluminium oxide: Al^3+ has valency 3 and O^2− has valency 2.",
+   "te": "Step one, ions ని రాయడం. ముందు cation ని రాయి, తర్వాత anion ని రాయి. వాటి valency కూడా రాయి. Aluminium oxide ని చూద్దాం. A L, three plus కి valency three. O, two minus కి valency two."
+  },
+  {
+   "n": "045",
+   "part": 3,
+   "key": "lesson:cross:2",
+   "en": "Step two: cross over. Move each valency across to the other ion and write it below. The 3 of aluminium goes under oxygen, and the 2 of oxygen goes under aluminium. We get Al2O3.",
+   "te": "Step two, cross చెయ్యడం. ప్రతి valency ని అవతలి ion వైపు తీసుకెళ్ళి, దాని కింద రాయాలి. Aluminium దగ్గర ఉన్న three, oxygen కిందకి వెళ్తుంది. Oxygen దగ్గర ఉన్న two, aluminium కిందకి వెళ్తుంది. అప్పుడు మనకి A L two O three వస్తుంది."
+  },
+  {
+   "n": "046",
+   "part": 3,
+   "key": "lesson:cross:3",
+   "en": "Step three: brackets. If a group of atoms like OH or SO4 is taken two or three times, put it in brackets: Ca(OH)2. A group taken only once needs no brackets.",
+   "te": "Step three, brackets. O H, లేదా S O four లాంటి group రెండు లేదా మూడు సార్లు వస్తే, దాన్ని brackets లో పెట్టాలి. ఉదాహరణకి, C A, bracket లో O H, two. Group ఒక్కసారి మాత్రమే వస్తే, brackets అవసరం లేదు."
+  },
+  {
+   "n": "047",
+   "part": 3,
+   "key": "lesson:cross:4",
+   "en": "Step four: cut down. If both numbers are the same, cut them down. Calcium oxide gives Ca2O2, which becomes CaO. The number 1 is never written.",
+   "te": "Step four, cut down చెయ్యడం, అంటే సూక్ష్మీకరించడం. రెండు సంఖ్యలు ఒకటే అయితే, వాటిని cut down చెయ్యాలి. Calcium oxide కి ముందు C A two O two వస్తుంది. Cut down చేశాక, అది C A O అవుతుంది. Number one ని మనం ఎప్పుడూ రాయము."
+  },
+  {
+   "n": "048",
+   "part": 3,
+   "key": "lesson:cross:5",
+   "en": "Let us play. Drag each valency number across, add brackets or cut down when needed, then tap Formula ready.",
+   "te": "ఇక ఆడదాం! ప్రతి valency number ని అవతలి వైపుకి drag చెయ్యి. అవసరమైతే brackets పెట్టు, లేదా cut down చెయ్యి. అంతా అయిపోయాక, ఫార్ములా సిద్ధం అనే button ని tap చెయ్యి."
+  },
+  {
+   "n": "049",
+   "part": 3,
+   "key": "lesson:laws:0",
+   "en": "Law of conservation of mass. Antoine Lavoisier showed that mass is neither created nor destroyed in a chemical reaction. The total mass of the products equals the total mass of the reactants.",
+   "te": "Law of conservation of mass, అంటే ద్రవ్యరాశి నిత్యత్వ నియమం. Chemical reaction లో mass కొత్తగా పుట్టదు, ఉన్నది నాశనం అవ్వదు అని Antoine Lavoisier నిరూపించారు. Products మొత్తం mass, reactants మొత్తం mass కి సమానంగా ఉంటుంది."
+  },
+  {
+   "n": "050",
+   "part": 3,
+   "key": "lesson:laws:1",
+   "en": "Law of constant proportions. Joseph Proust showed that a compound always has its elements in the same ratio by mass. In water, hydrogen and oxygen are always in the ratio 1 : 8 by mass, wherever the water comes from.",
+   "te": "Law of constant proportions, అంటే స్థిర అనుపాత నియమం. ఒక compound లో elements ఎప్పుడూ ఒకే mass ratio లో ఉంటాయని Joseph Proust నిరూపించారు. నీళ్ళలో hydrogen, oxygen ఎప్పుడూ one is to eight mass ratio లోనే ఉంటాయి. ఆ నీళ్ళు ఎక్కడి నుంచి వచ్చినా సరే."
+  },
+  {
+   "n": "051",
+   "part": 3,
+   "key": "lesson:laws:2",
+   "en": "Dalton's atomic theory. John Dalton said: all matter is made of tiny particles called atoms. Atoms cannot be created or destroyed in a reaction. Atoms of one element are identical. Atoms combine in small whole-number ratios to form compounds.",
+   "te": "Dalton atomic theory. John Dalton ఏం చెప్పారంటే, ప్రతి పదార్థం atoms అనే చిన్న చిన్న particles తో తయారైంది. Reaction లో atoms ని కొత్తగా పుట్టించలేం, నాశనం చెయ్యలేం. ఒకే element లోని atoms అన్నీ ఒకేలా ఉంటాయి. Atoms చిన్న whole number ratio లో కలిసి compounds ని తయారు చేస్తాయి."
+  },
+  {
+   "n": "052",
+   "part": 3,
+   "key": "lesson:laws:3",
+   "en": "Atomicity. Atomicity is the number of atoms in one molecule of an element. Argon has 1, so it is monoatomic. Chlorine Cl2 is diatomic, ozone O3 is triatomic, and phosphorus P4 is tetra-atomic.",
+   "te": "Atomicity, అంటే పరమాణుకత. ఒక element molecule లో ఎన్ని atoms ఉన్నాయో, అదే దాని atomicity. Argon లో ఒకే ఒక్క atom ఉంటుంది, కాబట్టి అది monoatomic. Chlorine, C L two, diatomic. Ozone, O three, triatomic. Phosphorus, P four, tetra-atomic."
+  },
+  {
+   "n": "053",
+   "part": 3,
+   "key": "lesson:laws:4",
+   "en": "Molecular mass. To find the molecular mass, add the masses of all the atoms. Water H2O is 1 plus 1 plus 16, which is 18 u. Carbon dioxide CO2 is 12 plus 16 plus 16, which is 44 u.",
+   "te": "Molecular mass, అంటే అణు ద్రవ్యరాశి. ఒక molecule లో ఉన్న అన్ని atoms mass ని కలిపితే, molecular mass వస్తుంది. నీళ్ళు, అంటే H two O. One plus one plus sixteen, మొత్తం eighteen U. Carbon dioxide, అంటే C O two. Twelve plus sixteen plus sixteen, మొత్తం forty-four U."
+  },
+  {
+   "n": "054",
+   "part": 3,
+   "key": "lesson:laws:5",
+   "en": "Let us play. Answer the questions. Some use a number keypad: type the number and press Check. Atomic masses are shown with each question.",
+   "te": "ఇక ఆడదాం! ప్రశ్నలకి జవాబులు చెప్పు. కొన్నింటికి number keypad ఉంటుంది. అక్కడ number ని type చేసి, సరిచూడు అనే button ని నొక్కు. ప్రతి ప్రశ్నతో పాటు atomic masses కూడా కనిపిస్తాయి."
+  },
+  {
+   "n": "055",
+   "part": 4,
+   "key": "cheer:0",
+   "en": "Awesome!",
+   "te": "Awesome! అదిరిపోయింది!"
+  },
+  {
+   "n": "056",
+   "part": 4,
+   "key": "cheer:1",
+   "en": "Brilliant!",
+   "te": "Brilliant! భలే చెప్పావు!"
+  },
+  {
+   "n": "057",
+   "part": 4,
+   "key": "cheer:2",
+   "en": "Super!",
+   "te": "Super! చాలా బాగుంది!"
+  },
+  {
+   "n": "058",
+   "part": 4,
+   "key": "cheer:3",
+   "en": "Excellent!",
+   "te": "Excellent! శభాష్!"
+  },
+  {
+   "n": "059",
+   "part": 4,
+   "key": "cheer:4",
+   "en": "You got it!",
+   "te": "అంతే! సరిగ్గా పట్టేశావు!"
+  },
+  {
+   "n": "060",
+   "part": 4,
+   "key": "cheer:5",
+   "en": "Fantastic!",
+   "te": "Fantastic! అదరగొట్టావు!"
+  },
+  {
+   "n": "061",
+   "part": 4,
+   "key": "cheer:6",
+   "en": "Great job!",
+   "te": "Great job! చాలా బాగా చేశావు!"
+  },
+  {
+   "n": "062",
+   "part": 4,
+   "key": "cheer:7",
+   "en": "Wow, correct!",
+   "te": "Wow, correct! కరెక్ట్‌గా చెప్పావు!"
+  },
+  {
+   "n": "063",
+   "part": 4,
+   "key": "cheer:8",
+   "en": "Perfect!",
+   "te": "Perfect! ఒక్క తప్పు కూడా లేదు!"
+  },
+  {
+   "n": "064",
+   "part": 4,
+   "key": "cheer:9",
+   "en": "Superb!",
+   "te": "Superb! నీకు తిరుగే లేదు!"
+  },
+  {
+   "n": "065",
+   "part": 4,
+   "key": "q",
+   "en": "Question …",
+   "te": "ప్రశ్న నంబర్"
+  },
+  {
+   "n": "066",
+   "part": 4,
+   "key": "key:A",
+   "en": "A:",
+   "te": "Option A."
+  },
+  {
+   "n": "067",
+   "part": 4,
+   "key": "key:B",
+   "en": "B:",
+   "te": "Option B."
+  },
+  {
+   "n": "068",
+   "part": 4,
+   "key": "key:C",
+   "en": "C:",
+   "te": "Option C."
+  },
+  {
+   "n": "069",
+   "part": 4,
+   "key": "key:D",
+   "en": "D:",
+   "te": "Option D."
+  },
+  {
+   "n": "070",
+   "part": 4,
+   "key": "every",
+   "en": "Let's look at every answer.",
+   "te": "ఇప్పుడు ప్రతి జవాబుని ఒక్కొక్కటిగా చూద్దాం."
+  },
+  {
+   "n": "071",
+   "part": 4,
+   "key": "ok",
+   "en": "Correct.",
+   "te": "ఇది correct."
+  },
+  {
+   "n": "072",
+   "part": 4,
+   "key": "no",
+   "en": "Not correct.",
+   "te": "ఇది correct కాదు."
+  },
+  {
+   "n": "073",
+   "part": 4,
+   "key": "retry",
+   "en": "Not quite. The answer is …",
+   "te": "అయ్యో, అది కాదు. సరైన జవాబు ఏంటంటే,"
+  },
+  {
+   "n": "074",
+   "part": 4,
+   "key": "retry:tap",
+   "en": "… Tap it to learn it.",
+   "te": "దాన్ని tap చేసి నేర్చుకో."
+  },
+  {
+   "n": "075",
+   "part": 4,
+   "key": "retry:type",
+   "en": "… Type it on the keypad and press Check.",
+   "te": "దాన్ని keypad మీద type చేసి, సరిచూడు button ని నొక్కు."
+  },
+  {
+   "n": "076",
+   "part": 4,
+   "key": "keypad",
+   "en": "Type the answer on the keypad and press Check.",
+   "te": "నీ జవాబుని keypad మీద type చేసి, సరిచూడు button ని నొక్కు."
+  },
+  {
+   "n": "077",
+   "part": 4,
+   "key": "known",
+   "en": "Now you know it.",
+   "te": "ఇప్పుడు నీకు తెలిసిపోయింది!"
+  },
+  {
+   "n": "078",
+   "part": 5,
+   "key": "n:0",
+   "en": "0",
+   "te": "Zero."
+  },
+  {
+   "n": "079",
+   "part": 5,
+   "key": "n:1",
+   "en": "1",
+   "te": "One."
+  },
+  {
+   "n": "080",
+   "part": 5,
+   "key": "n:2",
+   "en": "2",
+   "te": "Two."
+  },
+  {
+   "n": "081",
+   "part": 5,
+   "key": "n:3",
+   "en": "3",
+   "te": "Three."
+  },
+  {
+   "n": "082",
+   "part": 5,
+   "key": "n:4",
+   "en": "4",
+   "te": "Four."
+  },
+  {
+   "n": "083",
+   "part": 5,
+   "key": "n:5",
+   "en": "5",
+   "te": "Five."
+  },
+  {
+   "n": "084",
+   "part": 5,
+   "key": "n:6",
+   "en": "6",
+   "te": "Six."
+  },
+  {
+   "n": "085",
+   "part": 5,
+   "key": "n:7",
+   "en": "7",
+   "te": "Seven."
+  },
+  {
+   "n": "086",
+   "part": 5,
+   "key": "n:8",
+   "en": "8",
+   "te": "Eight."
+  },
+  {
+   "n": "087",
+   "part": 5,
+   "key": "n:9",
+   "en": "9",
+   "te": "Nine."
+  },
+  {
+   "n": "088",
+   "part": 5,
+   "key": "n:10",
+   "en": "10",
+   "te": "Ten."
+  },
+  {
+   "n": "089",
+   "part": 5,
+   "key": "n:11",
+   "en": "11",
+   "te": "Eleven."
+  },
+  {
+   "n": "090",
+   "part": 5,
+   "key": "n:12",
+   "en": "12",
+   "te": "Twelve."
+  },
+  {
+   "n": "091",
+   "part": 5,
+   "key": "n:13",
+   "en": "13",
+   "te": "Thirteen."
+  },
+  {
+   "n": "092",
+   "part": 5,
+   "key": "n:14",
+   "en": "14",
+   "te": "Fourteen."
+  },
+  {
+   "n": "093",
+   "part": 5,
+   "key": "n:15",
+   "en": "15",
+   "te": "Fifteen."
+  },
+  {
+   "n": "094",
+   "part": 5,
+   "key": "n:16",
+   "en": "16",
+   "te": "Sixteen."
+  },
+  {
+   "n": "095",
+   "part": 5,
+   "key": "n:17",
+   "en": "17",
+   "te": "Seventeen."
+  },
+  {
+   "n": "096",
+   "part": 5,
+   "key": "n:18",
+   "en": "18",
+   "te": "Eighteen."
+  },
+  {
+   "n": "097",
+   "part": 5,
+   "key": "n:19",
+   "en": "19",
+   "te": "Nineteen."
+  },
+  {
+   "n": "098",
+   "part": 5,
+   "key": "n:20",
+   "en": "20",
+   "te": "Twenty."
+  },
+  {
+   "n": "099",
+   "part": 5,
+   "key": "n:21",
+   "en": "21",
+   "te": "Twenty-one."
+  },
+  {
+   "n": "100",
+   "part": 5,
+   "key": "n:22",
+   "en": "22",
+   "te": "Twenty-two."
+  },
+  {
+   "n": "101",
+   "part": 5,
+   "key": "n:23",
+   "en": "23",
+   "te": "Twenty-three."
+  },
+  {
+   "n": "102",
+   "part": 5,
+   "key": "n:24",
+   "en": "24",
+   "te": "Twenty-four."
+  },
+  {
+   "n": "103",
+   "part": 5,
+   "key": "n:25",
+   "en": "25",
+   "te": "Twenty-five."
+  },
+  {
+   "n": "104",
+   "part": 5,
+   "key": "n:26",
+   "en": "26",
+   "te": "Twenty-six."
+  },
+  {
+   "n": "105",
+   "part": 5,
+   "key": "n:27",
+   "en": "27",
+   "te": "Twenty-seven."
+  },
+  {
+   "n": "106",
+   "part": 5,
+   "key": "n:28",
+   "en": "28",
+   "te": "Twenty-eight."
+  },
+  {
+   "n": "107",
+   "part": 5,
+   "key": "n:29",
+   "en": "29",
+   "te": "Twenty-nine."
+  },
+  {
+   "n": "108",
+   "part": 5,
+   "key": "n:30",
+   "en": "30",
+   "te": "Thirty."
+  },
+  {
+   "n": "109",
+   "part": 5,
+   "key": "n:31",
+   "en": "31",
+   "te": "Thirty-one."
+  },
+  {
+   "n": "110",
+   "part": 5,
+   "key": "ans:11.3 g",
+   "en": "11.3 g",
+   "te": "Eleven point three grams."
+  },
+  {
+   "n": "111",
+   "part": 5,
+   "key": "ans:44 g",
+   "en": "44 g",
+   "te": "Forty-four grams."
+  },
+  {
+   "n": "112",
+   "part": 5,
+   "key": "ans:24 g",
+   "en": "24 g",
+   "te": "Twenty-four grams."
+  },
+  {
+   "n": "113",
+   "part": 5,
+   "key": "ans:18 u",
+   "en": "18 u",
+   "te": "Eighteen U."
+  },
+  {
+   "n": "114",
+   "part": 5,
+   "key": "ans:44 u",
+   "en": "44 u",
+   "te": "Forty-four U."
+  },
+  {
+   "n": "115",
+   "part": 5,
+   "key": "ans:17 u",
+   "en": "17 u",
+   "te": "Seventeen U."
+  },
+  {
+   "n": "116",
+   "part": 5,
+   "key": "ans:98 u",
+   "en": "98 u",
+   "te": "Ninety-eight U."
+  },
+  {
+   "n": "117",
+   "part": 5,
+   "key": "ans:58.5 u",
+   "en": "58.5 u",
+   "te": "Fifty-eight point five U."
+  },
+  {
+   "n": "118",
+   "part": 6,
+   "key": "opt:Hydrogen",
+   "en": "Hydrogen",
+   "te": "Hydrogen."
+  },
+  {
+   "n": "119",
+   "part": 6,
+   "key": "opt:Helium",
+   "en": "Helium",
+   "te": "Helium."
+  },
+  {
+   "n": "120",
+   "part": 6,
+   "key": "opt:Lithium",
+   "en": "Lithium",
+   "te": "Lithium."
+  },
+  {
+   "n": "121",
+   "part": 6,
+   "key": "opt:Carbon",
+   "en": "Carbon",
+   "te": "Carbon."
+  },
+  {
+   "n": "122",
+   "part": 6,
+   "key": "opt:Nitrogen",
+   "en": "Nitrogen",
+   "te": "Nitrogen."
+  },
+  {
+   "n": "123",
+   "part": 6,
+   "key": "opt:Oxygen",
+   "en": "Oxygen",
+   "te": "Oxygen."
+  },
+  {
+   "n": "124",
+   "part": 6,
+   "key": "opt:Fluorine",
+   "en": "Fluorine",
+   "te": "Fluorine."
+  },
+  {
+   "n": "125",
+   "part": 6,
+   "key": "opt:Sodium",
+   "en": "Sodium",
+   "te": "Sodium."
+  },
+  {
+   "n": "126",
+   "part": 6,
+   "key": "opt:Silicon",
+   "en": "Silicon",
+   "te": "Silicon."
+  },
+  {
+   "n": "127",
+   "part": 6,
+   "key": "opt:Phosphorus",
+   "en": "Phosphorus",
+   "te": "Phosphorus."
+  },
+  {
+   "n": "128",
+   "part": 6,
+   "key": "opt:Sulphur",
+   "en": "Sulphur",
+   "te": "Sulphur."
+  },
+  {
+   "n": "129",
+   "part": 6,
+   "key": "opt:Chlorine",
+   "en": "Chlorine",
+   "te": "Chlorine."
+  },
+  {
+   "n": "130",
+   "part": 6,
+   "key": "opt:Potassium",
+   "en": "Potassium",
+   "te": "Potassium."
+  },
+  {
+   "n": "131",
+   "part": 6,
+   "key": "opt:Calcium",
+   "en": "Calcium",
+   "te": "Calcium."
+  },
+  {
+   "n": "132",
+   "part": 6,
+   "key": "opt:Scandium",
+   "en": "Scandium",
+   "te": "Scandium."
+  },
+  {
+   "n": "133",
+   "part": 6,
+   "key": "opt:Titanium",
+   "en": "Titanium",
+   "te": "Titanium."
+  },
+  {
+   "n": "134",
+   "part": 6,
+   "key": "opt:Vanadium",
+   "en": "Vanadium",
+   "te": "Vanadium."
+  },
+  {
+   "n": "135",
+   "part": 6,
+   "key": "opt:Chromium",
+   "en": "Chromium",
+   "te": "Chromium."
+  },
+  {
+   "n": "136",
+   "part": 6,
+   "key": "opt:Iron",
+   "en": "Iron",
+   "te": "Iron, అంటే ఇనుము."
+  },
+  {
+   "n": "137",
+   "part": 6,
+   "key": "opt:Cobalt",
+   "en": "Cobalt",
+   "te": "Cobalt."
+  },
+  {
+   "n": "138",
+   "part": 6,
+   "key": "opt:Copper",
+   "en": "Copper",
+   "te": "Copper, అంటే రాగి."
+  },
+  {
+   "n": "139",
+   "part": 6,
+   "key": "opt:Silver",
+   "en": "Silver",
+   "te": "Silver, అంటే వెండి."
+  },
+  {
+   "n": "140",
+   "part": 6,
+   "key": "opt:Gold",
+   "en": "Gold",
+   "te": "Gold, అంటే బంగారం."
+  },
+  {
+   "n": "141",
+   "part": 6,
+   "key": "opt:Mercury",
+   "en": "Mercury",
+   "te": "Mercury, అంటే పాదరసం."
+  },
+  {
+   "n": "142",
+   "part": 6,
+   "key": "opt:Lead",
+   "en": "Lead",
+   "te": "Lead, అంటే సీసం."
+  },
+  {
+   "n": "143",
+   "part": 6,
+   "key": "opt:Tin",
+   "en": "Tin",
+   "te": "Tin, అంటే తగరం."
+  },
+  {
+   "n": "144",
+   "part": 6,
+   "key": "opt:Tungsten",
+   "en": "Tungsten",
+   "te": "Tungsten."
+  },
+  {
+   "n": "145",
+   "part": 6,
+   "key": "opt:He",
+   "en": "He",
+   "te": "Capital H, small E."
+  },
+  {
+   "n": "146",
+   "part": 6,
+   "key": "opt:HE",
+   "en": "HE",
+   "te": "Capital H, capital E."
+  },
+  {
+   "n": "147",
+   "part": 6,
+   "key": "opt:he",
+   "en": "he",
+   "te": "Small H, small E."
+  },
+  {
+   "n": "148",
+   "part": 6,
+   "key": "opt:H",
+   "en": "H",
+   "te": "Capital H."
+  },
+  {
+   "n": "149",
+   "part": 6,
+   "key": "opt:B",
+   "en": "B",
+   "te": "Capital B."
+  },
+  {
+   "n": "150",
+   "part": 6,
+   "key": "opt:b",
+   "en": "b",
+   "te": "Small B."
+  },
+  {
+   "n": "151",
+   "part": 6,
+   "key": "opt:Bo",
+   "en": "Bo",
+   "te": "Capital B, small O."
+  },
+  {
+   "n": "152",
+   "part": 6,
+   "key": "opt:Br",
+   "en": "Br",
+   "te": "Capital B, small R."
+  },
+  {
+   "n": "153",
+   "part": 6,
+   "key": "opt:N",
+   "en": "N",
+   "te": "Capital N."
+  },
+  {
+   "n": "154",
+   "part": 6,
+   "key": "opt:n",
+   "en": "n",
+   "te": "Small N."
+  },
+  {
+   "n": "155",
+   "part": 6,
+   "key": "opt:Ni",
+   "en": "Ni",
+   "te": "Capital N, small I."
+  },
+  {
+   "n": "156",
+   "part": 6,
+   "key": "opt:Ne",
+   "en": "Ne",
+   "te": "Capital N, small E."
+  },
+  {
+   "n": "157",
+   "part": 6,
+   "key": "opt:F",
+   "en": "F",
+   "te": "Capital F."
+  },
+  {
+   "n": "158",
+   "part": 6,
+   "key": "opt:f",
+   "en": "f",
+   "te": "Small F."
+  },
+  {
+   "n": "159",
+   "part": 6,
+   "key": "opt:Fl",
+   "en": "Fl",
+   "te": "Capital F, small L."
+  },
+  {
+   "n": "160",
+   "part": 6,
+   "key": "opt:Fe",
+   "en": "Fe",
+   "te": "Capital F, small E."
+  },
+  {
+   "n": "161",
+   "part": 6,
+   "key": "opt:Na",
+   "en": "Na",
+   "te": "Capital N, small A."
+  },
+  {
+   "n": "162",
+   "part": 6,
+   "key": "opt:NA",
+   "en": "NA",
+   "te": "Capital N, capital A."
+  },
+  {
+   "n": "163",
+   "part": 6,
+   "key": "opt:nA",
+   "en": "nA",
+   "te": "Small N, capital A."
+  },
+  {
+   "n": "164",
+   "part": 6,
+   "key": "opt:So",
+   "en": "So",
+   "te": "Capital S, small O."
+  },
+  {
+   "n": "165",
+   "part": 6,
+   "key": "opt:Mg",
+   "en": "Mg",
+   "te": "Capital M, small G."
+  },
+  {
+   "n": "166",
+   "part": 6,
+   "key": "opt:MG",
+   "en": "MG",
+   "te": "Capital M, capital G."
+  },
+  {
+   "n": "167",
+   "part": 6,
+   "key": "opt:Mn",
+   "en": "Mn",
+   "te": "Capital M, small N."
+  },
+  {
+   "n": "168",
+   "part": 6,
+   "key": "opt:mG",
+   "en": "mG",
+   "te": "Small M, capital G."
+  },
+  {
+   "n": "169",
+   "part": 6,
+   "key": "opt:Cl",
+   "en": "Cl",
+   "te": "Capital C, small L."
+  },
+  {
+   "n": "170",
+   "part": 6,
+   "key": "opt:CL",
+   "en": "CL",
+   "te": "Capital C, capital L."
+  },
+  {
+   "n": "171",
+   "part": 6,
+   "key": "opt:cl",
+   "en": "cl",
+   "te": "Small C, small L."
+  },
+  {
+   "n": "172",
+   "part": 6,
+   "key": "opt:C",
+   "en": "C",
+   "te": "Capital C."
+  },
+  {
+   "n": "173",
+   "part": 6,
+   "key": "opt:K",
+   "en": "K",
+   "te": "Capital K."
+  },
+  {
+   "n": "174",
+   "part": 6,
+   "key": "opt:k",
+   "en": "k",
+   "te": "Small K."
+  },
+  {
+   "n": "175",
+   "part": 6,
+   "key": "opt:P",
+   "en": "P",
+   "te": "Capital P."
+  },
+  {
+   "n": "176",
+   "part": 6,
+   "key": "opt:Po",
+   "en": "Po",
+   "te": "Capital P, small O."
+  },
+  {
+   "n": "177",
+   "part": 6,
+   "key": "opt:Ca",
+   "en": "Ca",
+   "te": "Capital C, small A."
+  },
+  {
+   "n": "178",
+   "part": 6,
+   "key": "opt:CA",
+   "en": "CA",
+   "te": "Capital C, capital A."
+  },
+  {
+   "n": "179",
+   "part": 6,
+   "key": "opt:cA",
+   "en": "cA",
+   "te": "Small C, capital A."
+  },
+  {
+   "n": "180",
+   "part": 6,
+   "key": "opt:Ti",
+   "en": "Ti",
+   "te": "Capital T, small I."
+  },
+  {
+   "n": "181",
+   "part": 6,
+   "key": "opt:TI",
+   "en": "TI",
+   "te": "Capital T, capital I."
+  },
+  {
+   "n": "182",
+   "part": 6,
+   "key": "opt:ti",
+   "en": "ti",
+   "te": "Small T, small I."
+  },
+  {
+   "n": "183",
+   "part": 6,
+   "key": "opt:T",
+   "en": "T",
+   "te": "Capital T."
+  },
+  {
+   "n": "184",
+   "part": 6,
+   "key": "opt:MN",
+   "en": "MN",
+   "te": "Capital M, capital N."
+  },
+  {
+   "n": "185",
+   "part": 6,
+   "key": "opt:Ma",
+   "en": "Ma",
+   "te": "Capital M, small A."
+  },
+  {
+   "n": "186",
+   "part": 6,
+   "key": "opt:Co",
+   "en": "Co",
+   "te": "Capital C, small O."
+  },
+  {
+   "n": "187",
+   "part": 6,
+   "key": "opt:CO",
+   "en": "CO",
+   "te": "Capital C, capital O."
+  },
+  {
+   "n": "188",
+   "part": 6,
+   "key": "opt:co",
+   "en": "co",
+   "te": "Small C, small O."
+  },
+  {
+   "n": "189",
+   "part": 6,
+   "key": "opt:Cb",
+   "en": "Cb",
+   "te": "Capital C, small B."
+  },
+  {
+   "n": "190",
+   "part": 6,
+   "key": "opt:Zn",
+   "en": "Zn",
+   "te": "Capital Z, small N."
+  },
+  {
+   "n": "191",
+   "part": 6,
+   "key": "opt:ZN",
+   "en": "ZN",
+   "te": "Capital Z, capital N."
+  },
+  {
+   "n": "192",
+   "part": 6,
+   "key": "opt:zn",
+   "en": "zn",
+   "te": "Small Z, small N."
+  },
+  {
+   "n": "193",
+   "part": 6,
+   "key": "opt:Z",
+   "en": "Z",
+   "te": "Capital Z."
+  },
+  {
+   "n": "194",
+   "part": 6,
+   "key": "opt:Ammonium ion",
+   "en": "Ammonium ion",
+   "te": "Ammonium ion."
+  },
+  {
+   "n": "195",
+   "part": 6,
+   "key": "opt:Ammonia",
+   "en": "Ammonia",
+   "te": "Ammonia."
+  },
+  {
+   "n": "196",
+   "part": 6,
+   "key": "opt:Nitrate ion",
+   "en": "Nitrate ion",
+   "te": "Nitrate ion."
+  },
+  {
+   "n": "197",
+   "part": 6,
+   "key": "opt:Nitride ion",
+   "en": "Nitride ion",
+   "te": "Nitride ion."
+  },
+  {
+   "n": "198",
+   "part": 6,
+   "key": "opt:Ca^2+",
+   "en": "Ca^2+",
+   "te": "C A, two plus."
+  },
+  {
+   "n": "199",
+   "part": 6,
+   "key": "opt:Ca^+",
+   "en": "Ca^+",
+   "te": "C A plus."
+  },
+  {
+   "n": "200",
+   "part": 6,
+   "key": "opt:Ca^2−",
+   "en": "Ca^2−",
+   "te": "C A, two minus."
+  },
+  {
+   "n": "201",
+   "part": 6,
+   "key": "opt:C^2+",
+   "en": "C^2+",
+   "te": "C, two plus."
+  },
+  {
+   "n": "202",
+   "part": 6,
+   "key": "opt:Chloride ion",
+   "en": "Chloride ion",
+   "te": "Chloride ion."
+  },
+  {
+   "n": "203",
+   "part": 6,
+   "key": "opt:Chlorate ion",
+   "en": "Chlorate ion",
+   "te": "Chlorate ion."
+  },
+  {
+   "n": "204",
+   "part": 6,
+   "key": "opt:Chloro ion",
+   "en": "Chloro ion",
+   "te": "Chloro ion."
+  },
+  {
+   "n": "205",
+   "part": 6,
+   "key": "opt:OH^−",
+   "en": "OH^−",
+   "te": "O H minus."
+  },
+  {
+   "n": "206",
+   "part": 6,
+   "key": "opt:OH^+",
+   "en": "OH^+",
+   "te": "O H plus."
+  },
+  {
+   "n": "207",
+   "part": 6,
+   "key": "opt:H^+",
+   "en": "H^+",
+   "te": "H plus."
+  },
+  {
+   "n": "208",
+   "part": 6,
+   "key": "opt:O^2−",
+   "en": "O^2−",
+   "te": "O, two minus."
+  },
+  {
+   "n": "209",
+   "part": 6,
+   "key": "opt:Carbonate ion",
+   "en": "Carbonate ion",
+   "te": "Carbonate ion."
+  },
+  {
+   "n": "210",
+   "part": 6,
+   "key": "opt:Carbon dioxide",
+   "en": "Carbon dioxide",
+   "te": "Carbon dioxide."
+  },
+  {
+   "n": "211",
+   "part": 6,
+   "key": "opt:Carbide ion",
+   "en": "Carbide ion",
+   "te": "Carbide ion."
+  },
+  {
+   "n": "212",
+   "part": 6,
+   "key": "opt:Hydrogen carbonate ion",
+   "en": "Hydrogen carbonate ion",
+   "te": "Hydrogen carbonate ion."
+  },
+  {
+   "n": "213",
+   "part": 6,
+   "key": "opt:NO3^−",
+   "en": "NO3^−",
+   "te": "N O three, one minus."
+  },
+  {
+   "n": "214",
+   "part": 6,
+   "key": "opt:NO2^−",
+   "en": "NO2^−",
+   "te": "N O two, one minus."
+  },
+  {
+   "n": "215",
+   "part": 6,
+   "key": "opt:NO3^2−",
+   "en": "NO3^2−",
+   "te": "N O three, two minus."
+  },
+  {
+   "n": "216",
+   "part": 6,
+   "key": "opt:N^3−",
+   "en": "N^3−",
+   "te": "N, three minus."
+  },
+  {
+   "n": "217",
+   "part": 6,
+   "key": "opt:Cation",
+   "en": "Cation",
+   "te": "Cation, కాటయాను."
+  },
+  {
+   "n": "218",
+   "part": 6,
+   "key": "opt:Anion",
+   "en": "Anion",
+   "te": "Anion, ఆనయాను."
+  },
+  {
+   "n": "219",
+   "part": 6,
+   "key": "opt:Zn^2+",
+   "en": "Zn^2+",
+   "te": "Z N, two plus."
+  },
+  {
+   "n": "220",
+   "part": 6,
+   "key": "opt:Zn^+",
+   "en": "Zn^+",
+   "te": "Z N plus."
+  },
+  {
+   "n": "221",
+   "part": 6,
+   "key": "opt:Zn^3+",
+   "en": "Zn^3+",
+   "te": "Z N, three plus."
+  },
+  {
+   "n": "222",
+   "part": 6,
+   "key": "opt:Zn^2−",
+   "en": "Zn^2−",
+   "te": "Z N, two minus."
+  },
+  {
+   "n": "223",
+   "part": 6,
+   "key": "opt:Oxide ion",
+   "en": "Oxide ion",
+   "te": "Oxide ion."
+  },
+  {
+   "n": "224",
+   "part": 6,
+   "key": "opt:Ozone",
+   "en": "Ozone",
+   "te": "Ozone."
+  },
+  {
+   "n": "225",
+   "part": 6,
+   "key": "opt:Hydroxide ion",
+   "en": "Hydroxide ion",
+   "te": "Hydroxide ion."
+  },
+  {
+   "n": "226",
+   "part": 6,
+   "key": "opt:SO4^2−",
+   "en": "SO4^2−",
+   "te": "S O four, two minus."
+  },
+  {
+   "n": "227",
+   "part": 6,
+   "key": "opt:SO3^2−",
+   "en": "SO3^2−",
+   "te": "S O three, two minus."
+  },
+  {
+   "n": "228",
+   "part": 6,
+   "key": "opt:S^2−",
+   "en": "S^2−",
+   "te": "S, two minus."
+  },
+  {
+   "n": "229",
+   "part": 6,
+   "key": "opt:SO4^−",
+   "en": "SO4^−",
+   "te": "S O four, one minus."
+  },
+  {
+   "n": "230",
+   "part": 6,
+   "key": "opt:Phosphate ion",
+   "en": "Phosphate ion",
+   "te": "Phosphate ion."
+  },
+  {
+   "n": "231",
+   "part": 6,
+   "key": "opt:Phosphide ion",
+   "en": "Phosphide ion",
+   "te": "Phosphide ion."
+  },
+  {
+   "n": "232",
+   "part": 6,
+   "key": "opt:Phosphite ion",
+   "en": "Phosphite ion",
+   "te": "Phosphite ion."
+  },
+  {
+   "n": "233",
+   "part": 6,
+   "key": "opt:NH4^+",
+   "en": "NH4^+",
+   "te": "N H four, one plus."
+  },
+  {
+   "n": "234",
+   "part": 6,
+   "key": "opt:Na^+",
+   "en": "Na^+",
+   "te": "N A plus."
+  },
+  {
+   "n": "235",
+   "part": 6,
+   "key": "opt:Cl^−",
+   "en": "Cl^−",
+   "te": "C L minus."
+  },
+  {
+   "n": "236",
+   "part": 6,
+   "key": "opt:Mg^2+",
+   "en": "Mg^2+",
+   "te": "M G, two plus."
+  },
+  {
+   "n": "237",
+   "part": 6,
+   "key": "opt:NH3",
+   "en": "NH3",
+   "te": "N H three."
+  },
+  {
+   "n": "238",
+   "part": 6,
+   "key": "opt:NH4^−",
+   "en": "NH4^−",
+   "te": "N H four, one minus."
+  },
+  {
+   "n": "239",
+   "part": 6,
+   "key": "opt:CO3^2−",
+   "en": "CO3^2−",
+   "te": "C O three, two minus."
+  },
+  {
+   "n": "240",
+   "part": 6,
+   "key": "opt:Al^3+",
+   "en": "Al^3+",
+   "te": "A L, three plus."
+  },
+  {
+   "n": "241",
+   "part": 6,
+   "key": "opt:Antoine Lavoisier",
+   "en": "Antoine Lavoisier",
+   "te": "Antoine Lavoisier."
+  },
+  {
+   "n": "242",
+   "part": 6,
+   "key": "opt:Joseph Proust",
+   "en": "Joseph Proust",
+   "te": "Joseph Proust."
+  },
+  {
+   "n": "243",
+   "part": 6,
+   "key": "opt:John Dalton",
+   "en": "John Dalton",
+   "te": "John Dalton."
+  },
+  {
+   "n": "244",
+   "part": 6,
+   "key": "opt:Berzelius",
+   "en": "Berzelius",
+   "te": "Berzelius."
+  },
+  {
+   "n": "245",
+   "part": 6,
+   "key": "opt:152.36 g",
+   "en": "152.36 g",
+   "te": "One hundred fifty-two point three six grams."
+  },
+  {
+   "n": "246",
+   "part": 6,
+   "key": "opt:More than 152.36 g",
+   "en": "More than 152.36 g",
+   "te": "One hundred fifty-two point three six grams కంటే ఎక్కువ."
+  },
+  {
+   "n": "247",
+   "part": 6,
+   "key": "opt:Less than 152.36 g",
+   "en": "Less than 152.36 g",
+   "te": "One hundred fifty-two point three six grams కంటే తక్కువ."
+  },
+  {
+   "n": "248",
+   "part": 6,
+   "key": "opt:0 g",
+   "en": "0 g",
+   "te": "Zero grams."
+  },
+  {
+   "n": "249",
+   "part": 6,
+   "key": "opt:Avogadro",
+   "en": "Avogadro",
+   "te": "Avogadro."
+  },
+  {
+   "n": "250",
+   "part": 6,
+   "key": "opt:1 : 8",
+   "en": "1 : 8",
+   "te": "One is to eight."
+  },
+  {
+   "n": "251",
+   "part": 6,
+   "key": "opt:2 : 1",
+   "en": "2 : 1",
+   "te": "Two is to one."
+  },
+  {
+   "n": "252",
+   "part": 6,
+   "key": "opt:1 : 16",
+   "en": "1 : 16",
+   "te": "One is to sixteen."
+  },
+  {
+   "n": "253",
+   "part": 6,
+   "key": "opt:8 : 1",
+   "en": "8 : 1",
+   "te": "Eight is to one."
+  },
+  {
+   "n": "254",
+   "part": 6,
+   "key": "opt:True",
+   "en": "True",
+   "te": "True, నిజం."
+  },
+  {
+   "n": "255",
+   "part": 6,
+   "key": "opt:False",
+   "en": "False",
+   "te": "False, తప్పు."
+  },
+  {
+   "n": "256",
+   "part": 6,
+   "key": "opt:Monoatomic",
+   "en": "Monoatomic",
+   "te": "Monoatomic, ఏకపరమాణుక."
+  },
+  {
+   "n": "257",
+   "part": 6,
+   "key": "opt:Diatomic",
+   "en": "Diatomic",
+   "te": "Diatomic, ద్విపరమాణుక."
+  },
+  {
+   "n": "258",
+   "part": 6,
+   "key": "opt:Triatomic",
+   "en": "Triatomic",
+   "te": "Triatomic, త్రిపరమాణుక."
+  },
+  {
+   "n": "259",
+   "part": 6,
+   "key": "opt:Tetra-atomic",
+   "en": "Tetra-atomic",
+   "te": "Tetra-atomic, చతుఃపరమాణుక."
+  },
+  {
+   "n": "260",
+   "part": 7,
+   "key": "ask:e1",
+   "en": "Element with atomic number 1 is",
+   "te": "Atomic number one ఉన్న element ఏది?"
+  },
+  {
+   "n": "261",
+   "part": 7,
+   "key": "ask:e2",
+   "en": "Symbol of Helium",
+   "te": "Helium కి symbol ఏమిటి?"
+  },
+  {
+   "n": "262",
+   "part": 7,
+   "key": "ask:e3",
+   "en": "Atomic number of Li",
+   "te": "Capital L, small I, ఈ symbol ఉన్న element కి atomic number ఎంత?"
+  },
+  {
+   "n": "263",
+   "part": 7,
+   "key": "ask:e4",
+   "en": "Atomic number of Beryllium",
+   "te": "Beryllium కి atomic number ఎంత?"
+  },
+  {
+   "n": "264",
+   "part": 7,
+   "key": "ask:e5",
+   "en": "Symbol of Boron",
+   "te": "Boron కి symbol ఏమిటి?"
+  },
+  {
+   "n": "265",
+   "part": 7,
+   "key": "ask:e6",
+   "en": "Atomic number of C",
+   "te": "Capital C, ఈ symbol ఉన్న element కి atomic number ఎంత?"
+  },
+  {
+   "n": "266",
+   "part": 7,
+   "key": "ask:e7",
+   "en": "Symbol of Nitrogen",
+   "te": "Nitrogen కి symbol ఏమిటి?"
+  },
+  {
+   "n": "267",
+   "part": 7,
+   "key": "ask:e8",
+   "en": "Element with atomic number 8 is",
+   "te": "Atomic number eight ఉన్న element ఏది?"
+  },
+  {
+   "n": "268",
+   "part": 7,
+   "key": "ask:e9",
+   "en": "Symbol of Fluorine",
+   "te": "Fluorine కి symbol ఏమిటి?"
+  },
+  {
+   "n": "269",
+   "part": 7,
+   "key": "ask:e10",
+   "en": "Atomic number of Ne",
+   "te": "Capital N, small E, ఈ symbol ఉన్న element కి atomic number ఎంత?"
+  },
+  {
+   "n": "270",
+   "part": 7,
+   "key": "ask:e11",
+   "en": "Symbol of Sodium",
+   "te": "Sodium కి symbol ఏమిటి?"
+  },
+  {
+   "n": "271",
+   "part": 7,
+   "key": "ask:e12",
+   "en": "Symbol of Magnesium",
+   "te": "Magnesium కి symbol ఏమిటి?"
+  },
+  {
+   "n": "272",
+   "part": 7,
+   "key": "ask:e13",
+   "en": "Atomic number of Aluminium",
+   "te": "Aluminium కి atomic number ఎంత?"
+  },
+  {
+   "n": "273",
+   "part": 7,
+   "key": "ask:e14",
+   "en": "Si is the symbol of",
+   "te": "Capital S, small I, ఇది ఏ element కి symbol?"
+  },
+  {
+   "n": "274",
+   "part": 7,
+   "key": "ask:e15",
+   "en": "Atomic number of Phosphorus",
+   "te": "Phosphorus కి atomic number ఎంత?"
+  },
+  {
+   "n": "275",
+   "part": 7,
+   "key": "ask:e16",
+   "en": "Element with atomic number 16 is",
+   "te": "Atomic number sixteen ఉన్న element ఏది?"
+  },
+  {
+   "n": "276",
+   "part": 7,
+   "key": "ask:e17",
+   "en": "Symbol of Chlorine",
+   "te": "Chlorine కి symbol ఏమిటి?"
+  },
+  {
+   "n": "277",
+   "part": 7,
+   "key": "ask:e18",
+   "en": "Atomic number of Ar",
+   "te": "Capital A, small R, ఈ symbol ఉన్న element కి atomic number ఎంత?"
+  },
+  {
+   "n": "278",
+   "part": 7,
+   "key": "ask:e19",
+   "en": "Symbol of Potassium",
+   "te": "Potassium కి symbol ఏమిటి?"
+  },
+  {
+   "n": "279",
+   "part": 7,
+   "key": "ask:e20",
+   "en": "Symbol of Calcium",
+   "te": "Calcium కి symbol ఏమిటి?"
+  },
+  {
+   "n": "280",
+   "part": 7,
+   "key": "ask:e21",
+   "en": "Element with atomic number 21 is",
+   "te": "Atomic number twenty-one ఉన్న element ఏది?"
+  },
+  {
+   "n": "281",
+   "part": 7,
+   "key": "ask:e22",
+   "en": "Symbol of Titanium",
+   "te": "Titanium కి symbol ఏమిటి?"
+  },
+  {
+   "n": "282",
+   "part": 7,
+   "key": "ask:e23",
+   "en": "V is the symbol of",
+   "te": "Capital V, ఇది ఏ element కి symbol?"
+  },
+  {
+   "n": "283",
+   "part": 7,
+   "key": "ask:e24",
+   "en": "Atomic number of Chromium",
+   "te": "Chromium కి atomic number ఎంత?"
+  },
+  {
+   "n": "284",
+   "part": 7,
+   "key": "ask:e25",
+   "en": "Symbol of Manganese",
+   "te": "Manganese కి symbol ఏమిటి?"
+  },
+  {
+   "n": "285",
+   "part": 7,
+   "key": "ask:e26",
+   "en": "Fe is the symbol of",
+   "te": "Capital F, small E, ఇది ఏ element కి symbol?"
+  },
+  {
+   "n": "286",
+   "part": 7,
+   "key": "ask:e27",
+   "en": "Symbol of Cobalt",
+   "te": "Cobalt కి symbol ఏమిటి?"
+  },
+  {
+   "n": "287",
+   "part": 7,
+   "key": "ask:e28",
+   "en": "Atomic number of Ni",
+   "te": "Capital N, small I, ఈ symbol ఉన్న element కి atomic number ఎంత?"
+  },
+  {
+   "n": "288",
+   "part": 7,
+   "key": "ask:e29",
+   "en": "Cu is the symbol of",
+   "te": "Capital C, small U, ఇది ఏ element కి symbol?"
+  },
+  {
+   "n": "289",
+   "part": 7,
+   "key": "ask:e30",
+   "en": "Symbol of Zinc",
+   "te": "Zinc కి symbol ఏమిటి?"
+  },
+  {
+   "n": "290",
+   "part": 8,
+   "key": "why:e1",
+   "en": "Hydrogen (H) is the first and lightest element.",
+   "te": "Hydrogen symbol, capital H. ఇది మొట్టమొదటి element, అన్నిటికంటే తేలికైనది కూడా ఇదే."
+  },
+  {
+   "n": "291",
+   "part": 8,
+   "key": "why:e2",
+   "en": "Helium is He: first letter capital, second letter small. H alone is hydrogen.",
+   "te": "Helium symbol, capital H, small E. మొదటి అక్షరం capital, రెండో అక్షరం small. H ఒక్కటే ఉంటే అది Hydrogen అవుతుంది."
+  },
+  {
+   "n": "292",
+   "part": 8,
+   "key": "why:e3",
+   "en": "Lithium (Li) is element 3. It has 3 protons and 3 electrons.",
+   "te": "Lithium atomic number three. దానిలో మూడు protons, మూడు electrons ఉంటాయి."
+  },
+  {
+   "n": "293",
+   "part": 8,
+   "key": "why:e4",
+   "en": "Beryllium (Be) is element 4.",
+   "te": "Beryllium అనేది నాలుగో element, కాబట్టి దాని atomic number four."
+  },
+  {
+   "n": "294",
+   "part": 8,
+   "key": "why:e5",
+   "en": "Boron is B. A one-letter symbol is always a capital. Br is bromine.",
+   "te": "Boron symbol, capital B. ఒకే అక్షరం ఉన్న symbol ఎప్పుడూ capital లోనే ఉంటుంది. B R అంటే Bromine, అది వేరే element."
+  },
+  {
+   "n": "295",
+   "part": 8,
+   "key": "why:e6",
+   "en": "Carbon (C) is element 6. 12 is its atomic mass, not its atomic number.",
+   "te": "Carbon అనేది ఆరో element, కాబట్టి దాని atomic number six. Twelve అనేది దాని atomic mass, atomic number కాదు."
+  },
+  {
+   "n": "296",
+   "part": 8,
+   "key": "why:e7",
+   "en": "Nitrogen is N. Ni is nickel and Ne is neon.",
+   "te": "Nitrogen symbol, capital N. N I అంటే Nickel, N E అంటే Neon."
+  },
+  {
+   "n": "297",
+   "part": 8,
+   "key": "why:e8",
+   "en": "Oxygen (O) is element 8.",
+   "te": "Oxygen అనేది ఎనిమిదో element. దాని symbol capital O."
+  },
+  {
+   "n": "298",
+   "part": 8,
+   "key": "why:e9",
+   "en": "Fluorine is F. Fe is iron.",
+   "te": "Fluorine symbol, capital F. F E అంటే Iron, అంటే ఇనుము."
+  },
+  {
+   "n": "299",
+   "part": 8,
+   "key": "why:e10",
+   "en": "Neon (Ne) is element 10.",
+   "te": "Neon అనేది పదో element, కాబట్టి దాని atomic number ten."
+  },
+  {
+   "n": "300",
+   "part": 8,
+   "key": "why:e11",
+   "en": "Sodium is Na, from the Latin natrium. First letter capital, second letter small.",
+   "te": "Sodium symbol, capital N, small A. ఇది Natrium అనే Latin పేరు నుంచి వచ్చింది. మొదటి అక్షరం capital, రెండో అక్షరం small."
+  },
+  {
+   "n": "301",
+   "part": 8,
+   "key": "why:e12",
+   "en": "Magnesium is Mg. Mn is manganese, a different element.",
+   "te": "Magnesium symbol, capital M, small G. M N అంటే Manganese, అది వేరే element."
+  },
+  {
+   "n": "302",
+   "part": 8,
+   "key": "why:e13",
+   "en": "Aluminium (Al) is element 13. 27 is its atomic mass.",
+   "te": "Aluminium అనేది పదమూడో element, కాబట్టి దాని atomic number thirteen. Twenty-seven అనేది దాని atomic mass."
+  },
+  {
+   "n": "303",
+   "part": 8,
+   "key": "why:e14",
+   "en": "Si is silicon. Silver is Ag, sulphur is S and sodium is Na.",
+   "te": "S I అంటే Silicon. Silver symbol A G, Sulphur symbol S, Sodium symbol N A."
+  },
+  {
+   "n": "304",
+   "part": 8,
+   "key": "why:e15",
+   "en": "Phosphorus (P) is element 15. 31 is its atomic mass.",
+   "te": "Phosphorus అనేది పదిహేనో element, కాబట్టి దాని atomic number fifteen. Thirty-one అనేది దాని atomic mass."
+  },
+  {
+   "n": "305",
+   "part": 8,
+   "key": "why:e16",
+   "en": "Sulphur (S) is element 16.",
+   "te": "Sulphur అనేది పదహారో element. దాని symbol capital S."
+  },
+  {
+   "n": "306",
+   "part": 8,
+   "key": "why:e17",
+   "en": "Chlorine is Cl: capital C, small l. C alone is carbon.",
+   "te": "Chlorine symbol, capital C, small L. C ఒక్కటే ఉంటే అది Carbon అవుతుంది."
+  },
+  {
+   "n": "307",
+   "part": 8,
+   "key": "why:e18",
+   "en": "Argon (Ar) is element 18.",
+   "te": "Argon అనేది పద్దెనిమిదో element, కాబట్టి దాని atomic number eighteen."
+  },
+  {
+   "n": "308",
+   "part": 8,
+   "key": "why:e19",
+   "en": "Potassium is K, from the Latin kalium. P is phosphorus.",
+   "te": "Potassium symbol, capital K. ఇది Kalium అనే Latin పేరు నుంచి వచ్చింది. P అంటే Phosphorus."
+  },
+  {
+   "n": "309",
+   "part": 8,
+   "key": "why:e20",
+   "en": "Calcium is Ca: capital C, small a.",
+   "te": "Calcium symbol ఇలా రాయాలి, capital C, small A."
+  },
+  {
+   "n": "310",
+   "part": 8,
+   "key": "why:e21",
+   "en": "Scandium (Sc) is element 21, just after calcium (20).",
+   "te": "Scandium అనేది ఇరవై ఒకటో element. ఇరవయ్యో element అయిన Calcium తర్వాత వెంటనే ఇదే వస్తుంది."
+  },
+  {
+   "n": "311",
+   "part": 8,
+   "key": "why:e22",
+   "en": "Titanium is Ti.",
+   "te": "Titanium symbol ఇలా రాయాలి, capital T, small I."
+  },
+  {
+   "n": "312",
+   "part": 8,
+   "key": "why:e23",
+   "en": "V is vanadium (element 23). Tungsten is W.",
+   "te": "V అంటే Vanadium, అది ఇరవై మూడో element. Tungsten symbol W."
+  },
+  {
+   "n": "313",
+   "part": 8,
+   "key": "why:e24",
+   "en": "Chromium (Cr) is element 24.",
+   "te": "Chromium అనేది ఇరవై నాలుగో element, కాబట్టి దాని atomic number twenty-four."
+  },
+  {
+   "n": "314",
+   "part": 8,
+   "key": "why:e25",
+   "en": "Manganese is Mn. Mg is magnesium.",
+   "te": "Manganese symbol, capital M, small N. M G అంటే Magnesium."
+  },
+  {
+   "n": "315",
+   "part": 8,
+   "key": "why:e26",
+   "en": "Fe is iron, from the Latin ferrum. Fluorine is F.",
+   "te": "F E అంటే Iron, అంటే ఇనుము. ఇది Ferrum అనే Latin పేరు నుంచి వచ్చింది. Fluorine symbol F."
+  },
+  {
+   "n": "316",
+   "part": 8,
+   "key": "why:e27",
+   "en": "Co is cobalt. CO with two capitals is carbon monoxide, a compound of C and O!",
+   "te": "Capital C, small O అంటే Cobalt. C, O రెండూ capital అయితే అది Carbon monoxide, అంటే Carbon, Oxygen కలిసిన compound!"
+  },
+  {
+   "n": "317",
+   "part": 8,
+   "key": "why:e28",
+   "en": "Nickel (Ni) is element 28.",
+   "te": "Nickel అనేది ఇరవై ఎనిమిదో element, కాబట్టి దాని atomic number twenty-eight."
+  },
+  {
+   "n": "318",
+   "part": 8,
+   "key": "why:e29",
+   "en": "Cu is copper, from the Latin cuprum.",
+   "te": "C U అంటే Copper, అంటే రాగి. ఇది Cuprum అనే Latin పేరు నుంచి వచ్చింది."
+  },
+  {
+   "n": "319",
+   "part": 8,
+   "key": "why:e30",
+   "en": "Zinc is Zn, element 30.",
+   "te": "Zinc symbol, capital Z, small N. ఇది ముప్పయ్యో element."
+  },
+  {
+   "n": "320",
+   "part": 9,
+   "key": "case:upper",
+   "en": "Only the first letter is a capital. The second letter is always small: …",
+   "te": "మొదటి అక్షరం మాత్రమే capital లో ఉండాలి, రెండో అక్షరం ఎప్పుడూ small లోనే ఉండాలి. సరైన symbol,"
+  },
+  {
+   "n": "321",
+   "part": 9,
+   "key": "case:lower",
+   "en": "A symbol always starts with a capital letter: …",
+   "te": "Symbol ఎప్పుడూ capital అక్షరంతోనే మొదలవ్వాలి. సరైన symbol,"
+  },
+  {
+   "n": "322",
+   "part": 9,
+   "key": "case:one",
+   "en": "A one-letter symbol is always a capital letter: …",
+   "te": "ఒకే అక్షరం ఉన్న symbol ని ఎప్పుడూ capital లోనే రాయాలి. సరైన symbol,"
+  },
+  {
+   "n": "323",
+   "part": 9,
+   "key": "case:swap",
+   "en": "The capital and small letters are the wrong way round. The right way is …",
+   "te": "Capital, small అక్షరాలు తారుమారు అయ్యాయి. మొదటిది capital, రెండోది small ఉండాలి. సరైన symbol,"
+  },
+  {
+   "n": "324",
+   "part": 9,
+   "key": "case:none",
+   "en": "… is not the symbol of any element. … is written …",
+   "te": "ఈ symbol ఏ element కీ లేదు. సరైన symbol,"
+  },
+  {
+   "n": "325",
+   "part": 9,
+   "key": "z:2",
+   "en": "Helium is element number 2. / 2 is the atomic number of Helium.",
+   "te": "Helium కి atomic number two. మనం అడిగింది అది కాదు."
+  },
+  {
+   "n": "326",
+   "part": 9,
+   "key": "z:3",
+   "en": "Lithium is element number 3. / 3 is the atomic number of Lithium.",
+   "te": "Lithium కి atomic number three. మనం అడిగింది అది కాదు."
+  },
+  {
+   "n": "327",
+   "part": 9,
+   "key": "z:8",
+   "en": "Oxygen is element number 8. / 8 is the atomic number of Oxygen.",
+   "te": "Oxygen కి atomic number eight. మనం అడిగింది అది కాదు."
+  },
+  {
+   "n": "328",
+   "part": 9,
+   "key": "sy:H",
+   "en": "H is the symbol of Hydrogen, a different element.",
+   "te": "Capital H అనేది Hydrogen symbol. అది వేరే element."
+  },
+  {
+   "n": "329",
+   "part": 9,
+   "key": "z:4",
+   "en": "Beryllium is element number 4. / 4 is the atomic number of Beryllium.",
+   "te": "Beryllium కి atomic number four. మనం అడిగింది అది కాదు."
+  },
+  {
+   "n": "330",
+   "part": 9,
+   "key": "z:5",
+   "en": "Boron is element number 5. / 5 is the atomic number of Boron.",
+   "te": "Boron కి atomic number five. మనం అడిగింది అది కాదు."
+  },
+  {
+   "n": "331",
+   "part": 9,
+   "key": "z:6",
+   "en": "Carbon is element number 6. / 6 is the atomic number of Carbon.",
+   "te": "Carbon కి atomic number six. మనం అడిగింది అది కాదు."
+  },
+  {
+   "n": "332",
+   "part": 9,
+   "key": "sy:Br",
+   "en": "Br is the symbol of Bromine, a different element.",
+   "te": "Capital B, small R అనేది Bromine symbol. అది వేరే element."
+  },
+  {
+   "n": "333",
+   "part": 9,
+   "key": "z:7",
+   "en": "Nitrogen is element number 7. / 7 is the atomic number of Nitrogen.",
+   "te": "Nitrogen కి atomic number seven. మనం అడిగింది అది కాదు."
+  },
+  {
+   "n": "334",
+   "part": 9,
+   "key": "mass:12",
+   "en": "12 is the atomic mass of Carbon, not its atomic number.",
+   "te": "Twelve అనేది Carbon కి atomic mass, atomic number కాదు."
+  },
+  {
+   "n": "335",
+   "part": 9,
+   "key": "sy:Ni",
+   "en": "Ni is the symbol of Nickel, a different element.",
+   "te": "Capital N, small I అనేది Nickel symbol. అది వేరే element."
+  },
+  {
+   "n": "336",
+   "part": 9,
+   "key": "sy:Ne",
+   "en": "Ne is the symbol of Neon, a different element.",
+   "te": "Capital N, small E అనేది Neon symbol. అది వేరే element."
+  },
+  {
+   "n": "337",
+   "part": 9,
+   "key": "z:9",
+   "en": "Fluorine is element number 9. / 9 is the atomic number of Fluorine.",
+   "te": "Fluorine కి atomic number nine. మనం అడిగింది అది కాదు."
+  },
+  {
+   "n": "338",
+   "part": 9,
+   "key": "sy:Fl",
+   "en": "Fl is the symbol of Flerovium, a different element.",
+   "te": "Capital F, small L అనేది Flerovium symbol. అది వేరే element."
+  },
+  {
+   "n": "339",
+   "part": 9,
+   "key": "sy:Fe",
+   "en": "Fe is the symbol of Iron, a different element.",
+   "te": "Capital F, small E అనేది Iron symbol. అది వేరే element."
+  },
+  {
+   "n": "340",
+   "part": 9,
+   "key": "z:11",
+   "en": "Sodium is element number 11. / 11 is the atomic number of Sodium.",
+   "te": "Sodium కి atomic number eleven. మనం అడిగింది అది కాదు."
+  },
+  {
+   "n": "341",
+   "part": 9,
+   "key": "sy:Mn",
+   "en": "Mn is the symbol of Manganese, a different element.",
+   "te": "Capital M, small N అనేది Manganese symbol. అది వేరే element."
+  },
+  {
+   "n": "342",
+   "part": 9,
+   "key": "z:12",
+   "en": "Magnesium is element number 12. / 12 is the atomic number of Magnesium.",
+   "te": "Magnesium కి atomic number twelve. మనం అడిగింది అది కాదు."
+  },
+  {
+   "n": "343",
+   "part": 9,
+   "key": "z:14",
+   "en": "Silicon is element number 14. / 14 is the atomic number of Silicon.",
+   "te": "Silicon కి atomic number fourteen. మనం అడిగింది అది కాదు."
+  },
+  {
+   "n": "344",
+   "part": 9,
+   "key": "mass:27",
+   "en": "27 is the atomic mass of Aluminium, not its atomic number.",
+   "te": "Twenty-seven అనేది Aluminium కి atomic mass, atomic number కాదు."
+  },
+  {
+   "n": "345",
+   "part": 9,
+   "key": "is:Silver",
+   "en": "The symbol of Silver is Ag.",
+   "te": "Silver కి symbol ఇది కాదు. దాని symbol, capital A, small G."
+  },
+  {
+   "n": "346",
+   "part": 9,
+   "key": "is:Sulphur",
+   "en": "The symbol of Sulphur is S.",
+   "te": "Sulphur కి symbol ఇది కాదు. దాని symbol, capital S."
+  },
+  {
+   "n": "347",
+   "part": 9,
+   "key": "is:Sodium",
+   "en": "The symbol of Sodium is Na.",
+   "te": "Sodium కి symbol ఇది కాదు. దాని symbol, capital N, small A."
+  },
+  {
+   "n": "348",
+   "part": 9,
+   "key": "z:16",
+   "en": "Sulphur is element number 16. / 16 is the atomic number of Sulphur.",
+   "te": "Sulphur కి atomic number sixteen. మనం అడిగింది అది కాదు."
+  },
+  {
+   "n": "349",
+   "part": 9,
+   "key": "mass:31",
+   "en": "31 is the atomic mass of Phosphorus, not its atomic number.",
+   "te": "Thirty-one అనేది Phosphorus కి atomic mass, atomic number కాదు."
+  },
+  {
+   "n": "350",
+   "part": 9,
+   "key": "z:15",
+   "en": "Phosphorus is element number 15. / 15 is the atomic number of Phosphorus.",
+   "te": "Phosphorus కి atomic number fifteen. మనం అడిగింది అది కాదు."
+  },
+  {
+   "n": "351",
+   "part": 9,
+   "key": "z:17",
+   "en": "Chlorine is element number 17. / 17 is the atomic number of Chlorine.",
+   "te": "Chlorine కి atomic number seventeen. మనం అడిగింది అది కాదు."
+  },
+  {
+   "n": "352",
+   "part": 9,
+   "key": "sy:C",
+   "en": "C is the symbol of Carbon, a different element.",
+   "te": "Capital C అనేది Carbon symbol. అది వేరే element."
+  },
+  {
+   "n": "353",
+   "part": 9,
+   "key": "z:19",
+   "en": "Potassium is element number 19. / 19 is the atomic number of Potassium.",
+   "te": "Potassium కి atomic number nineteen. మనం అడిగింది అది కాదు."
+  },
+  {
+   "n": "354",
+   "part": 9,
+   "key": "z:20",
+   "en": "Calcium is element number 20. / 20 is the atomic number of Calcium.",
+   "te": "Calcium కి atomic number twenty. మనం అడిగింది అది కాదు."
+  },
+  {
+   "n": "355",
+   "part": 9,
+   "key": "sy:P",
+   "en": "P is the symbol of Phosphorus, a different element.",
+   "te": "Capital P అనేది Phosphorus symbol. అది వేరే element."
+  },
+  {
+   "n": "356",
+   "part": 9,
+   "key": "sy:Po",
+   "en": "Po is the symbol of Polonium, a different element.",
+   "te": "Capital P, small O అనేది Polonium symbol. అది వేరే element."
+  },
+  {
+   "n": "357",
+   "part": 9,
+   "key": "z:22",
+   "en": "Titanium is element number 22. / 22 is the atomic number of Titanium.",
+   "te": "Titanium కి atomic number twenty-two. మనం అడిగింది అది కాదు."
+  },
+  {
+   "n": "358",
+   "part": 9,
+   "key": "is:Tungsten",
+   "en": "The symbol of Tungsten is W.",
+   "te": "Tungsten కి symbol ఇది కాదు. దాని symbol, capital W."
+  },
+  {
+   "n": "359",
+   "part": 9,
+   "key": "is:Titanium",
+   "en": "The symbol of Titanium is Ti.",
+   "te": "Titanium కి symbol ఇది కాదు. దాని symbol, capital T, small I."
+  },
+  {
+   "n": "360",
+   "part": 9,
+   "key": "is:Chromium",
+   "en": "The symbol of Chromium is Cr.",
+   "te": "Chromium కి symbol ఇది కాదు. దాని symbol, capital C, small R."
+  },
+  {
+   "n": "361",
+   "part": 9,
+   "key": "z:23",
+   "en": "Vanadium is element number 23. / 23 is the atomic number of Vanadium.",
+   "te": "Vanadium కి atomic number twenty-three. మనం అడిగింది అది కాదు."
+  },
+  {
+   "n": "362",
+   "part": 9,
+   "key": "z:25",
+   "en": "Manganese is element number 25. / 25 is the atomic number of Manganese.",
+   "te": "Manganese కి atomic number twenty-five. మనం అడిగింది అది కాదు."
+  },
+  {
+   "n": "363",
+   "part": 9,
+   "key": "z:26",
+   "en": "Iron is element number 26. / 26 is the atomic number of Iron.",
+   "te": "Iron కి atomic number twenty-six. మనం అడిగింది అది కాదు."
+  },
+  {
+   "n": "364",
+   "part": 9,
+   "key": "sy:Mg",
+   "en": "Mg is the symbol of Magnesium, a different element.",
+   "te": "Capital M, small G అనేది Magnesium symbol. అది వేరే element."
+  },
+  {
+   "n": "365",
+   "part": 9,
+   "key": "is:Fluorine",
+   "en": "The symbol of Fluorine is F.",
+   "te": "Fluorine కి symbol ఇది కాదు. దాని symbol, capital F."
+  },
+  {
+   "n": "366",
+   "part": 9,
+   "key": "is:Lead",
+   "en": "The symbol of Lead is Pb.",
+   "te": "Lead కి symbol ఇది కాదు. దాని symbol, capital P, small B."
+  },
+  {
+   "n": "367",
+   "part": 9,
+   "key": "is:Copper",
+   "en": "The symbol of Copper is Cu.",
+   "te": "Copper కి symbol ఇది కాదు. దాని symbol, capital C, small U."
+  },
+  {
+   "n": "368",
+   "part": 9,
+   "key": "z:27",
+   "en": "Cobalt is element number 27. / 27 is the atomic number of Cobalt.",
+   "te": "Cobalt కి atomic number twenty-seven. మనం అడిగింది అది కాదు."
+  },
+  {
+   "n": "369",
+   "part": 9,
+   "key": "z:29",
+   "en": "Copper is element number 29. / 29 is the atomic number of Copper.",
+   "te": "Copper కి atomic number twenty-nine. మనం అడిగింది అది కాదు."
+  },
+  {
+   "n": "370",
+   "part": 9,
+   "key": "z:30",
+   "en": "Zinc is element number 30. / 30 is the atomic number of Zinc.",
+   "te": "Zinc కి atomic number thirty. మనం అడిగింది అది కాదు."
+  },
+  {
+   "n": "371",
+   "part": 9,
+   "key": "is:Calcium",
+   "en": "The symbol of Calcium is Ca.",
+   "te": "Calcium కి symbol ఇది కాదు. దాని symbol, capital C, small A."
+  },
+  {
+   "n": "372",
+   "part": 9,
+   "key": "is:Cobalt",
+   "en": "The symbol of Cobalt is Co.",
+   "te": "Cobalt కి symbol ఇది కాదు. దాని symbol, capital C, small O."
+  },
+  {
+   "n": "373",
+   "part": 10,
+   "key": "ask:i1",
+   "en": "Valency of Na^+",
+   "te": "N A plus కి valency ఎంత?"
+  },
+  {
+   "n": "374",
+   "part": 10,
+   "key": "ask:i2",
+   "en": "NH4^+ is called",
+   "te": "N H four, one plus ని ఏమని పిలుస్తారు?"
+  },
+  {
+   "n": "375",
+   "part": 10,
+   "key": "ask:i3",
+   "en": "Formula of calcium ion",
+   "te": "Calcium ion కి formula ఏమిటి?"
+  },
+  {
+   "n": "376",
+   "part": 10,
+   "key": "ask:i4",
+   "en": "Valency of SO4^2−",
+   "te": "S O four, two minus కి valency ఎంత?"
+  },
+  {
+   "n": "377",
+   "part": 10,
+   "key": "ask:i5",
+   "en": "Cl^− is called",
+   "te": "C L minus ని ఏమని పిలుస్తారు?"
+  },
+  {
+   "n": "378",
+   "part": 10,
+   "key": "ask:i6",
+   "en": "Formula of hydroxide ion",
+   "te": "Hydroxide ion కి formula ఏమిటి?"
+  },
+  {
+   "n": "379",
+   "part": 10,
+   "key": "ask:i7",
+   "en": "Valency of Al^3+",
+   "te": "A L, three plus కి valency ఎంత?"
+  },
+  {
+   "n": "380",
+   "part": 10,
+   "key": "ask:i8",
+   "en": "CO3^2− is called",
+   "te": "C O three, two minus ని ఏమని పిలుస్తారు?"
+  },
+  {
+   "n": "381",
+   "part": 10,
+   "key": "ask:i9",
+   "en": "Formula of nitrate ion",
+   "te": "Nitrate ion కి formula ఏమిటి?"
+  },
+  {
+   "n": "382",
+   "part": 10,
+   "key": "ask:i10",
+   "en": "Mg^2+ is a",
+   "te": "M G, two plus ని cation అంటారా, లేక anion అంటారా?"
+  },
+  {
+   "n": "383",
+   "part": 10,
+   "key": "ask:i11",
+   "en": "Valency of PO4^3−",
+   "te": "P O four, three minus కి valency ఎంత?"
+  },
+  {
+   "n": "384",
+   "part": 10,
+   "key": "ask:i12",
+   "en": "Formula of zinc ion",
+   "te": "Zinc ion కి formula ఏమిటి?"
+  },
+  {
+   "n": "385",
+   "part": 10,
+   "key": "ask:i13",
+   "en": "O^2− is called",
+   "te": "O, two minus ని ఏమని పిలుస్తారు?"
+  },
+  {
+   "n": "386",
+   "part": 10,
+   "key": "ask:i14",
+   "en": "Formula of sulphate ion",
+   "te": "Sulphate ion కి formula ఏమిటి?"
+  },
+  {
+   "n": "387",
+   "part": 10,
+   "key": "ask:i15",
+   "en": "Valency of K^+",
+   "te": "K plus కి valency ఎంత?"
+  },
+  {
+   "n": "388",
+   "part": 10,
+   "key": "ask:i16",
+   "en": "PO4^3− is called",
+   "te": "P O four, three minus ని ఏమని పిలుస్తారు?"
+  },
+  {
+   "n": "389",
+   "part": 10,
+   "key": "ask:i17",
+   "en": "Which one is a polyatomic ion?",
+   "te": "వీటిలో polyatomic ion ఏది?"
+  },
+  {
+   "n": "390",
+   "part": 10,
+   "key": "ask:i18",
+   "en": "Formula of ammonium ion",
+   "te": "Ammonium ion కి formula ఏమిటి?"
+  },
+  {
+   "n": "391",
+   "part": 10,
+   "key": "ask:i19",
+   "en": "Valency of NO3^− (careful: 3 oxygens!)",
+   "te": "N O three, one minus కి valency ఎంత? జాగ్రత్త, మూడు oxygens ఉన్నాయి!"
+  },
+  {
+   "n": "392",
+   "part": 10,
+   "key": "ask:i20",
+   "en": "Which ion has valency 2?",
+   "te": "వీటిలో valency two ఉన్న ion ఏది?"
+  },
+  {
+   "n": "393",
+   "part": 11,
+   "key": "why:i1",
+   "en": "Charge 1+ means valency 1. Sodium gives away 1 electron.",
+   "te": "Charge one plus అంటే valency one. Sodium ఒక electron ని ఇచ్చేస్తుంది."
+  },
+  {
+   "n": "394",
+   "part": 11,
+   "key": "why:i2",
+   "en": "NH4^+ is the ammonium ion. Ammonia is NH3, a neutral molecule.",
+   "te": "N H four, one plus అనేది ammonium ion. Ammonia అంటే N H three, దానికి charge ఉండదు, అది neutral molecule."
+  },
+  {
+   "n": "395",
+   "part": 11,
+   "key": "why:i3",
+   "en": "Calcium gives away 2 electrons, so its ion is Ca^2+.",
+   "te": "Calcium రెండు electrons ని ఇచ్చేస్తుంది, కాబట్టి దాని ion C A, two plus."
+  },
+  {
+   "n": "396",
+   "part": 11,
+   "key": "why:i4",
+   "en": "The whole group has charge 2−, so the valency is 2. The 4 is only the number of O atoms.",
+   "te": "మొత్తం group కి charge two minus, కాబట్టి valency two. అక్కడ ఉన్న four, oxygen atoms ఎన్ని ఉన్నాయో మాత్రమే చెబుతుంది."
+  },
+  {
+   "n": "397",
+   "part": 11,
+   "key": "why:i5",
+   "en": "A chlorine atom gains 1 electron and becomes the chloride ion.",
+   "te": "Chlorine atom ఒక electron ని తీసుకుని, chloride ion గా మారుతుంది."
+  },
+  {
+   "n": "398",
+   "part": 11,
+   "key": "why:i6",
+   "en": "The hydroxide ion is OH^−, a group of 2 atoms with valency 1.",
+   "te": "Hydroxide ion అంటే O H minus. ఇది రెండు atoms ఉన్న group, దీని valency one."
+  },
+  {
+   "n": "399",
+   "part": 11,
+   "key": "why:i7",
+   "en": "Charge 3+ means valency 3.",
+   "te": "Charge three plus అంటే valency three."
+  },
+  {
+   "n": "400",
+   "part": 11,
+   "key": "why:i8",
+   "en": "CO3^2− is the carbonate ion. Hydrogen carbonate is HCO3^−.",
+   "te": "C O three, two minus అనేది carbonate ion. Hydrogen carbonate అంటే H C O three, one minus."
+  },
+  {
+   "n": "401",
+   "part": 11,
+   "key": "why:i9",
+   "en": "The nitrate ion is NO3^− with valency 1. NO2^− is nitrite.",
+   "te": "Nitrate ion అంటే N O three, one minus, దాని valency one. N O two, one minus అంటే nitrite."
+  },
+  {
+   "n": "402",
+   "part": 11,
+   "key": "why:i10",
+   "en": "A positive ion is a cation. A negative ion is an anion.",
+   "te": "Positive ion ని cation అంటారు. Negative ion ని anion అంటారు."
+  },
+  {
+   "n": "403",
+   "part": 11,
+   "key": "why:i11",
+   "en": "Phosphate has charge 3−, so its valency is 3.",
+   "te": "Phosphate కి charge three minus, కాబట్టి దాని valency three."
+  },
+  {
+   "n": "404",
+   "part": 11,
+   "key": "why:i12",
+   "en": "The zinc ion is Zn^2+, with valency 2.",
+   "te": "Zinc ion అంటే Z N, two plus, దాని valency two."
+  },
+  {
+   "n": "405",
+   "part": 11,
+   "key": "why:i13",
+   "en": "An oxygen atom gains 2 electrons and becomes the oxide ion.",
+   "te": "Oxygen atom రెండు electrons ని తీసుకుని, oxide ion గా మారుతుంది."
+  },
+  {
+   "n": "406",
+   "part": 11,
+   "key": "why:i14",
+   "en": "Sulphate is SO4^2−. SO3^2− is sulphite and S^2− is sulphide.",
+   "te": "Sulphate అంటే S O four, two minus. S O three, two minus అంటే sulphite, S, two minus అంటే sulphide."
+  },
+  {
+   "n": "407",
+   "part": 11,
+   "key": "why:i15",
+   "en": "Charge 1+ means valency 1.",
+   "te": "Charge one plus అంటే valency one."
+  },
+  {
+   "n": "408",
+   "part": 11,
+   "key": "why:i16",
+   "en": "PO4^3− is the phosphate ion.",
+   "te": "P O four, three minus అనేది phosphate ion."
+  },
+  {
+   "n": "409",
+   "part": 11,
+   "key": "why:i17",
+   "en": "NH4^+ is a group of atoms (1 N + 4 H) carrying one charge.",
+   "te": "N H four, one plus లో ఒక nitrogen, నాలుగు hydrogens కలిసి ఒక group గా ఉంటాయి. ఆ group మొత్తానికి ఒకే charge ఉంటుంది."
+  },
+  {
+   "n": "410",
+   "part": 11,
+   "key": "why:i18",
+   "en": "The ammonium ion is NH4^+. NH3 is ammonia gas.",
+   "te": "Ammonium ion అంటే N H four, one plus. N H three అంటే ammonia gas."
+  },
+  {
+   "n": "411",
+   "part": 11,
+   "key": "why:i19",
+   "en": "Look at the charge, not the 3 oxygens. NO3^− has charge 1−, so valency 1.",
+   "te": "మూడు oxygens ని కాదు, charge ని చూడాలి. N O three, one minus కి charge one minus, కాబట్టి valency one."
+  },
+  {
+   "n": "412",
+   "part": 11,
+   "key": "why:i20",
+   "en": "Carbonate CO3^2− has charge 2−, so its valency is 2.",
+   "te": "Carbonate, C O three, two minus కి charge two minus, కాబట్టి దాని valency two."
+  },
+  {
+   "n": "413",
+   "part": 12,
+   "key": "no:i1:2",
+   "en": "Valency 2 would need a charge of 2+, like Mg^2+.",
+   "te": "Valency two అవ్వాలంటే charge two plus ఉండాలి, M G, two plus లాగా."
+  },
+  {
+   "n": "414",
+   "part": 12,
+   "key": "no:i1:3",
+   "en": "Valency 3 would need a charge of 3+, like Al^3+.",
+   "te": "Valency three అవ్వాలంటే charge three plus ఉండాలి, A L, three plus లాగా."
+  },
+  {
+   "n": "415",
+   "part": 12,
+   "key": "no:i1:0",
+   "en": "Valency 0 is for atoms that do not form ions, like the noble gases. Na^+ has a charge, so its valency is not 0.",
+   "te": "Valency zero అనేది, ions గా మారని atoms కి మాత్రమే ఉంటుంది, noble gases లాగా. N A plus కి charge ఉంది, కాబట్టి దాని valency zero కాదు."
+  },
+  {
+   "n": "416",
+   "part": 12,
+   "key": "no:i2:Ammonia",
+   "en": "Ammonia is NH3, a neutral gas with no charge.",
+   "te": "Ammonia అంటే N H three. అది charge లేని neutral gas."
+  },
+  {
+   "n": "417",
+   "part": 12,
+   "key": "no:i2:Nitrate ion",
+   "en": "Nitrate is NO3^−, made of nitrogen and oxygen.",
+   "te": "Nitrate అంటే N O three, one minus. అది nitrogen, oxygen తో తయారైంది."
+  },
+  {
+   "n": "418",
+   "part": 12,
+   "key": "no:i2:Nitride ion",
+   "en": "Nitride is N^3−, a single nitrogen atom that has gained three electrons.",
+   "te": "Nitride అంటే N, three minus. అది మూడు electrons ని తీసుకున్న ఒకే nitrogen atom."
+  },
+  {
+   "n": "419",
+   "part": 12,
+   "key": "no:i3:Ca^+",
+   "en": "Calcium loses two electrons, not one, so its charge is 2+.",
+   "te": "Calcium ఒక electron ని కాదు, రెండు electrons ని పోగొట్టుకుంటుంది. కాబట్టి దాని charge two plus."
+  },
+  {
+   "n": "420",
+   "part": 12,
+   "key": "no:i3:Ca^2−",
+   "en": "A minus sign means electrons were gained. Metals like calcium lose electrons and become positive.",
+   "te": "Minus sign అంటే electrons ని తీసుకున్నట్టు. Calcium లాంటి metals electrons ని పోగొట్టుకుని positive గా మారతాయి."
+  },
+  {
+   "n": "421",
+   "part": 12,
+   "key": "no:i3:C^2+",
+   "en": "C is carbon. The symbol of calcium is Ca.",
+   "te": "C అంటే carbon. Calcium symbol, capital C, small A."
+  },
+  {
+   "n": "422",
+   "part": 12,
+   "key": "no:i4:1",
+   "en": "The charge is 2−, so the valency is 2, not 1.",
+   "te": "Charge two minus ఉంది, కాబట్టి valency two, one కాదు."
+  },
+  {
+   "n": "423",
+   "part": 12,
+   "key": "no:i4:3",
+   "en": "Nothing in sulphate gives 3. Read the charge: 2−.",
+   "te": "Sulphate లో three ఎక్కడా లేదు. Charge ని చూడు, అది two minus."
+  },
+  {
+   "n": "424",
+   "part": 12,
+   "key": "no:i4:4",
+   "en": "4 is the number of oxygen atoms, not the valency.",
+   "te": "Four అనేది oxygen atoms ఎన్ని ఉన్నాయో చెబుతుంది, valency కాదు."
+  },
+  {
+   "n": "425",
+   "part": 12,
+   "key": "no:i5:Chlorine",
+   "en": "Chlorine is the element itself (Cl2 gas). Its ion gets the ending -ide.",
+   "te": "Chlorine అంటే అసలు element, C L two gas. దాని ion పేరు చివర్లో ఐడ్ అని వస్తుంది."
+  },
+  {
+   "n": "426",
+   "part": 12,
+   "key": "no:i5:Chlorate ion",
+   "en": "Chlorate is ClO3^−, which also contains oxygen.",
+   "te": "Chlorate అంటే C L O three, one minus. దానిలో oxygen కూడా ఉంటుంది."
+  },
+  {
+   "n": "427",
+   "part": 12,
+   "key": "no:i5:Chloro ion",
+   "en": "There is no ion called chloro ion. A single non-metal ion ends in -ide.",
+   "te": "Chloro ion అనేది అసలు లేదు. ఒకే non-metal atom ఉన్న ion పేరు ఐడ్ తో ముగుస్తుంది."
+  },
+  {
+   "n": "428",
+   "part": 12,
+   "key": "no:i6:OH^+",
+   "en": "Hydroxide has a negative charge, not a positive one.",
+   "te": "Hydroxide కి negative charge ఉంటుంది, positive కాదు."
+  },
+  {
+   "n": "429",
+   "part": 12,
+   "key": "no:i6:H^+",
+   "en": "H^+ is the hydrogen ion. Hydroxide has oxygen too.",
+   "te": "H plus అంటే hydrogen ion. Hydroxide లో oxygen కూడా ఉంటుంది."
+  },
+  {
+   "n": "430",
+   "part": 12,
+   "key": "no:i6:O^2−",
+   "en": "O^2− is the oxide ion. Hydroxide is oxygen and hydrogen together: OH^−.",
+   "te": "O, two minus అంటే oxide ion. Hydroxide లో oxygen, hydrogen రెండూ కలిసి ఉంటాయి, O H minus."
+  },
+  {
+   "n": "431",
+   "part": 12,
+   "key": "no:i7:1",
+   "en": "Al^3+ has a charge of 3+, so its valency is 3, not 1.",
+   "te": "A L, three plus కి charge three plus, కాబట్టి దాని valency three, one కాదు."
+  },
+  {
+   "n": "432",
+   "part": 12,
+   "key": "no:i7:2",
+   "en": "Al^3+ has a charge of 3+, so its valency is 3, not 2.",
+   "te": "A L, three plus కి charge three plus, కాబట్టి దాని valency three, two కాదు."
+  },
+  {
+   "n": "433",
+   "part": 12,
+   "key": "no:i7:4",
+   "en": "Aluminium does not form a 4+ ion. Its charge is 3+.",
+   "te": "Aluminium ఎప్పుడూ four plus ion గా మారదు. దాని charge three plus."
+  },
+  {
+   "n": "434",
+   "part": 12,
+   "key": "no:i8:Carbon dioxide",
+   "en": "Carbon dioxide is CO2, a neutral gas, not an ion.",
+   "te": "Carbon dioxide అంటే C O two. అది neutral gas, ion కాదు."
+  },
+  {
+   "n": "435",
+   "part": 12,
+   "key": "no:i8:Carbide ion",
+   "en": "A carbide ion is carbon alone, with no oxygen.",
+   "te": "Carbide ion లో carbon మాత్రమే ఉంటుంది, oxygen ఉండదు."
+  },
+  {
+   "n": "436",
+   "part": 12,
+   "key": "no:i8:Hydrogen carbonate ion",
+   "en": "Hydrogen carbonate is HCO3^−. It has hydrogen and a charge of 1−.",
+   "te": "Hydrogen carbonate అంటే H C O three, one minus. దానిలో hydrogen ఉంటుంది, దాని charge one minus."
+  },
+  {
+   "n": "437",
+   "part": 12,
+   "key": "no:i9:NO2^−",
+   "en": "NO2^− is the nitrite ion, with only two oxygen atoms.",
+   "te": "N O two, one minus అంటే nitrite ion. దానిలో రెండు oxygen atoms మాత్రమే ఉంటాయి."
+  },
+  {
+   "n": "438",
+   "part": 12,
+   "key": "no:i9:NO3^2−",
+   "en": "Nitrate has a charge of 1−, not 2−.",
+   "te": "Nitrate కి charge one minus, two minus కాదు."
+  },
+  {
+   "n": "439",
+   "part": 12,
+   "key": "no:i9:N^3−",
+   "en": "N^3− is the nitride ion, with no oxygen.",
+   "te": "N, three minus అంటే nitride ion. దానిలో oxygen ఉండదు."
+  },
+  {
+   "n": "440",
+   "part": 12,
+   "key": "no:i10:Anion",
+   "en": "Anions are negative ions. Mg^2+ has a plus sign, so it is a cation.",
+   "te": "Anion అంటే negative ion. M G, two plus కి plus sign ఉంది, కాబట్టి అది cation."
+  },
+  {
+   "n": "441",
+   "part": 12,
+   "key": "no:i11:1",
+   "en": "Phosphate has a charge of 3−, so its valency is 3, not 1.",
+   "te": "Phosphate కి charge three minus, కాబట్టి దాని valency three, one కాదు."
+  },
+  {
+   "n": "442",
+   "part": 12,
+   "key": "no:i11:2",
+   "en": "Phosphate has a charge of 3−, so its valency is 3, not 2.",
+   "te": "Phosphate కి charge three minus, కాబట్టి దాని valency three, two కాదు."
+  },
+  {
+   "n": "443",
+   "part": 12,
+   "key": "no:i12:Zn^+",
+   "en": "Zinc loses two electrons, so its charge is 2+, not 1+.",
+   "te": "Zinc రెండు electrons ని పోగొట్టుకుంటుంది, కాబట్టి దాని charge two plus, one plus కాదు."
+  },
+  {
+   "n": "444",
+   "part": 12,
+   "key": "no:i12:Zn^3+",
+   "en": "Zinc does not form a 3+ ion. Its valency is 2.",
+   "te": "Zinc ఎప్పుడూ three plus ion గా మారదు. దాని valency two."
+  },
+  {
+   "n": "445",
+   "part": 12,
+   "key": "no:i12:Zn^2−",
+   "en": "Zinc is a metal. Metals lose electrons and become positive, so the sign is plus.",
+   "te": "Zinc ఒక metal. Metals electrons ని పోగొట్టుకుని positive గా మారతాయి, కాబట్టి sign plus ఉండాలి."
+  },
+  {
+   "n": "446",
+   "part": 12,
+   "key": "no:i13:Oxygen",
+   "en": "Oxygen is the element itself (O2 gas), not the ion.",
+   "te": "Oxygen అంటే అసలు element, O two gas. అది ion కాదు."
+  },
+  {
+   "n": "447",
+   "part": 12,
+   "key": "no:i13:Ozone",
+   "en": "Ozone is O3, a molecule of three oxygen atoms with no charge.",
+   "te": "Ozone అంటే O three. అది మూడు oxygen atoms ఉన్న molecule, దానికి charge ఉండదు."
+  },
+  {
+   "n": "448",
+   "part": 12,
+   "key": "no:i13:Hydroxide ion",
+   "en": "Hydroxide is OH^−. It has hydrogen too and a charge of 1−.",
+   "te": "Hydroxide అంటే O H minus. దానిలో hydrogen కూడా ఉంటుంది, దాని charge one minus."
+  },
+  {
+   "n": "449",
+   "part": 12,
+   "key": "no:i14:SO3^2−",
+   "en": "SO3^2− is the sulphite ion, with three oxygen atoms.",
+   "te": "S O three, two minus అంటే sulphite ion. దానిలో మూడు oxygen atoms ఉంటాయి."
+  },
+  {
+   "n": "450",
+   "part": 12,
+   "key": "no:i14:S^2−",
+   "en": "S^2− is the sulphide ion, with no oxygen.",
+   "te": "S, two minus అంటే sulphide ion. దానిలో oxygen ఉండదు."
+  },
+  {
+   "n": "451",
+   "part": 12,
+   "key": "no:i14:SO4^−",
+   "en": "Sulphate has a charge of 2−, not 1−.",
+   "te": "Sulphate కి charge two minus, one minus కాదు."
+  },
+  {
+   "n": "452",
+   "part": 12,
+   "key": "no:i15:2",
+   "en": "Valency 2 would need a charge of 2+. K^+ has 1+.",
+   "te": "Valency two అవ్వాలంటే charge two plus ఉండాలి. K plus కి one plus మాత్రమే ఉంది."
+  },
+  {
+   "n": "453",
+   "part": 12,
+   "key": "no:i15:3",
+   "en": "Valency 3 would need a charge of 3+. K^+ has 1+.",
+   "te": "Valency three అవ్వాలంటే charge three plus ఉండాలి. K plus కి one plus మాత్రమే ఉంది."
+  },
+  {
+   "n": "454",
+   "part": 12,
+   "key": "no:i15:0",
+   "en": "K^+ has a charge, so its valency is not 0.",
+   "te": "K plus కి charge ఉంది, కాబట్టి దాని valency zero కాదు."
+  },
+  {
+   "n": "455",
+   "part": 12,
+   "key": "no:i16:Phosphide ion",
+   "en": "Phosphide is P^3−, phosphorus alone with no oxygen.",
+   "te": "Phosphide అంటే P, three minus. దానిలో phosphorus మాత్రమే ఉంటుంది, oxygen ఉండదు."
+  },
+  {
+   "n": "456",
+   "part": 12,
+   "key": "no:i16:Phosphorus",
+   "en": "Phosphorus is the element itself, not an ion.",
+   "te": "Phosphorus అంటే అసలు element, ion కాదు."
+  },
+  {
+   "n": "457",
+   "part": 12,
+   "key": "no:i16:Phosphite ion",
+   "en": "Phosphite has one oxygen atom less than phosphate.",
+   "te": "Phosphite లో, phosphate కంటే ఒక oxygen atom తక్కువ ఉంటుంది."
+  },
+  {
+   "n": "458",
+   "part": 12,
+   "key": "no:i17:Na^+",
+   "en": "Na^+ is made of only one atom (sodium), so it is a simple ion.",
+   "te": "N A plus లో ఒకే ఒక్క atom ఉంది, అది sodium. కాబట్టి ఇది simple ion."
+  },
+  {
+   "n": "459",
+   "part": 12,
+   "key": "no:i17:Cl^−",
+   "en": "Cl^− is made of only one atom (chlorine), so it is a simple ion.",
+   "te": "C L minus లో ఒకే ఒక్క atom ఉంది, అది chlorine. కాబట్టి ఇది simple ion."
+  },
+  {
+   "n": "460",
+   "part": 12,
+   "key": "no:i17:Mg^2+",
+   "en": "Mg^2+ is made of only one atom (magnesium), so it is a simple ion.",
+   "te": "M G, two plus లో ఒకే ఒక్క atom ఉంది, అది magnesium. కాబట్టి ఇది simple ion."
+  },
+  {
+   "n": "461",
+   "part": 12,
+   "key": "no:i18:NH3",
+   "en": "NH3 is ammonia, a neutral molecule with no charge.",
+   "te": "N H three అంటే ammonia. అది charge లేని neutral molecule."
+  },
+  {
+   "n": "462",
+   "part": 12,
+   "key": "no:i18:NH4^−",
+   "en": "The ammonium ion is positive: NH4^+.",
+   "te": "Ammonium ion కి positive charge ఉంటుంది, N H four, one plus."
+  },
+  {
+   "n": "463",
+   "part": 12,
+   "key": "no:i18:N^3−",
+   "en": "N^3− is the nitride ion.",
+   "te": "N, three minus అంటే nitride ion, అది ammonium కాదు."
+  },
+  {
+   "n": "464",
+   "part": 12,
+   "key": "no:i19:2",
+   "en": "The charge is only 1−, so the valency is 1.",
+   "te": "Charge one minus మాత్రమే ఉంది, కాబట్టి valency one."
+  },
+  {
+   "n": "465",
+   "part": 12,
+   "key": "no:i19:3",
+   "en": "The 3 counts the oxygen atoms. It is not the valency.",
+   "te": "Three అనేది oxygen atoms ఎన్ని ఉన్నాయో చెబుతుంది. అది valency కాదు."
+  },
+  {
+   "n": "466",
+   "part": 12,
+   "key": "no:i19:4",
+   "en": "Nothing in NO3^− gives 4. Read the charge: 1−.",
+   "te": "N O three, one minus లో four ఎక్కడా లేదు. Charge ని చూడు, అది one minus."
+  },
+  {
+   "n": "467",
+   "part": 12,
+   "key": "no:i20:OH^−",
+   "en": "OH^− has a charge of 1−, so its valency is 1.",
+   "te": "O H minus కి charge one minus, కాబట్టి దాని valency one."
+  },
+  {
+   "n": "468",
+   "part": 12,
+   "key": "no:i20:NO3^−",
+   "en": "NO3^− has a charge of 1−, so its valency is 1.",
+   "te": "N O three, one minus కి charge one minus, కాబట్టి దాని valency one."
+  },
+  {
+   "n": "469",
+   "part": 12,
+   "key": "no:i20:Al^3+",
+   "en": "Al^3+ has a charge of 3+, so its valency is 3.",
+   "te": "A L, three plus కి charge three plus, కాబట్టి దాని valency three."
+  },
+  {
+   "n": "470",
+   "part": 13,
+   "key": "ask:l1",
+   "en": "Who gave the law of conservation of mass?",
+   "te": "Law of conservation of mass ని ఎవరు చెప్పారు?"
+  },
+  {
+   "n": "471",
+   "part": 13,
+   "key": "ask:l2",
+   "en": "5.3 g sodium carbonate reacts with 6.0 g ethanoic acid. Total mass of the products?",
+   "te": "Five point three grams sodium carbonate, six grams ethanoic acid తో react అవుతుంది. అప్పుడు వచ్చే products మొత్తం mass ఎంత?"
+  },
+  {
+   "n": "472",
+   "part": 13,
+   "key": "ask:l3",
+   "en": "In our Digital Lab the closed flask weighs 152.36 g before mixing. After mixing it weighs",
+   "te": "మన Digital Lab లో, mix చెయ్యక ముందు closed flask బరువు one hundred fifty-two point three six grams. Mix చేశాక దాని బరువు ఎంత ఉంటుంది?"
+  },
+  {
+   "n": "473",
+   "part": 13,
+   "key": "ask:l4",
+   "en": "12 g carbon burns fully in 32 g oxygen. Mass of CO2 formed?",
+   "te": "Twelve grams carbon, thirty-two grams oxygen లో పూర్తిగా మండింది. అప్పుడు వచ్చే carbon dioxide mass ఎంత?"
+  },
+  {
+   "n": "474",
+   "part": 13,
+   "key": "ask:l5",
+   "en": "Who gave the law of constant proportions?",
+   "te": "Law of constant proportions ని ఎవరు చెప్పారు?"
+  },
+  {
+   "n": "475",
+   "part": 13,
+   "key": "ask:l6",
+   "en": "Ratio of hydrogen to oxygen by mass in water",
+   "te": "నీళ్ళలో hydrogen, oxygen mass ratio ఎంత?"
+  },
+  {
+   "n": "476",
+   "part": 13,
+   "key": "ask:l7",
+   "en": "Hydrogen and oxygen combine in 1 : 8 by mass. Oxygen needed for 3 g hydrogen?",
+   "te": "Hydrogen, oxygen one is to eight mass ratio లో కలుస్తాయి. మూడు grams hydrogen కి ఎన్ని grams oxygen కావాలి?"
+  },
+  {
+   "n": "477",
+   "part": 13,
+   "key": "ask:l8",
+   "en": "All matter is made of very tiny particles called atoms.",
+   "te": "ఇది నిజమా, తప్పా? ప్రతి పదార్థం atoms అనే చాలా చిన్న particles తో తయారైంది."
+  },
+  {
+   "n": "478",
+   "part": 13,
+   "key": "ask:l9",
+   "en": "Atoms can be created or destroyed in a chemical reaction.",
+   "te": "ఇది నిజమా, తప్పా? Chemical reaction లో atoms ని కొత్తగా పుట్టించవచ్చు, లేదా నాశనం చెయ్యవచ్చు."
+  },
+  {
+   "n": "479",
+   "part": 13,
+   "key": "ask:l10",
+   "en": "Atoms of a given element are identical in mass and chemical properties.",
+   "te": "ఇది నిజమా, తప్పా? ఒక element లోని atoms అన్నీ mass లో, chemical properties లో ఒకేలా ఉంటాయి."
+  },
+  {
+   "n": "480",
+   "part": 13,
+   "key": "ask:l11",
+   "en": "Atoms combine in the ratio of small whole numbers to form compounds.",
+   "te": "ఇది నిజమా, తప్పా? Atoms చిన్న whole number ratio లో కలిసి compounds ని తయారు చేస్తాయి."
+  },
+  {
+   "n": "481",
+   "part": 13,
+   "key": "ask:l12",
+   "en": "Atomicity of argon, Ar",
+   "te": "Argon, symbol A R. దీని atomicity ఎంత?"
+  },
+  {
+   "n": "482",
+   "part": 13,
+   "key": "ask:l13",
+   "en": "Atomicity of chlorine, Cl2",
+   "te": "Chlorine, C L two. దీని atomicity ఎంత?"
+  },
+  {
+   "n": "483",
+   "part": 13,
+   "key": "ask:l14",
+   "en": "Atomicity of ozone, O3",
+   "te": "Ozone, O three. దీని atomicity ఎంత?"
+  },
+  {
+   "n": "484",
+   "part": 13,
+   "key": "ask:l15",
+   "en": "Atomicity of phosphorus, P4",
+   "te": "Phosphorus, P four. దీని atomicity ఎంత?"
+  },
+  {
+   "n": "485",
+   "part": 13,
+   "key": "ask:l16",
+   "en": "Molecular mass of H2O (H = 1, O = 16)",
+   "te": "H two O కి molecular mass ఎంత? Hydrogen mass one, oxygen mass sixteen."
+  },
+  {
+   "n": "486",
+   "part": 13,
+   "key": "ask:l17",
+   "en": "Molecular mass of CO2 (C = 12, O = 16)",
+   "te": "C O two కి molecular mass ఎంత? Carbon mass twelve, oxygen mass sixteen."
+  },
+  {
+   "n": "487",
+   "part": 13,
+   "key": "ask:l18",
+   "en": "Molecular mass of NH3 (N = 14, H = 1)",
+   "te": "N H three కి molecular mass ఎంత? Nitrogen mass fourteen, hydrogen mass one."
+  },
+  {
+   "n": "488",
+   "part": 13,
+   "key": "ask:l19",
+   "en": "Molecular mass of H2SO4 (H = 1, S = 32, O = 16)",
+   "te": "H two S O four కి molecular mass ఎంత? Hydrogen mass one, sulphur mass thirty-two, oxygen mass sixteen."
+  },
+  {
+   "n": "489",
+   "part": 13,
+   "key": "ask:l20",
+   "en": "Formula unit mass of NaCl (Na = 23, Cl = 35.5)",
+   "te": "N A C L కి formula unit mass ఎంత? Sodium mass twenty-three, chlorine mass thirty-five point five."
+  },
+  {
+   "n": "490",
+   "part": 14,
+   "key": "why:l1",
+   "en": "Lavoisier showed that mass is neither created nor destroyed in a chemical reaction.",
+   "te": "Chemical reaction లో mass కొత్తగా పుట్టదు, నాశనం అవ్వదు అని Lavoisier నిరూపించారు."
+  },
+  {
+   "n": "491",
+   "part": 14,
+   "key": "why:l2",
+   "en": "5.3 + 6.0 = 11.3 g. Mass is conserved.",
+   "te": "Five point three plus six, మొత్తం eleven point three grams. Mass ఏమీ మారలేదు."
+  },
+  {
+   "n": "492",
+   "part": 14,
+   "key": "why:l3",
+   "en": "Mass can neither be created nor destroyed, so the closed flask still weighs 152.36 g.",
+   "te": "Mass కొత్తగా పుట్టదు, నాశనం అవ్వదు. కాబట్టి closed flask బరువు మారదు, one hundred fifty-two point three six grams గానే ఉంటుంది."
+  },
+  {
+   "n": "493",
+   "part": 14,
+   "key": "why:l4",
+   "en": "12 + 32 = 44 g of CO2.",
+   "te": "Twelve plus thirty-two, మొత్తం forty-four grams carbon dioxide వస్తుంది."
+  },
+  {
+   "n": "494",
+   "part": 14,
+   "key": "why:l5",
+   "en": "Proust: a compound always has its elements in a fixed ratio by mass.",
+   "te": "Proust చెప్పింది ఏంటంటే, ఒక compound లో elements ఎప్పుడూ ఒకే fixed mass ratio లో ఉంటాయి."
+  },
+  {
+   "n": "495",
+   "part": 14,
+   "key": "why:l6",
+   "en": "2 : 1 is the ratio of atoms. By mass it is 2 × 1 : 16, which is 1 : 8.",
+   "te": "Two is to one అనేది atoms ratio. Mass పరంగా చూస్తే, two is to sixteen, అంటే one is to eight."
+  },
+  {
+   "n": "496",
+   "part": 14,
+   "key": "why:l7",
+   "en": "3 × 8 = 24 g of oxygen.",
+   "te": "మూడు ఎనిమిదులు ఇరవై నాలుగు. కాబట్టి twenty-four grams oxygen కావాలి."
+  },
+  {
+   "n": "497",
+   "part": 14,
+   "key": "why:l8",
+   "en": "This is the first postulate of Dalton's atomic theory.",
+   "te": "ఇది Dalton atomic theory లో మొట్టమొదటి point."
+  },
+  {
+   "n": "498",
+   "part": 14,
+   "key": "why:l9",
+   "en": "Atoms are neither created nor destroyed. That is why mass is conserved.",
+   "te": "Atoms కొత్తగా పుట్టవు, నాశనం అవ్వవు. అందుకే reaction లో mass మారదు."
+  },
+  {
+   "n": "499",
+   "part": 14,
+   "key": "why:l10",
+   "also": [
+    "why:l11"
+   ],
+   "en": "This is a postulate of Dalton's atomic theory.",
+   "te": "ఇది Dalton atomic theory లో చెప్పిన ఒక point."
+  },
+  {
+   "n": "500",
+   "part": 14,
+   "key": "why:l12",
+   "en": "Noble gases like argon exist as single atoms.",
+   "te": "Argon లాంటి noble gases ఒక్కొక్క atom గా, విడివిడిగా ఉంటాయి."
+  },
+  {
+   "n": "501",
+   "part": 14,
+   "key": "why:l13",
+   "en": "Cl2 has 2 atoms in each molecule.",
+   "te": "C L two లో, ప్రతి molecule కి రెండు atoms ఉంటాయి."
+  },
+  {
+   "n": "502",
+   "part": 14,
+   "key": "why:l14",
+   "en": "One ozone molecule has 3 oxygen atoms.",
+   "te": "ఒక ozone molecule లో మూడు oxygen atoms ఉంటాయి."
+  },
+  {
+   "n": "503",
+   "part": 14,
+   "key": "why:l15",
+   "en": "P4 has 4 atoms in each molecule.",
+   "te": "P four లో, ప్రతి molecule కి నాలుగు atoms ఉంటాయి."
+  },
+  {
+   "n": "504",
+   "part": 14,
+   "key": "why:l16",
+   "en": "2 × 1 + 16 = 18 u.",
+   "te": "రెండు hydrogens కి two, ఒక oxygen కి sixteen. మొత్తం eighteen U."
+  },
+  {
+   "n": "505",
+   "part": 14,
+   "key": "why:l17",
+   "en": "12 + 2 × 16 = 44 u.",
+   "te": "ఒక carbon కి twelve, రెండు oxygens కి thirty-two. మొత్తం forty-four U."
+  },
+  {
+   "n": "506",
+   "part": 14,
+   "key": "why:l18",
+   "en": "14 + 3 × 1 = 17 u.",
+   "te": "ఒక nitrogen కి fourteen, మూడు hydrogens కి three. మొత్తం seventeen U."
+  },
+  {
+   "n": "507",
+   "part": 14,
+   "key": "why:l19",
+   "en": "2 × 1 + 32 + 4 × 16 = 98 u.",
+   "te": "రెండు hydrogens కి two, ఒక sulphur కి thirty-two, నాలుగు oxygens కి sixty-four. మొత్తం ninety-eight U."
+  },
+  {
+   "n": "508",
+   "part": 14,
+   "key": "why:l20",
+   "en": "23 + 35.5 = 58.5 u.",
+   "te": "Sodium కి twenty-three, chlorine కి thirty-five point five. మొత్తం fifty-eight point five U."
+  },
+  {
+   "n": "509",
+   "part": 15,
+   "key": "no:l1:Joseph Proust",
+   "en": "Proust gave the law of constant proportions.",
+   "te": "Proust చెప్పింది law of constant proportions."
+  },
+  {
+   "n": "510",
+   "part": 15,
+   "key": "no:l1:John Dalton",
+   "en": "Dalton gave the atomic theory.",
+   "te": "Dalton చెప్పింది atomic theory."
+  },
+  {
+   "n": "511",
+   "part": 15,
+   "key": "no:l1:Berzelius",
+   "en": "Berzelius suggested writing elements as letter symbols.",
+   "te": "Elements ని అక్షరాలతో, symbols గా రాయాలని చెప్పింది Berzelius."
+  },
+  {
+   "n": "512",
+   "part": 15,
+   "key": "no:l3:More than 152.36 g",
+   "en": "Nothing new enters a closed flask, so the mass cannot increase.",
+   "te": "Closed flask లోకి కొత్తగా ఏదీ వెళ్ళదు, కాబట్టి mass పెరగదు."
+  },
+  {
+   "n": "513",
+   "part": 15,
+   "key": "no:l3:Less than 152.36 g",
+   "en": "Nothing escapes from a closed flask, so the mass cannot decrease.",
+   "te": "Closed flask నుంచి ఏదీ బయటికి పోదు, కాబట్టి mass తగ్గదు."
+  },
+  {
+   "n": "514",
+   "part": 15,
+   "key": "no:l3:0 g",
+   "en": "Matter never disappears. The flask and everything in it still have mass.",
+   "te": "పదార్థం ఎప్పుడూ మాయం అవ్వదు. Flask కి, దానిలో ఉన్న వాటికి ఇంకా mass ఉంటుంది."
+  },
+  {
+   "n": "515",
+   "part": 15,
+   "key": "no:l5:Antoine Lavoisier",
+   "en": "Lavoisier gave the law of conservation of mass.",
+   "te": "Lavoisier చెప్పింది law of conservation of mass."
+  },
+  {
+   "n": "516",
+   "part": 15,
+   "key": "no:l5:Avogadro",
+   "en": "Avogadro is known for the Avogadro number and his law about gases.",
+   "te": "Avogadro number, ఇంకా gases గురించి చెప్పిన law వల్ల Avogadro famous అయ్యారు."
+  },
+  {
+   "n": "517",
+   "part": 15,
+   "key": "no:l6:2 : 1",
+   "en": "2 : 1 is the ratio of the number of atoms in H2O, not of their mass.",
+   "te": "Two is to one అనేది H two O లో ఉన్న atoms ratio. అది mass ratio కాదు."
+  },
+  {
+   "n": "518",
+   "part": 15,
+   "key": "no:l6:1 : 16",
+   "en": "One oxygen atom weighs 16, but water has two hydrogen atoms: 2 : 16, which is 1 : 8.",
+   "te": "ఒక oxygen atom mass sixteen, కానీ నీళ్ళలో రెండు hydrogen atoms ఉంటాయి. కాబట్టి two is to sixteen, అంటే one is to eight."
+  },
+  {
+   "n": "519",
+   "part": 15,
+   "key": "no:l6:8 : 1",
+   "en": "This is upside down. Oxygen is the heavier part, so H : O is 1 : 8.",
+   "te": "ఇది తిరగబడింది. Oxygen బరువైనది, కాబట్టి hydrogen, oxygen ratio one is to eight."
+  },
+  {
+   "n": "520",
+   "part": 15,
+   "key": "no:l8:False",
+   "en": "Dalton said all matter is made of tiny particles called atoms, so the statement is true.",
+   "te": "ప్రతి పదార్థం atoms అనే చిన్న particles తో తయారైందని Dalton చెప్పారు, కాబట్టి ఈ statement నిజం."
+  },
+  {
+   "n": "521",
+   "part": 15,
+   "key": "no:l9:True",
+   "en": "Atoms are never created or destroyed in a chemical reaction, so the statement is false.",
+   "te": "Chemical reaction లో atoms ఎప్పుడూ కొత్తగా పుట్టవు, నాశనం అవ్వవు. కాబట్టి ఈ statement తప్పు."
+  },
+  {
+   "n": "522",
+   "part": 15,
+   "key": "no:l10:False",
+   "en": "Dalton said atoms of one element are identical in mass and properties, so the statement is true.",
+   "te": "ఒకే element లోని atoms అన్నీ mass లో, properties లో ఒకేలా ఉంటాయని Dalton చెప్పారు, కాబట్టి ఈ statement నిజం."
+  },
+  {
+   "n": "523",
+   "part": 15,
+   "key": "no:l11:False",
+   "en": "Atoms do combine in small whole-number ratios, so the statement is true.",
+   "te": "Atoms నిజంగానే చిన్న whole number ratio లో కలుస్తాయి, కాబట్టి ఈ statement నిజం."
+  },
+  {
+   "n": "524",
+   "part": 15,
+   "key": "aty:Monoatomic",
+   "en": "Monoatomic means 1 atom(s) in each molecule.",
+   "te": "Monoatomic అంటే, ప్రతి molecule లో ఒకే ఒక్క atom ఉండాలి."
+  },
+  {
+   "n": "525",
+   "part": 15,
+   "key": "aty:Diatomic",
+   "en": "Diatomic means 2 atom(s) in each molecule.",
+   "te": "Diatomic అంటే, ప్రతి molecule లో రెండు atoms ఉండాలి."
+  },
+  {
+   "n": "526",
+   "part": 15,
+   "key": "aty:Triatomic",
+   "en": "Triatomic means 3 atom(s) in each molecule.",
+   "te": "Triatomic అంటే, ప్రతి molecule లో మూడు atoms ఉండాలి."
+  },
+  {
+   "n": "527",
+   "part": 15,
+   "key": "aty:Tetra-atomic",
+   "en": "Tetra-atomic means 4 atom(s) in each molecule.",
+   "te": "Tetra-atomic అంటే, ప్రతి molecule లో నాలుగు atoms ఉండాలి."
+  },
+  {
+   "n": "528",
+   "part": 15,
+   "key": "has:Ar",
+   "en": "Ar has 1.",
+   "te": "కానీ argon లో ఒకే ఒక్క atom ఉంటుంది."
+  },
+  {
+   "n": "529",
+   "part": 15,
+   "key": "has:Cl2",
+   "en": "Cl2 has 2.",
+   "te": "కానీ chlorine లో రెండు atoms ఉంటాయి."
+  },
+  {
+   "n": "530",
+   "part": 15,
+   "key": "has:O3",
+   "en": "O3 has 3.",
+   "te": "కానీ ozone లో మూడు atoms ఉంటాయి."
+  },
+  {
+   "n": "531",
+   "part": 15,
+   "key": "has:P4",
+   "en": "P4 has 4.",
+   "te": "కానీ phosphorus లో నాలుగు atoms ఉంటాయి."
+  },
+  {
+   "n": "532",
+   "part": 16,
+   "key": "board:0",
+   "en": "Board A. Drag each Latin name to its element. Gold, Silver, Iron, Sodium, Potassium.",
+   "te": "Board A. ప్రతి Latin పేరుని దాని element దగ్గరికి drag చెయ్యి. ఈ board లో ఉన్నవి, Gold, Silver, Iron, Sodium, Potassium."
+  },
+  {
+   "n": "533",
+   "part": 16,
+   "key": "board:1",
+   "en": "Board B. Drag each Latin name to its element. Copper, Mercury, Lead, Tin, Tungsten.",
+   "te": "Board B. ప్రతి Latin పేరుని దాని element దగ్గరికి drag చెయ్యి. ఈ board లో ఉన్నవి, Copper, Mercury, Lead, Tin, Tungsten."
+  },
+  {
+   "n": "534",
+   "part": 16,
+   "key": "chip:Aurum",
+   "en": "Aurum. Now tap the element box for Aurum.",
+   "te": "Aurum. ఇప్పుడు Aurum కి సరిపోయే element box ని tap చెయ్యి."
+  },
+  {
+   "n": "535",
+   "part": 16,
+   "key": "chip:Argentum",
+   "en": "Argentum. Now tap the element box for Argentum.",
+   "te": "Argentum. ఇప్పుడు Argentum కి సరిపోయే element box ని tap చెయ్యి."
+  },
+  {
+   "n": "536",
+   "part": 16,
+   "key": "chip:Ferrum",
+   "en": "Ferrum. Now tap the element box for Ferrum.",
+   "te": "Ferrum. ఇప్పుడు Ferrum కి సరిపోయే element box ని tap చెయ్యి."
+  },
+  {
+   "n": "537",
+   "part": 16,
+   "key": "chip:Natrium",
+   "en": "Natrium. Now tap the element box for Natrium.",
+   "te": "Natrium. ఇప్పుడు Natrium కి సరిపోయే element box ని tap చెయ్యి."
+  },
+  {
+   "n": "538",
+   "part": 16,
+   "key": "chip:Kalium",
+   "en": "Kalium. Now tap the element box for Kalium.",
+   "te": "Kalium. ఇప్పుడు Kalium కి సరిపోయే element box ని tap చెయ్యి."
+  },
+  {
+   "n": "539",
+   "part": 16,
+   "key": "chip:Cuprum",
+   "en": "Cuprum. Now tap the element box for Cuprum.",
+   "te": "Cuprum. ఇప్పుడు Cuprum కి సరిపోయే element box ని tap చెయ్యి."
+  },
+  {
+   "n": "540",
+   "part": 16,
+   "key": "chip:Hydrargyrum",
+   "en": "Hydrargyrum. Now tap the element box for Hydrargyrum.",
+   "te": "Hydrargyrum. ఇప్పుడు Hydrargyrum కి సరిపోయే element box ని tap చెయ్యి."
+  },
+  {
+   "n": "541",
+   "part": 16,
+   "key": "chip:Plumbum",
+   "en": "Plumbum. Now tap the element box for Plumbum.",
+   "te": "Plumbum. ఇప్పుడు Plumbum కి సరిపోయే element box ని tap చెయ్యి."
+  },
+  {
+   "n": "542",
+   "part": 16,
+   "key": "chip:Stannum",
+   "en": "Stannum. Now tap the element box for Stannum.",
+   "te": "Stannum. ఇప్పుడు Stannum కి సరిపోయే element box ని tap చెయ్యి."
+  },
+  {
+   "n": "543",
+   "part": 16,
+   "key": "chip:Wolfram",
+   "en": "Wolfram. Now tap the element box for Wolfram.",
+   "te": "Wolfram. ఇప్పుడు Wolfram కి సరిపోయే element box ని tap చెయ్యి."
+  },
+  {
+   "n": "544",
+   "part": 16,
+   "key": "latin:Aurum",
+   "en": "Gold is Aurum in Latin, so its symbol is Au.",
+   "te": "Gold, అంటే బంగారం. దీన్ని Latin లో Aurum అంటారు. అందుకే దీని symbol capital A, small U."
+  },
+  {
+   "n": "545",
+   "part": 16,
+   "key": "latin:Argentum",
+   "en": "Silver is Argentum in Latin, so its symbol is Ag.",
+   "te": "Silver, అంటే వెండి. దీన్ని Latin లో Argentum అంటారు. అందుకే దీని symbol capital A, small G."
+  },
+  {
+   "n": "546",
+   "part": 16,
+   "key": "latin:Ferrum",
+   "en": "Iron is Ferrum in Latin, so its symbol is Fe.",
+   "te": "Iron, అంటే ఇనుము. దీన్ని Latin లో Ferrum అంటారు. అందుకే దీని symbol capital F, small E."
+  },
+  {
+   "n": "547",
+   "part": 16,
+   "key": "latin:Natrium",
+   "en": "Sodium is Natrium in Latin, so its symbol is Na.",
+   "te": "Sodium. దీన్ని Latin లో Natrium అంటారు. అందుకే దీని symbol capital N, small A."
+  },
+  {
+   "n": "548",
+   "part": 16,
+   "key": "latin:Kalium",
+   "en": "Potassium is Kalium in Latin, so its symbol is K.",
+   "te": "Potassium. దీన్ని Latin లో Kalium అంటారు. అందుకే దీని symbol capital K."
+  },
+  {
+   "n": "549",
+   "part": 16,
+   "key": "latin:Cuprum",
+   "en": "Copper is Cuprum in Latin, so its symbol is Cu.",
+   "te": "Copper, అంటే రాగి. దీన్ని Latin లో Cuprum అంటారు. అందుకే దీని symbol capital C, small U."
+  },
+  {
+   "n": "550",
+   "part": 16,
+   "key": "latin:Hydrargyrum",
+   "en": "Mercury is Hydrargyrum in Latin, so its symbol is Hg.",
+   "te": "Mercury, అంటే పాదరసం. దీన్ని Latin లో Hydrargyrum అంటారు. అందుకే దీని symbol capital H, small G."
+  },
+  {
+   "n": "551",
+   "part": 16,
+   "key": "latin:Plumbum",
+   "en": "Lead is Plumbum in Latin, so its symbol is Pb.",
+   "te": "Lead, అంటే సీసం. దీన్ని Latin లో Plumbum అంటారు. అందుకే దీని symbol capital P, small B."
+  },
+  {
+   "n": "552",
+   "part": 16,
+   "key": "latin:Stannum",
+   "en": "Tin is Stannum in Latin, so its symbol is Sn.",
+   "te": "Tin, అంటే తగరం. దీన్ని Latin లో Stannum అంటారు. అందుకే దీని symbol capital S, small N."
+  },
+  {
+   "n": "553",
+   "part": 16,
+   "key": "latin:Wolfram",
+   "en": "Tungsten is Wolfram in Latin, so its symbol is W.",
+   "te": "Tungsten. దీన్ని Latin లో Wolfram అంటారు. అందుకే దీని symbol capital W."
+  },
+  {
+   "n": "554",
+   "part": 16,
+   "key": "latinno:Aurum",
+   "en": "Not that one. Aurum belongs to Gold. See the glowing box? Drag it there.",
+   "te": "అది కాదు. Aurum అంటే Gold. మెరుస్తున్న box కనిపిస్తుందా? దాన్ని అక్కడికి drag చెయ్యి."
+  },
+  {
+   "n": "555",
+   "part": 16,
+   "key": "latinno:Argentum",
+   "en": "Not that one. Argentum belongs to Silver. See the glowing box? Drag it there.",
+   "te": "అది కాదు. Argentum అంటే Silver. మెరుస్తున్న box కనిపిస్తుందా? దాన్ని అక్కడికి drag చెయ్యి."
+  },
+  {
+   "n": "556",
+   "part": 16,
+   "key": "latinno:Ferrum",
+   "en": "Not that one. Ferrum belongs to Iron. See the glowing box? Drag it there.",
+   "te": "అది కాదు. Ferrum అంటే Iron. మెరుస్తున్న box కనిపిస్తుందా? దాన్ని అక్కడికి drag చెయ్యి."
+  },
+  {
+   "n": "557",
+   "part": 16,
+   "key": "latinno:Natrium",
+   "en": "Not that one. Natrium belongs to Sodium. See the glowing box? Drag it there.",
+   "te": "అది కాదు. Natrium అంటే Sodium. మెరుస్తున్న box కనిపిస్తుందా? దాన్ని అక్కడికి drag చెయ్యి."
+  },
+  {
+   "n": "558",
+   "part": 16,
+   "key": "latinno:Kalium",
+   "en": "Not that one. Kalium belongs to Potassium. See the glowing box? Drag it there.",
+   "te": "అది కాదు. Kalium అంటే Potassium. మెరుస్తున్న box కనిపిస్తుందా? దాన్ని అక్కడికి drag చెయ్యి."
+  },
+  {
+   "n": "559",
+   "part": 16,
+   "key": "latinno:Cuprum",
+   "en": "Not that one. Cuprum belongs to Copper. See the glowing box? Drag it there.",
+   "te": "అది కాదు. Cuprum అంటే Copper. మెరుస్తున్న box కనిపిస్తుందా? దాన్ని అక్కడికి drag చెయ్యి."
+  },
+  {
+   "n": "560",
+   "part": 16,
+   "key": "latinno:Hydrargyrum",
+   "en": "Not that one. Hydrargyrum belongs to Mercury. See the glowing box? Drag it there.",
+   "te": "అది కాదు. Hydrargyrum అంటే Mercury. మెరుస్తున్న box కనిపిస్తుందా? దాన్ని అక్కడికి drag చెయ్యి."
+  },
+  {
+   "n": "561",
+   "part": 16,
+   "key": "latinno:Plumbum",
+   "en": "Not that one. Plumbum belongs to Lead. See the glowing box? Drag it there.",
+   "te": "అది కాదు. Plumbum అంటే Lead. మెరుస్తున్న box కనిపిస్తుందా? దాన్ని అక్కడికి drag చెయ్యి."
+  },
+  {
+   "n": "562",
+   "part": 16,
+   "key": "latinno:Stannum",
+   "en": "Not that one. Stannum belongs to Tin. See the glowing box? Drag it there.",
+   "te": "అది కాదు. Stannum అంటే Tin. మెరుస్తున్న box కనిపిస్తుందా? దాన్ని అక్కడికి drag చెయ్యి."
+  },
+  {
+   "n": "563",
+   "part": 16,
+   "key": "latinno:Wolfram",
+   "en": "Not that one. Wolfram belongs to Tungsten. See the glowing box? Drag it there.",
+   "te": "అది కాదు. Wolfram అంటే Tungsten. మెరుస్తున్న box కనిపిస్తుందా? దాన్ని అక్కడికి drag చెయ్యి."
+  },
+  {
+   "n": "564",
+   "part": 16,
+   "key": "latin:which",
+   "en": "… Which Latin name belongs to it?",
+   "te": "దీనికి సరిపోయే Latin పేరు ఏది?"
+  },
+  {
+   "n": "565",
+   "part": 16,
+   "key": "latin:done",
+   "en": "Board complete! All 5 matched. Glitter stars for you!",
+   "te": "Board పూర్తయింది! ఐదూ సరిగ్గా match చేశావు. ఇదిగో, నీకోసం glitter stars!"
+  },
+  {
+   "n": "566",
+   "part": 16,
+   "key": "latin:pick",
+   "en": "Pick a Latin name chip first (drag it, or tap it and then tap a box).",
+   "te": "ముందు ఒక Latin పేరుని ఎంచుకో. దాన్ని drag చెయ్యి, లేదా tap చేసి, తర్వాత box ని tap చెయ్యి."
+  },
+  {
+   "n": "567",
+   "part": 17,
+   "key": "make:0",
+   "en": "Make the formula of Sodium chloride. Na^+ has valency 1. Cl^− has valency 1.",
+   "te": "Sodium chloride కి formula తయారు చెయ్యి. N A plus కి valency one. C L minus కి valency one."
+  },
+  {
+   "n": "568",
+   "part": 17,
+   "key": "make:1",
+   "en": "Make the formula of Potassium hydroxide. K^+ has valency 1. OH^− has valency 1.",
+   "te": "Potassium hydroxide కి formula తయారు చెయ్యి. K plus కి valency one. O H minus కి valency one."
+  },
+  {
+   "n": "569",
+   "part": 17,
+   "key": "make:2",
+   "en": "Make the formula of Ammonium chloride. NH4^+ has valency 1. Cl^− has valency 1.",
+   "te": "Ammonium chloride కి formula తయారు చెయ్యి. N H four, one plus కి valency one. C L minus కి valency one."
+  },
+  {
+   "n": "570",
+   "part": 17,
+   "key": "make:3",
+   "en": "Make the formula of Magnesium chloride. Mg^2+ has valency 2. Cl^− has valency 1.",
+   "te": "Magnesium chloride కి formula తయారు చెయ్యి. M G, two plus కి valency two. C L minus కి valency one."
+  },
+  {
+   "n": "571",
+   "part": 17,
+   "key": "make:4",
+   "en": "Make the formula of Calcium hydroxide. Ca^2+ has valency 2. OH^− has valency 1.",
+   "te": "Calcium hydroxide కి formula తయారు చెయ్యి. C A, two plus కి valency two. O H minus కి valency one."
+  },
+  {
+   "n": "572",
+   "part": 17,
+   "key": "make:5",
+   "en": "Make the formula of Zinc nitrate. Zn^2+ has valency 2. NO3^− has valency 1.",
+   "te": "Zinc nitrate కి formula తయారు చెయ్యి. Z N, two plus కి valency two. N O three, one minus కి valency one."
+  },
+  {
+   "n": "573",
+   "part": 17,
+   "key": "make:6",
+   "en": "Make the formula of Aluminium chloride. Al^3+ has valency 3. Cl^− has valency 1.",
+   "te": "Aluminium chloride కి formula తయారు చెయ్యి. A L, three plus కి valency three. C L minus కి valency one."
+  },
+  {
+   "n": "574",
+   "part": 17,
+   "key": "make:7",
+   "en": "Make the formula of Aluminium hydroxide. Al^3+ has valency 3. OH^− has valency 1.",
+   "te": "Aluminium hydroxide కి formula తయారు చెయ్యి. A L, three plus కి valency three. O H minus కి valency one."
+  },
+  {
+   "n": "575",
+   "part": 17,
+   "key": "make:8",
+   "en": "Make the formula of Sodium oxide. Na^+ has valency 1. O^2− has valency 2.",
+   "te": "Sodium oxide కి formula తయారు చెయ్యి. N A plus కి valency one. O, two minus కి valency two."
+  },
+  {
+   "n": "576",
+   "part": 17,
+   "key": "make:9",
+   "en": "Make the formula of Potassium sulphate. K^+ has valency 1. SO4^2− has valency 2.",
+   "te": "Potassium sulphate కి formula తయారు చెయ్యి. K plus కి valency one. S O four, two minus కి valency two."
+  },
+  {
+   "n": "577",
+   "part": 17,
+   "key": "make:10",
+   "en": "Make the formula of Ammonium sulphate. NH4^+ has valency 1. SO4^2− has valency 2.",
+   "te": "Ammonium sulphate కి formula తయారు చెయ్యి. N H four, one plus కి valency one. S O four, two minus కి valency two."
+  },
+  {
+   "n": "578",
+   "part": 17,
+   "key": "make:11",
+   "en": "Make the formula of Sodium carbonate. Na^+ has valency 1. CO3^2− has valency 2.",
+   "te": "Sodium carbonate కి formula తయారు చెయ్యి. N A plus కి valency one. C O three, two minus కి valency two."
+  },
+  {
+   "n": "579",
+   "part": 17,
+   "key": "make:12",
+   "en": "Make the formula of Calcium oxide. Ca^2+ has valency 2. O^2− has valency 2.",
+   "te": "Calcium oxide కి formula తయారు చెయ్యి. C A, two plus కి valency two. O, two minus కి valency two."
+  },
+  {
+   "n": "580",
+   "part": 17,
+   "key": "make:13",
+   "en": "Make the formula of Magnesium sulphate. Mg^2+ has valency 2. SO4^2− has valency 2.",
+   "te": "Magnesium sulphate కి formula తయారు చెయ్యి. M G, two plus కి valency two. S O four, two minus కి valency two."
+  },
+  {
+   "n": "581",
+   "part": 17,
+   "key": "make:14",
+   "en": "Make the formula of Zinc carbonate. Zn^2+ has valency 2. CO3^2− has valency 2.",
+   "te": "Zinc carbonate కి formula తయారు చెయ్యి. Z N, two plus కి valency two. C O three, two minus కి valency two."
+  },
+  {
+   "n": "582",
+   "part": 17,
+   "key": "make:15",
+   "en": "Make the formula of Aluminium oxide. Al^3+ has valency 3. O^2− has valency 2.",
+   "te": "Aluminium oxide కి formula తయారు చెయ్యి. A L, three plus కి valency three. O, two minus కి valency two."
+  },
+  {
+   "n": "583",
+   "part": 17,
+   "key": "make:16",
+   "en": "Make the formula of Aluminium sulphate. Al^3+ has valency 3. SO4^2− has valency 2.",
+   "te": "Aluminium sulphate కి formula తయారు చెయ్యి. A L, three plus కి valency three. S O four, two minus కి valency two."
+  },
+  {
+   "n": "584",
+   "part": 17,
+   "key": "make:17",
+   "en": "Make the formula of Calcium phosphate. Ca^2+ has valency 2. PO4^3− has valency 3.",
+   "te": "Calcium phosphate కి formula తయారు చెయ్యి. C A, two plus కి valency two. P O four, three minus కి valency three."
+  },
+  {
+   "n": "585",
+   "part": 17,
+   "key": "make:18",
+   "en": "Make the formula of Sodium phosphate. Na^+ has valency 1. PO4^3− has valency 3.",
+   "te": "Sodium phosphate కి formula తయారు చెయ్యి. N A plus కి valency one. P O four, three minus కి valency three."
+  },
+  {
+   "n": "586",
+   "part": 17,
+   "key": "make:19",
+   "en": "Make the formula of Aluminium phosphate. Al^3+ has valency 3. PO4^3− has valency 3.",
+   "te": "Aluminium phosphate కి formula తయారు చెయ్యి. A L, three plus కి valency three. P O four, three minus కి valency three."
+  },
+  {
+   "n": "587",
+   "part": 18,
+   "key": "tip:guide",
+   "en": "Drag each valency number along its glowing arrow to the other ion. (Or tap a number, then tap a box.)",
+   "te": "మెరుస్తున్న బాణం గుర్తు వెంట, ప్రతి valency number ని అవతలి ion దగ్గరికి drag చెయ్యి. లేదా ముందు number ని tap చేసి, తర్వాత box ని tap చెయ్యి."
+  },
+  {
+   "n": "588",
+   "part": 18,
+   "key": "tip",
+   "en": "Drag each valency across to the other ion (criss-cross).",
+   "te": "ప్రతి valency ని అవతలి ion దగ్గరికి drag చెయ్యి. ఇదే criss-cross."
+  },
+  {
+   "n": "589",
+   "part": 18,
+   "key": "under:Na",
+   "en": "… goes under Sodium. Now the other one!",
+   "te": "కరెక్ట్! ఈ number sodium కిందకి వెళ్తుంది. ఇప్పుడు రెండో number ని పెట్టు!"
+  },
+  {
+   "n": "590",
+   "part": 18,
+   "key": "under:K",
+   "en": "… goes under Potassium. Now the other one!",
+   "te": "కరెక్ట్! ఈ number potassium కిందకి వెళ్తుంది. ఇప్పుడు రెండో number ని పెట్టు!"
+  },
+  {
+   "n": "591",
+   "part": 18,
+   "key": "under:NH4",
+   "en": "… goes under Ammonium. Now the other one!",
+   "te": "కరెక్ట్! ఈ number ammonium కిందకి వెళ్తుంది. ఇప్పుడు రెండో number ని పెట్టు!"
+  },
+  {
+   "n": "592",
+   "part": 18,
+   "key": "under:Ca",
+   "en": "… goes under Calcium. Now the other one!",
+   "te": "కరెక్ట్! ఈ number calcium కిందకి వెళ్తుంది. ఇప్పుడు రెండో number ని పెట్టు!"
+  },
+  {
+   "n": "593",
+   "part": 18,
+   "key": "under:Mg",
+   "en": "… goes under Magnesium. Now the other one!",
+   "te": "కరెక్ట్! ఈ number magnesium కిందకి వెళ్తుంది. ఇప్పుడు రెండో number ని పెట్టు!"
+  },
+  {
+   "n": "594",
+   "part": 18,
+   "key": "under:Zn",
+   "en": "… goes under Zinc. Now the other one!",
+   "te": "కరెక్ట్! ఈ number zinc కిందకి వెళ్తుంది. ఇప్పుడు రెండో number ని పెట్టు!"
+  },
+  {
+   "n": "595",
+   "part": 18,
+   "key": "under:Al",
+   "en": "… goes under Aluminium. Now the other one!",
+   "te": "కరెక్ట్! ఈ number aluminium కిందకి వెళ్తుంది. ఇప్పుడు రెండో number ని పెట్టు!"
+  },
+  {
+   "n": "596",
+   "part": 18,
+   "key": "under:Cl",
+   "en": "… goes under Chloride. Now the other one!",
+   "te": "కరెక్ట్! ఈ number chloride కిందకి వెళ్తుంది. ఇప్పుడు రెండో number ని పెట్టు!"
+  },
+  {
+   "n": "597",
+   "part": 18,
+   "key": "under:OH",
+   "en": "… goes under Hydroxide. Now the other one!",
+   "te": "కరెక్ట్! ఈ number hydroxide కిందకి వెళ్తుంది. ఇప్పుడు రెండో number ని పెట్టు!"
+  },
+  {
+   "n": "598",
+   "part": 18,
+   "key": "under:NO3",
+   "en": "… goes under Nitrate. Now the other one!",
+   "te": "కరెక్ట్! ఈ number nitrate కిందకి వెళ్తుంది. ఇప్పుడు రెండో number ని పెట్టు!"
+  },
+  {
+   "n": "599",
+   "part": 18,
+   "key": "under:O",
+   "en": "… goes under Oxide. Now the other one!",
+   "te": "కరెక్ట్! ఈ number oxide కిందకి వెళ్తుంది. ఇప్పుడు రెండో number ని పెట్టు!"
+  },
+  {
+   "n": "600",
+   "part": 18,
+   "key": "under:SO4",
+   "en": "… goes under Sulphate. Now the other one!",
+   "te": "కరెక్ట్! ఈ number sulphate కిందకి వెళ్తుంది. ఇప్పుడు రెండో number ని పెట్టు!"
+  },
+  {
+   "n": "601",
+   "part": 18,
+   "key": "under:CO3",
+   "en": "… goes under Carbonate. Now the other one!",
+   "te": "కరెక్ట్! ఈ number carbonate కిందకి వెళ్తుంది. ఇప్పుడు రెండో number ని పెట్టు!"
+  },
+  {
+   "n": "602",
+   "part": 18,
+   "key": "under:PO4",
+   "en": "… goes under Phosphate. Now the other one!",
+   "te": "కరెక్ట్! ఈ number phosphate కిందకి వెళ్తుంది. ఇప్పుడు రెండో number ని పెట్టు!"
+  },
+  {
+   "n": "603",
+   "part": 18,
+   "key": "over:Na",
+   "en": "Cross over! The valency of Sodium goes under … (the glowing box).",
+   "te": "Cross చెయ్యాలి! Sodium valency, అవతల మెరుస్తున్న box లోకి వెళ్ళాలి."
+  },
+  {
+   "n": "604",
+   "part": 18,
+   "key": "over:K",
+   "en": "Cross over! The valency of Potassium goes under … (the glowing box).",
+   "te": "Cross చెయ్యాలి! Potassium valency, అవతల మెరుస్తున్న box లోకి వెళ్ళాలి."
+  },
+  {
+   "n": "605",
+   "part": 18,
+   "key": "over:NH4",
+   "en": "Cross over! The valency of Ammonium goes under … (the glowing box).",
+   "te": "Cross చెయ్యాలి! Ammonium valency, అవతల మెరుస్తున్న box లోకి వెళ్ళాలి."
+  },
+  {
+   "n": "606",
+   "part": 18,
+   "key": "over:Ca",
+   "en": "Cross over! The valency of Calcium goes under … (the glowing box).",
+   "te": "Cross చెయ్యాలి! Calcium valency, అవతల మెరుస్తున్న box లోకి వెళ్ళాలి."
+  },
+  {
+   "n": "607",
+   "part": 18,
+   "key": "over:Mg",
+   "en": "Cross over! The valency of Magnesium goes under … (the glowing box).",
+   "te": "Cross చెయ్యాలి! Magnesium valency, అవతల మెరుస్తున్న box లోకి వెళ్ళాలి."
+  },
+  {
+   "n": "608",
+   "part": 18,
+   "key": "over:Zn",
+   "en": "Cross over! The valency of Zinc goes under … (the glowing box).",
+   "te": "Cross చెయ్యాలి! Zinc valency, అవతల మెరుస్తున్న box లోకి వెళ్ళాలి."
+  },
+  {
+   "n": "609",
+   "part": 18,
+   "key": "over:Al",
+   "en": "Cross over! The valency of Aluminium goes under … (the glowing box).",
+   "te": "Cross చెయ్యాలి! Aluminium valency, అవతల మెరుస్తున్న box లోకి వెళ్ళాలి."
+  },
+  {
+   "n": "610",
+   "part": 18,
+   "key": "over:Cl",
+   "en": "Cross over! The valency of Chloride goes under … (the glowing box).",
+   "te": "Cross చెయ్యాలి! Chloride valency, అవతల మెరుస్తున్న box లోకి వెళ్ళాలి."
+  },
+  {
+   "n": "611",
+   "part": 18,
+   "key": "over:OH",
+   "en": "Cross over! The valency of Hydroxide goes under … (the glowing box).",
+   "te": "Cross చెయ్యాలి! Hydroxide valency, అవతల మెరుస్తున్న box లోకి వెళ్ళాలి."
+  },
+  {
+   "n": "612",
+   "part": 18,
+   "key": "over:NO3",
+   "en": "Cross over! The valency of Nitrate goes under … (the glowing box).",
+   "te": "Cross చెయ్యాలి! Nitrate valency, అవతల మెరుస్తున్న box లోకి వెళ్ళాలి."
+  },
+  {
+   "n": "613",
+   "part": 18,
+   "key": "over:O",
+   "en": "Cross over! The valency of Oxide goes under … (the glowing box).",
+   "te": "Cross చెయ్యాలి! Oxide valency, అవతల మెరుస్తున్న box లోకి వెళ్ళాలి."
+  },
+  {
+   "n": "614",
+   "part": 18,
+   "key": "over:SO4",
+   "en": "Cross over! The valency of Sulphate goes under … (the glowing box).",
+   "te": "Cross చెయ్యాలి! Sulphate valency, అవతల మెరుస్తున్న box లోకి వెళ్ళాలి."
+  },
+  {
+   "n": "615",
+   "part": 18,
+   "key": "over:CO3",
+   "en": "Cross over! The valency of Carbonate goes under … (the glowing box).",
+   "te": "Cross చెయ్యాలి! Carbonate valency, అవతల మెరుస్తున్న box లోకి వెళ్ళాలి."
+  },
+  {
+   "n": "616",
+   "part": 18,
+   "key": "over:PO4",
+   "en": "Cross over! The valency of Phosphate goes under … (the glowing box).",
+   "te": "Cross చెయ్యాలి! Phosphate valency, అవతల మెరుస్తున్న box లోకి వెళ్ళాలి."
+  },
+  {
+   "n": "617",
+   "part": 18,
+   "key": "x:good",
+   "en": "Good crossing. Now: add brackets, cut down, or is the formula ready?",
+   "te": "చాలా బాగా cross చేశావు! ఇప్పుడు ఏం చెయ్యాలి? Brackets పెట్టాలా, cut down చెయ్యాలా, లేక formula ready అయిపోయిందా?"
+  },
+  {
+   "n": "618",
+   "part": 18,
+   "key": "x:tapbox",
+   "en": "Now tap the box where this number goes.",
+   "te": "ఇప్పుడు ఈ number ఎక్కడికి వెళ్ళాలో, ఆ box ని tap చెయ్యి."
+  },
+  {
+   "n": "619",
+   "part": 18,
+   "key": "x:picknum",
+   "en": "Pick a valency number first, then tap this box.",
+   "te": "ముందు ఒక valency number ని ఎంచుకో, తర్వాత ఈ box ని tap చెయ్యి."
+  },
+  {
+   "n": "620",
+   "part": 18,
+   "key": "x:brok",
+   "en": "Brackets added around the group. Anything more?",
+   "te": "Group చుట్టూ brackets పెట్టేశాం. ఇంకా ఏమైనా చెయ్యాలా?"
+  },
+  {
+   "n": "621",
+   "part": 18,
+   "key": "x:cut2",
+   "en": "2 : 2 becomes 1 : 1. Anything more?",
+   "te": "Two is to two, cut down చేస్తే one is to one అయింది. ఇంకా ఏమైనా చెయ్యాలా?"
+  },
+  {
+   "n": "622",
+   "part": 18,
+   "key": "x:cut3",
+   "en": "3 : 3 becomes 1 : 1. Anything more?",
+   "te": "Three is to three, cut down చేస్తే one is to one అయింది. ఇంకా ఏమైనా చెయ్యాలా?"
+  },
+  {
+   "n": "623",
+   "part": 18,
+   "key": "x:cutfirst",
+   "en": "First cut down: both numbers are the same.",
+   "te": "ముందు cut down చెయ్యి, ఎందుకంటే రెండు సంఖ్యలు ఒకటే."
+  },
+  {
+   "n": "624",
+   "part": 18,
+   "key": "x:brdone",
+   "en": "Brackets are already added.",
+   "te": "Brackets ఇప్పటికే పెట్టేశాం."
+  },
+  {
+   "n": "625",
+   "part": 18,
+   "key": "x:brno",
+   "en": "No brackets needed. Brackets are only for a group of atoms taken 2 or 3 times.",
+   "te": "ఇక్కడ brackets అవసరం లేదు. Atoms group రెండు లేదా మూడు సార్లు వచ్చినప్పుడు మాత్రమే brackets పెట్టాలి."
+  },
+  {
+   "n": "626",
+   "part": 18,
+   "key": "x:cutdone",
+   "en": "Already cut down.",
+   "te": "ఇప్పటికే cut down చేసేశాం."
+  },
+  {
+   "n": "627",
+   "part": 18,
+   "key": "x:cutno",
+   "en": "Cannot cut down. Cut down only when both numbers are the same, like 2 and 2.",
+   "te": "ఇక్కడ cut down చెయ్యలేం. రెండు సంఖ్యలు ఒకటే అయినప్పుడు మాత్రమే cut down చెయ్యాలి, two, two లాగా."
+  },
+  {
+   "n": "628",
+   "part": 18,
+   "key": "x:nocut",
+   "en": "Not ready. Both numbers are the same, so cut down first.",
+   "te": "Formula ఇంకా ready కాలేదు. రెండు సంఖ్యలు ఒకటే ఉన్నాయి, కాబట్టి ముందు cut down చెయ్యి."
+  },
+  {
+   "n": "629",
+   "part": 18,
+   "key": "x:nobr",
+   "en": "Not ready. A group of atoms is taken more than once, so it needs brackets.",
+   "te": "Formula ఇంకా ready కాలేదు. ఒక atoms group ఒకటి కంటే ఎక్కువ సార్లు వచ్చింది, కాబట్టి brackets పెట్టాలి."
+  },
+  {
+   "n": "630",
+   "part": 18,
+   "key": "x:fixed",
+   "en": "You fixed it.",
+   "te": "భలే, నువ్వే సరిచేశావు!"
+  },
+  {
+   "n": "631",
+   "part": 18,
+   "key": "x:one",
+   "en": "The number 1 is not written.",
+   "te": "Number one ని మనం ఎప్పుడూ రాయము, గుర్తుపెట్టుకో."
+  },
+  {
+   "n": "632",
+   "part": 19,
+   "key": "made:0",
+   "en": "NaCl is Sodium chloride. Rule: 1s are not written.",
+   "te": "Sodium chloride కి formula, N A C L. ఇక్కడ గుర్తుపెట్టుకోవాల్సింది ఏంటంటే, one ని రాయనవసరం లేదు."
+  },
+  {
+   "n": "633",
+   "part": 19,
+   "key": "made:1",
+   "en": "KOH is Potassium hydroxide. Rule: 1s are not written.",
+   "te": "Potassium hydroxide కి formula, K O H. ఇక్కడ గుర్తుపెట్టుకోవాల్సింది ఏంటంటే, one ని రాయనవసరం లేదు."
+  },
+  {
+   "n": "634",
+   "part": 19,
+   "key": "made:2",
+   "en": "NH4Cl is Ammonium chloride. Rule: No bracket for 1.",
+   "te": "Ammonium chloride కి formula, N H four C L. ఇక్కడ గుర్తుపెట్టుకోవాల్సింది ఏంటంటే, group ఒక్కసారే వస్తే bracket అవసరం లేదు."
+  },
+  {
+   "n": "635",
+   "part": 19,
+   "key": "made:3",
+   "en": "MgCl2 is Magnesium chloride. Rule: Direct.",
+   "te": "Magnesium chloride కి formula, M G C L two. ఇక్కడ గుర్తుపెట్టుకోవాల్సింది ఏంటంటే, సంఖ్యలని నేరుగా రాస్తే చాలు."
+  },
+  {
+   "n": "636",
+   "part": 19,
+   "key": "made:4",
+   "en": "Ca(OH)2 is Calcium hydroxide. Rule: Add brackets.",
+   "te": "Calcium hydroxide కి formula, C A, bracket లో O H, two. ఇక్కడ గుర్తుపెట్టుకోవాల్సింది ఏంటంటే, group కి brackets పెట్టాలి."
+  },
+  {
+   "n": "637",
+   "part": 19,
+   "key": "made:5",
+   "en": "Zn(NO3)2 is Zinc nitrate. Rule: Add brackets.",
+   "te": "Zinc nitrate కి formula, Z N, bracket లో N O three, two. ఇక్కడ గుర్తుపెట్టుకోవాల్సింది ఏంటంటే, group కి brackets పెట్టాలి."
+  },
+  {
+   "n": "638",
+   "part": 19,
+   "key": "made:6",
+   "en": "AlCl3 is Aluminium chloride. Rule: Direct.",
+   "te": "Aluminium chloride కి formula, A L C L three. ఇక్కడ గుర్తుపెట్టుకోవాల్సింది ఏంటంటే, సంఖ్యలని నేరుగా రాస్తే చాలు."
+  },
+  {
+   "n": "639",
+   "part": 19,
+   "key": "made:7",
+   "en": "Al(OH)3 is Aluminium hydroxide. Rule: Add brackets.",
+   "te": "Aluminium hydroxide కి formula, A L, bracket లో O H, three. ఇక్కడ గుర్తుపెట్టుకోవాల్సింది ఏంటంటే, group కి brackets పెట్టాలి."
+  },
+  {
+   "n": "640",
+   "part": 19,
+   "key": "made:8",
+   "en": "Na2O is Sodium oxide. Rule: Direct.",
+   "te": "Sodium oxide కి formula, N A two O. ఇక్కడ గుర్తుపెట్టుకోవాల్సింది ఏంటంటే, సంఖ్యలని నేరుగా రాస్తే చాలు."
+  },
+  {
+   "n": "641",
+   "part": 19,
+   "key": "made:9",
+   "en": "K2SO4 is Potassium sulphate. Rule: No bracket for 1.",
+   "te": "Potassium sulphate కి formula, K two S O four. ఇక్కడ గుర్తుపెట్టుకోవాల్సింది ఏంటంటే, group ఒక్కసారే వస్తే bracket అవసరం లేదు."
+  },
+  {
+   "n": "642",
+   "part": 19,
+   "key": "made:10",
+   "en": "(NH4)2SO4 is Ammonium sulphate. Rule: Bracket on cation.",
+   "te": "Ammonium sulphate కి formula, bracket లో N H four, two, S O four. ఇక్కడ గుర్తుపెట్టుకోవాల్సింది ఏంటంటే, cation కి bracket పెట్టాలి."
+  },
+  {
+   "n": "643",
+   "part": 19,
+   "key": "made:11",
+   "en": "Na2CO3 is Sodium carbonate. Rule: Direct.",
+   "te": "Sodium carbonate కి formula, N A two C O three. ఇక్కడ గుర్తుపెట్టుకోవాల్సింది ఏంటంటే, సంఖ్యలని నేరుగా రాస్తే చాలు."
+  },
+  {
+   "n": "644",
+   "part": 19,
+   "key": "made:12",
+   "en": "CaO is Calcium oxide. Rule: Cut down 2 : 2.",
+   "te": "Calcium oxide కి formula, C A O. ఇక్కడ గుర్తుపెట్టుకోవాల్సింది ఏంటంటే, two, two ని cut down చెయ్యాలి."
+  },
+  {
+   "n": "645",
+   "part": 19,
+   "key": "made:13",
+   "en": "MgSO4 is Magnesium sulphate. Rule: Cut down 2 : 2.",
+   "te": "Magnesium sulphate కి formula, M G S O four. ఇక్కడ గుర్తుపెట్టుకోవాల్సింది ఏంటంటే, two, two ని cut down చెయ్యాలి."
+  },
+  {
+   "n": "646",
+   "part": 19,
+   "key": "made:14",
+   "en": "ZnCO3 is Zinc carbonate. Rule: Cut down 2 : 2.",
+   "te": "Zinc carbonate కి formula, Z N C O three. ఇక్కడ గుర్తుపెట్టుకోవాల్సింది ఏంటంటే, two, two ని cut down చెయ్యాలి."
+  },
+  {
+   "n": "647",
+   "part": 19,
+   "key": "made:15",
+   "en": "Al2O3 is Aluminium oxide. Rule: Direct.",
+   "te": "Aluminium oxide కి formula, A L two O three. ఇక్కడ గుర్తుపెట్టుకోవాల్సింది ఏంటంటే, సంఖ్యలని నేరుగా రాస్తే చాలు."
+  },
+  {
+   "n": "648",
+   "part": 19,
+   "key": "made:16",
+   "en": "Al2(SO4)3 is Aluminium sulphate. Rule: Add brackets.",
+   "te": "Aluminium sulphate కి formula, A L two, bracket లో S O four, three. ఇక్కడ గుర్తుపెట్టుకోవాల్సింది ఏంటంటే, group కి brackets పెట్టాలి."
+  },
+  {
+   "n": "649",
+   "part": 19,
+   "key": "made:17",
+   "en": "Ca3(PO4)2 is Calcium phosphate. Rule: Add brackets.",
+   "te": "Calcium phosphate కి formula, C A three, bracket లో P O four, two. ఇక్కడ గుర్తుపెట్టుకోవాల్సింది ఏంటంటే, group కి brackets పెట్టాలి."
+  },
+  {
+   "n": "650",
+   "part": 19,
+   "key": "made:18",
+   "en": "Na3PO4 is Sodium phosphate. Rule: No bracket for 1.",
+   "te": "Sodium phosphate కి formula, N A three P O four. ఇక్కడ గుర్తుపెట్టుకోవాల్సింది ఏంటంటే, group ఒక్కసారే వస్తే bracket అవసరం లేదు."
+  },
+  {
+   "n": "651",
+   "part": 19,
+   "key": "made:19",
+   "en": "AlPO4 is Aluminium phosphate. Rule: Cut down 3 : 3.",
+   "te": "Aluminium phosphate కి formula, A L P O four. ఇక్కడ గుర్తుపెట్టుకోవాల్సింది ఏంటంటే, three, three ని cut down చెయ్యాలి."
+  },
+  {
+   "n": "652",
+   "part": 20,
+   "key": "lab:1",
+   "en": "Hydrogen. Symbol H. Atomic number 1. Atomic mass 1 u. Non-metal, Gas. The lightest element. Stars like our Sun are mostly hydrogen!",
+   "te": "Hydrogen. దీని symbol capital H. Atomic number one, atomic mass one. ఇది ఒక non-metal, gas రూపంలో ఉంటుంది. ఇది అన్నిటికంటే తేలికైన element. మన సూర్యుడి లాంటి నక్షత్రాలు ఎక్కువగా hydrogen తోనే తయారయ్యాయి!"
+  },
+  {
+   "n": "653",
+   "part": 20,
+   "key": "lab:2",
+   "en": "Helium. Symbol He. Atomic number 2. Atomic mass 4 u. Noble gas, Gas. Lighter than air, so helium balloons float up.",
+   "te": "Helium. దీని symbol capital H, small E. Atomic number two, atomic mass four. ఇది ఒక noble gas, gas రూపంలో ఉంటుంది. ఇది గాలి కంటే తేలిక, అందుకే helium balloons పైకి ఎగురుతాయి."
+  },
+  {
+   "n": "654",
+   "part": 20,
+   "key": "lab:3",
+   "en": "Lithium. Symbol Li. Atomic number 3. Atomic mass 7 u. Alkali metal, Solid. The lightest metal. It powers the battery in your phone.",
+   "te": "Lithium. దీని symbol capital L, small I. Atomic number three, atomic mass seven. ఇది ఒక alkali metal, solid రూపంలో ఉంటుంది. ఇది అన్నిటికంటే తేలికైన metal. నీ phone battery లో ఉండేది ఇదే."
+  },
+  {
+   "n": "655",
+   "part": 20,
+   "key": "lab:4",
+   "en": "Beryllium. Symbol Be. Atomic number 4. Atomic mass 9 u. Alkaline earth metal, Solid. A light, strong metal used in space telescopes.",
+   "te": "Beryllium. దీని symbol capital B, small E. Atomic number four, atomic mass nine. ఇది ఒక alkaline earth metal, solid రూపంలో ఉంటుంది. ఇది తేలికైన, గట్టి metal. Space telescopes లో వాడతారు."
+  },
+  {
+   "n": "656",
+   "part": 20,
+   "key": "lab:5",
+   "en": "Boron. Symbol B. Atomic number 5. Atomic mass 11 u. Metalloid, Solid. Boron is used to make heat-proof glass for labs.",
+   "te": "Boron. దీని symbol capital B. Atomic number five, atomic mass eleven. ఇది ఒక metalloid, solid రూపంలో ఉంటుంది. Lab లో వాడే, వేడిని తట్టుకునే glass తయారీలో దీన్ని వాడతారు."
+  },
+  {
+   "n": "657",
+   "part": 20,
+   "key": "lab:6",
+   "en": "Carbon. Symbol C. Atomic number 6. Atomic mass 12 u. Non-metal, Solid. Pencil lead (graphite) and diamond are both pure carbon!",
+   "te": "Carbon. దీని symbol capital C. Atomic number six, atomic mass twelve. ఇది ఒక non-metal, solid రూపంలో ఉంటుంది. Pencil లో ఉండే graphite, ఇంకా diamond, ఈ రెండూ pure carbon తోనే తయారవుతాయి!"
+  },
+  {
+   "n": "658",
+   "part": 20,
+   "key": "lab:7",
+   "en": "Nitrogen. Symbol N. Atomic number 7. Atomic mass 14 u. Non-metal, Gas. About 78% of the air we breathe is nitrogen.",
+   "te": "Nitrogen. దీని symbol capital N. Atomic number seven, atomic mass fourteen. ఇది ఒక non-metal, gas రూపంలో ఉంటుంది. మనం పీల్చే గాలిలో దాదాపు seventy-eight percent ఇదే ఉంటుంది."
+  },
+  {
+   "n": "659",
+   "part": 20,
+   "key": "lab:8",
+   "en": "Oxygen. Symbol O. Atomic number 8. Atomic mass 16 u. Non-metal, Gas. We need oxygen to breathe. Fire needs it to burn.",
+   "te": "Oxygen. దీని symbol capital O. Atomic number eight, atomic mass sixteen. ఇది ఒక non-metal, gas రూపంలో ఉంటుంది. మనం ఊపిరి పీల్చడానికి oxygen కావాలి. మంట మండడానికి కూడా oxygen కావాలి."
+  },
+  {
+   "n": "660",
+   "part": 20,
+   "key": "lab:9",
+   "en": "Fluorine. Symbol F. Atomic number 9. Atomic mass 19 u. Halogen, Gas. Fluoride in toothpaste keeps your teeth strong.",
+   "te": "Fluorine. దీని symbol capital F. Atomic number nine, atomic mass nineteen. ఇది ఒక halogen, gas రూపంలో ఉంటుంది. Toothpaste లో ఉండే fluoride, నీ పళ్ళని గట్టిగా ఉంచుతుంది."
+  },
+  {
+   "n": "661",
+   "part": 20,
+   "key": "lab:10",
+   "en": "Neon. Symbol Ne. Atomic number 10. Atomic mass 20 u. Noble gas, Gas. Neon gives the bright red-orange glow of neon signs.",
+   "te": "Neon. దీని symbol capital N, small E. Atomic number ten, atomic mass twenty. ఇది ఒక noble gas, gas రూపంలో ఉంటుంది. Neon signs లో కనిపించే ఎరుపు, orange కాంతి దీని వల్లే వస్తుంది."
+  },
+  {
+   "n": "662",
+   "part": 20,
+   "key": "lab:11",
+   "en": "Sodium. Symbol Na. Atomic number 11. Atomic mass 23 u. Alkali metal, Solid. So soft you can cut it with a knife. Kept under oil!",
+   "te": "Sodium. దీని symbol capital N, small A. Atomic number eleven, atomic mass twenty-three. ఇది ఒక alkali metal, solid రూపంలో ఉంటుంది. ఇది ఎంత మెత్తగా ఉంటుందంటే, దీన్ని కత్తితో కోయవచ్చు. దీన్ని ఎప్పుడూ oil లో ఉంచుతారు!"
+  },
+  {
+   "n": "663",
+   "part": 20,
+   "key": "lab:12",
+   "en": "Magnesium. Symbol Mg. Atomic number 12. Atomic mass 24 u. Alkaline earth metal, Solid. Burns with a dazzling white flame, used in fireworks.",
+   "te": "Magnesium. దీని symbol capital M, small G. Atomic number twelve, atomic mass twenty-four. ఇది ఒక alkaline earth metal, solid రూపంలో ఉంటుంది. ఇది కళ్ళు మిరుమిట్లు గొలిపే తెల్లని మంటతో మండుతుంది. Fireworks లో వాడతారు."
+  },
+  {
+   "n": "664",
+   "part": 20,
+   "key": "lab:13",
+   "en": "Aluminium. Symbol Al. Atomic number 13. Atomic mass 27 u. Metal, Solid. Light and shiny: used for foil, cans and aeroplanes.",
+   "te": "Aluminium. దీని symbol capital A, small L. Atomic number thirteen, atomic mass twenty-seven. ఇది ఒక metal, solid రూపంలో ఉంటుంది. ఇది తేలికగా, మెరుస్తూ ఉంటుంది. Foil, cans, aeroplanes తయారీలో వాడతారు."
+  },
+  {
+   "n": "665",
+   "part": 20,
+   "key": "lab:14",
+   "en": "Silicon. Symbol Si. Atomic number 14. Atomic mass 28 u. Metalloid, Solid. Computer chips are made from silicon.",
+   "te": "Silicon. దీని symbol capital S, small I. Atomic number fourteen, atomic mass twenty-eight. ఇది ఒక metalloid, solid రూపంలో ఉంటుంది. Computer chips ని దీనితోనే తయారు చేస్తారు."
+  },
+  {
+   "n": "666",
+   "part": 20,
+   "key": "lab:15",
+   "en": "Phosphorus. Symbol P. Atomic number 15. Atomic mass 31 u. Non-metal, Solid. Red phosphorus is on the side of every matchbox.",
+   "te": "Phosphorus. దీని symbol capital P. Atomic number fifteen, atomic mass thirty-one. ఇది ఒక non-metal, solid రూపంలో ఉంటుంది. ప్రతి అగ్గిపెట్టె పక్కన ఉండే ఎర్రటి పట్టీలో red phosphorus ఉంటుంది."
+  },
+  {
+   "n": "667",
+   "part": 20,
+   "key": "lab:16",
+   "en": "Sulphur. Symbol S. Atomic number 16. Atomic mass 32 u. Non-metal, Solid. A bright yellow solid found near volcanoes.",
+   "te": "Sulphur. దీని symbol capital S. Atomic number sixteen, atomic mass thirty-two. ఇది ఒక non-metal, solid రూపంలో ఉంటుంది. ఇది volcanoes దగ్గర దొరికే, మెరిసే పసుపు రంగు పదార్థం."
+  },
+  {
+   "n": "668",
+   "part": 20,
+   "key": "lab:17",
+   "en": "Chlorine. Symbol Cl. Atomic number 17. Atomic mass 35.5 u. Halogen, Gas. A yellow-green gas used to make drinking water safe.",
+   "te": "Chlorine. దీని symbol capital C, small L. Atomic number seventeen, atomic mass thirty-five point five. ఇది ఒక halogen, gas రూపంలో ఉంటుంది. దీని రంగు పసుపు, ఆకుపచ్చ కలిసినట్టు ఉంటుంది. తాగే నీళ్ళని safe గా చెయ్యడానికి వాడతారు."
+  },
+  {
+   "n": "669",
+   "part": 20,
+   "key": "lab:18",
+   "en": "Argon. Symbol Ar. Atomic number 18. Atomic mass 40 u. Noble gas, Gas. Argon fills light bulbs so the filament does not burn.",
+   "te": "Argon. దీని symbol capital A, small R. Atomic number eighteen, atomic mass forty. ఇది ఒక noble gas, gas రూపంలో ఉంటుంది. Filament కాలిపోకుండా ఉండటానికి, light bulbs లో దీన్ని నింపుతారు."
+  },
+  {
+   "n": "670",
+   "part": 20,
+   "key": "lab:19",
+   "en": "Potassium. Symbol K. Atomic number 19. Atomic mass 39 u. Alkali metal, Solid. Bananas are rich in potassium, good for your muscles.",
+   "te": "Potassium. దీని symbol capital K. Atomic number nineteen, atomic mass thirty-nine. ఇది ఒక alkali metal, solid రూపంలో ఉంటుంది. అరటిపళ్ళలో ఇది ఎక్కువగా ఉంటుంది. నీ muscles కి చాలా మంచిది."
+  },
+  {
+   "n": "671",
+   "part": 20,
+   "key": "lab:20",
+   "en": "Calcium. Symbol Ca. Atomic number 20. Atomic mass 40 u. Alkaline earth metal, Solid. Your bones and teeth are full of calcium.",
+   "te": "Calcium. దీని symbol capital C, small A. Atomic number twenty, atomic mass forty. ఇది ఒక alkaline earth metal, solid రూపంలో ఉంటుంది. నీ ఎముకల్లో, పళ్ళలో calcium నిండుగా ఉంటుంది."
+  },
+  {
+   "n": "672",
+   "part": 20,
+   "key": "lab:21",
+   "en": "Scandium. Symbol Sc. Atomic number 21. Atomic mass 45 u. Transition metal, Solid. Mixed with aluminium to make strong bicycle frames.",
+   "te": "Scandium. దీని symbol capital S, small C. Atomic number twenty-one, atomic mass forty-five. ఇది ఒక transition metal, solid రూపంలో ఉంటుంది. దీన్ని aluminium తో కలిపి, గట్టి bicycle frames తయారు చేస్తారు."
+  },
+  {
+   "n": "673",
+   "part": 20,
+   "key": "lab:22",
+   "en": "Titanium. Symbol Ti. Atomic number 22. Atomic mass 48 u. Transition metal, Solid. Strong and light, used in jets and bone implants.",
+   "te": "Titanium. దీని symbol capital T, small I. Atomic number twenty-two, atomic mass forty-eight. ఇది ఒక transition metal, solid రూపంలో ఉంటుంది. ఇది గట్టిగా, తేలికగా ఉంటుంది. Jets లో, bone implants లో వాడతారు."
+  },
+  {
+   "n": "674",
+   "part": 20,
+   "key": "lab:23",
+   "en": "Vanadium. Symbol V. Atomic number 23. Atomic mass 51 u. Transition metal, Solid. Added to steel to make super-strong tools.",
+   "te": "Vanadium. దీని symbol capital V. Atomic number twenty-three, atomic mass fifty-one. ఇది ఒక transition metal, solid రూపంలో ఉంటుంది. చాలా గట్టి tools తయారు చెయ్యడానికి, దీన్ని steel లో కలుపుతారు."
+  },
+  {
+   "n": "675",
+   "part": 20,
+   "key": "lab:24",
+   "en": "Chromium. Symbol Cr. Atomic number 24. Atomic mass 52 u. Transition metal, Solid. Gives the mirror-like shine to chrome-plated parts.",
+   "te": "Chromium. దీని symbol capital C, small R. Atomic number twenty-four, atomic mass fifty-two. ఇది ఒక transition metal, solid రూపంలో ఉంటుంది. Chrome plating చేసిన వస్తువులు అద్దంలా మెరిసేది దీని వల్లే."
+  },
+  {
+   "n": "676",
+   "part": 20,
+   "key": "lab:25",
+   "en": "Manganese. Symbol Mn. Atomic number 25. Atomic mass 55 u. Transition metal, Solid. Used to make steel tough, like in railway tracks.",
+   "te": "Manganese. దీని symbol capital M, small N. Atomic number twenty-five, atomic mass fifty-five. ఇది ఒక transition metal, solid రూపంలో ఉంటుంది. Steel ని గట్టిగా చెయ్యడానికి దీన్ని వాడతారు, railway tracks లో లాగా."
+  },
+  {
+   "n": "677",
+   "part": 20,
+   "key": "lab:26",
+   "en": "Iron. Symbol Fe. Atomic number 26. Atomic mass 56 u. Transition metal, Solid. Iron in your blood carries oxygen around your body.",
+   "te": "Iron, అంటే ఇనుము. దీని symbol capital F, small E. Atomic number twenty-six, atomic mass fifty-six. ఇది ఒక transition metal, solid రూపంలో ఉంటుంది. నీ రక్తంలో ఉండే iron, oxygen ని శరీరం మొత్తానికి మోసుకెళ్తుంది."
+  },
+  {
+   "n": "678",
+   "part": 20,
+   "key": "lab:27",
+   "en": "Cobalt. Symbol Co. Atomic number 27. Atomic mass 59 u. Transition metal, Solid. Gives glass and pottery a deep blue colour.",
+   "te": "Cobalt. దీని symbol capital C, small O. Atomic number twenty-seven, atomic mass fifty-nine. ఇది ఒక transition metal, solid రూపంలో ఉంటుంది. ఇది glass కి, మట్టి పాత్రలకి ముదురు నీలం రంగు ఇస్తుంది."
+  },
+  {
+   "n": "679",
+   "part": 20,
+   "key": "lab:28",
+   "en": "Nickel. Symbol Ni. Atomic number 28. Atomic mass 59 u. Transition metal, Solid. Used in coins and in stainless steel.",
+   "te": "Nickel. దీని symbol capital N, small I. Atomic number twenty-eight, atomic mass fifty-nine. ఇది ఒక transition metal, solid రూపంలో ఉంటుంది. దీన్ని coins లో, stainless steel లో వాడతారు."
+  },
+  {
+   "n": "680",
+   "part": 20,
+   "key": "lab:29",
+   "en": "Copper. Symbol Cu. Atomic number 29. Atomic mass 63.5 u. Transition metal, Solid. Carries electricity in almost every wire at home.",
+   "te": "Copper, అంటే రాగి. దీని symbol capital C, small U. Atomic number twenty-nine, atomic mass sixty-three point five. ఇది ఒక transition metal, solid రూపంలో ఉంటుంది. మన ఇంట్లో దాదాపు ప్రతి wire లో current ని మోసుకెళ్ళేది ఇదే."
+  },
+  {
+   "n": "681",
+   "part": 20,
+   "key": "lab:30",
+   "en": "Zinc. Symbol Zn. Atomic number 30. Atomic mass 65 u. Transition metal, Solid. A zinc coating stops iron from rusting.",
+   "te": "Zinc. దీని symbol capital Z, small N. Atomic number thirty, atomic mass sixty-five. ఇది ఒక transition metal, solid రూపంలో ఉంటుంది. దీని పూత వేస్తే, iron కి తుప్పు పట్టదు."
+  },
+  {
+   "n": "682",
+   "part": 21,
+   "key": "atom:1",
+   "en": "It has 1 protons, 0 neutrons and 1 electrons, in shells 1.",
+   "te": "Hydrogen atom లో ఒక proton, ఒక electron ఉంటాయి. Neutrons అసలు ఉండవు. ఒకే shell లో ఉండే electrons, ఒకటి."
+  },
+  {
+   "n": "683",
+   "part": 21,
+   "key": "atom:2",
+   "en": "It has 2 protons, 2 neutrons and 2 electrons, in shells 2.",
+   "te": "Helium atom లో రెండు protons, రెండు neutrons, రెండు electrons ఉంటాయి. ఒకే shell లో ఉండే electrons, రెండు."
+  },
+  {
+   "n": "684",
+   "part": 21,
+   "key": "atom:3",
+   "en": "It has 3 protons, 4 neutrons and 3 electrons, in shells 2, 1.",
+   "te": "Lithium atom లో మూడు protons, నాలుగు neutrons, మూడు electrons ఉంటాయి. వరుసగా ఒక్కో shell లో ఉండే electrons, రెండు, ఒకటి."
+  },
+  {
+   "n": "685",
+   "part": 21,
+   "key": "atom:4",
+   "en": "It has 4 protons, 5 neutrons and 4 electrons, in shells 2, 2.",
+   "te": "Beryllium atom లో నాలుగు protons, ఐదు neutrons, నాలుగు electrons ఉంటాయి. వరుసగా ఒక్కో shell లో ఉండే electrons, రెండు, రెండు."
+  },
+  {
+   "n": "686",
+   "part": 21,
+   "key": "atom:5",
+   "en": "It has 5 protons, 6 neutrons and 5 electrons, in shells 2, 3.",
+   "te": "Boron atom లో ఐదు protons, ఆరు neutrons, ఐదు electrons ఉంటాయి. వరుసగా ఒక్కో shell లో ఉండే electrons, రెండు, మూడు."
+  },
+  {
+   "n": "687",
+   "part": 21,
+   "key": "atom:6",
+   "en": "It has 6 protons, 6 neutrons and 6 electrons, in shells 2, 4.",
+   "te": "Carbon atom లో ఆరు protons, ఆరు neutrons, ఆరు electrons ఉంటాయి. వరుసగా ఒక్కో shell లో ఉండే electrons, రెండు, నాలుగు."
+  },
+  {
+   "n": "688",
+   "part": 21,
+   "key": "atom:7",
+   "en": "It has 7 protons, 7 neutrons and 7 electrons, in shells 2, 5.",
+   "te": "Nitrogen atom లో ఏడు protons, ఏడు neutrons, ఏడు electrons ఉంటాయి. వరుసగా ఒక్కో shell లో ఉండే electrons, రెండు, ఐదు."
+  },
+  {
+   "n": "689",
+   "part": 21,
+   "key": "atom:8",
+   "en": "It has 8 protons, 8 neutrons and 8 electrons, in shells 2, 6.",
+   "te": "Oxygen atom లో ఎనిమిది protons, ఎనిమిది neutrons, ఎనిమిది electrons ఉంటాయి. వరుసగా ఒక్కో shell లో ఉండే electrons, రెండు, ఆరు."
+  },
+  {
+   "n": "690",
+   "part": 21,
+   "key": "atom:9",
+   "en": "It has 9 protons, 10 neutrons and 9 electrons, in shells 2, 7.",
+   "te": "Fluorine atom లో తొమ్మిది protons, పది neutrons, తొమ్మిది electrons ఉంటాయి. వరుసగా ఒక్కో shell లో ఉండే electrons, రెండు, ఏడు."
+  },
+  {
+   "n": "691",
+   "part": 21,
+   "key": "atom:10",
+   "en": "It has 10 protons, 10 neutrons and 10 electrons, in shells 2, 8.",
+   "te": "Neon atom లో పది protons, పది neutrons, పది electrons ఉంటాయి. వరుసగా ఒక్కో shell లో ఉండే electrons, రెండు, ఎనిమిది."
+  },
+  {
+   "n": "692",
+   "part": 21,
+   "key": "atom:11",
+   "en": "It has 11 protons, 12 neutrons and 11 electrons, in shells 2, 8, 1.",
+   "te": "Sodium atom లో పదకొండు protons, పన్నెండు neutrons, పదకొండు electrons ఉంటాయి. వరుసగా ఒక్కో shell లో ఉండే electrons, రెండు, ఎనిమిది, ఒకటి."
+  },
+  {
+   "n": "693",
+   "part": 21,
+   "key": "atom:12",
+   "en": "It has 12 protons, 12 neutrons and 12 electrons, in shells 2, 8, 2.",
+   "te": "Magnesium atom లో పన్నెండు protons, పన్నెండు neutrons, పన్నెండు electrons ఉంటాయి. వరుసగా ఒక్కో shell లో ఉండే electrons, రెండు, ఎనిమిది, రెండు."
+  },
+  {
+   "n": "694",
+   "part": 21,
+   "key": "atom:13",
+   "en": "It has 13 protons, 14 neutrons and 13 electrons, in shells 2, 8, 3.",
+   "te": "Aluminium atom లో పదమూడు protons, పద్నాలుగు neutrons, పదమూడు electrons ఉంటాయి. వరుసగా ఒక్కో shell లో ఉండే electrons, రెండు, ఎనిమిది, మూడు."
+  },
+  {
+   "n": "695",
+   "part": 21,
+   "key": "atom:14",
+   "en": "It has 14 protons, 14 neutrons and 14 electrons, in shells 2, 8, 4.",
+   "te": "Silicon atom లో పద్నాలుగు protons, పద్నాలుగు neutrons, పద్నాలుగు electrons ఉంటాయి. వరుసగా ఒక్కో shell లో ఉండే electrons, రెండు, ఎనిమిది, నాలుగు."
+  },
+  {
+   "n": "696",
+   "part": 21,
+   "key": "atom:15",
+   "en": "It has 15 protons, 16 neutrons and 15 electrons, in shells 2, 8, 5.",
+   "te": "Phosphorus atom లో పదిహేను protons, పదహారు neutrons, పదిహేను electrons ఉంటాయి. వరుసగా ఒక్కో shell లో ఉండే electrons, రెండు, ఎనిమిది, ఐదు."
+  },
+  {
+   "n": "697",
+   "part": 21,
+   "key": "atom:16",
+   "en": "It has 16 protons, 16 neutrons and 16 electrons, in shells 2, 8, 6.",
+   "te": "Sulphur atom లో పదహారు protons, పదహారు neutrons, పదహారు electrons ఉంటాయి. వరుసగా ఒక్కో shell లో ఉండే electrons, రెండు, ఎనిమిది, ఆరు."
+  },
+  {
+   "n": "698",
+   "part": 21,
+   "key": "atom:17",
+   "en": "It has 17 protons, 19 neutrons and 17 electrons, in shells 2, 8, 7.",
+   "te": "Chlorine atom లో పదిహేడు protons, పందొమ్మిది neutrons, పదిహేడు electrons ఉంటాయి. వరుసగా ఒక్కో shell లో ఉండే electrons, రెండు, ఎనిమిది, ఏడు."
+  },
+  {
+   "n": "699",
+   "part": 21,
+   "key": "atom:18",
+   "en": "It has 18 protons, 22 neutrons and 18 electrons, in shells 2, 8, 8.",
+   "te": "Argon atom లో పద్దెనిమిది protons, ఇరవై రెండు neutrons, పద్దెనిమిది electrons ఉంటాయి. వరుసగా ఒక్కో shell లో ఉండే electrons, రెండు, ఎనిమిది, ఎనిమిది."
+  },
+  {
+   "n": "700",
+   "part": 21,
+   "key": "atom:19",
+   "en": "It has 19 protons, 20 neutrons and 19 electrons, in shells 2, 8, 8, 1.",
+   "te": "Potassium atom లో పందొమ్మిది protons, ఇరవై neutrons, పందొమ్మిది electrons ఉంటాయి. వరుసగా ఒక్కో shell లో ఉండే electrons, రెండు, ఎనిమిది, ఎనిమిది, ఒకటి."
+  },
+  {
+   "n": "701",
+   "part": 21,
+   "key": "atom:20",
+   "en": "It has 20 protons, 20 neutrons and 20 electrons, in shells 2, 8, 8, 2.",
+   "te": "Calcium atom లో ఇరవై protons, ఇరవై neutrons, ఇరవై electrons ఉంటాయి. వరుసగా ఒక్కో shell లో ఉండే electrons, రెండు, ఎనిమిది, ఎనిమిది, రెండు."
+  },
+  {
+   "n": "702",
+   "part": 21,
+   "key": "atom:21",
+   "en": "It has 21 protons, 24 neutrons and 21 electrons, in shells 2, 8, 9, 2.",
+   "te": "Scandium atom లో ఇరవై ఒక్క protons, ఇరవై నాలుగు neutrons, ఇరవై ఒక్క electrons ఉంటాయి. వరుసగా ఒక్కో shell లో ఉండే electrons, రెండు, ఎనిమిది, తొమ్మిది, రెండు."
+  },
+  {
+   "n": "703",
+   "part": 21,
+   "key": "atom:22",
+   "en": "It has 22 protons, 26 neutrons and 22 electrons, in shells 2, 8, 10, 2.",
+   "te": "Titanium atom లో ఇరవై రెండు protons, ఇరవై ఆరు neutrons, ఇరవై రెండు electrons ఉంటాయి. వరుసగా ఒక్కో shell లో ఉండే electrons, రెండు, ఎనిమిది, పది, రెండు."
+  },
+  {
+   "n": "704",
+   "part": 21,
+   "key": "atom:23",
+   "en": "It has 23 protons, 28 neutrons and 23 electrons, in shells 2, 8, 11, 2.",
+   "te": "Vanadium atom లో ఇరవై మూడు protons, ఇరవై ఎనిమిది neutrons, ఇరవై మూడు electrons ఉంటాయి. వరుసగా ఒక్కో shell లో ఉండే electrons, రెండు, ఎనిమిది, పదకొండు, రెండు."
+  },
+  {
+   "n": "705",
+   "part": 21,
+   "key": "atom:24",
+   "en": "It has 24 protons, 28 neutrons and 24 electrons, in shells 2, 8, 13, 1.",
+   "te": "Chromium atom లో ఇరవై నాలుగు protons, ఇరవై ఎనిమిది neutrons, ఇరవై నాలుగు electrons ఉంటాయి. వరుసగా ఒక్కో shell లో ఉండే electrons, రెండు, ఎనిమిది, పదమూడు, ఒకటి."
+  },
+  {
+   "n": "706",
+   "part": 21,
+   "key": "atom:25",
+   "en": "It has 25 protons, 30 neutrons and 25 electrons, in shells 2, 8, 13, 2.",
+   "te": "Manganese atom లో ఇరవై ఐదు protons, ముప్పై neutrons, ఇరవై ఐదు electrons ఉంటాయి. వరుసగా ఒక్కో shell లో ఉండే electrons, రెండు, ఎనిమిది, పదమూడు, రెండు."
+  },
+  {
+   "n": "707",
+   "part": 21,
+   "key": "atom:26",
+   "en": "It has 26 protons, 30 neutrons and 26 electrons, in shells 2, 8, 14, 2.",
+   "te": "Iron atom లో ఇరవై ఆరు protons, ముప్పై neutrons, ఇరవై ఆరు electrons ఉంటాయి. వరుసగా ఒక్కో shell లో ఉండే electrons, రెండు, ఎనిమిది, పద్నాలుగు, రెండు."
+  },
+  {
+   "n": "708",
+   "part": 21,
+   "key": "atom:27",
+   "en": "It has 27 protons, 32 neutrons and 27 electrons, in shells 2, 8, 15, 2.",
+   "te": "Cobalt atom లో ఇరవై ఏడు protons, ముప్పై రెండు neutrons, ఇరవై ఏడు electrons ఉంటాయి. వరుసగా ఒక్కో shell లో ఉండే electrons, రెండు, ఎనిమిది, పదిహేను, రెండు."
+  },
+  {
+   "n": "709",
+   "part": 21,
+   "key": "atom:28",
+   "en": "It has 28 protons, 31 neutrons and 28 electrons, in shells 2, 8, 16, 2.",
+   "te": "Nickel atom లో ఇరవై ఎనిమిది protons, ముప్పై ఒక్క neutrons, ఇరవై ఎనిమిది electrons ఉంటాయి. వరుసగా ఒక్కో shell లో ఉండే electrons, రెండు, ఎనిమిది, పదహారు, రెండు."
+  },
+  {
+   "n": "710",
+   "part": 21,
+   "key": "atom:29",
+   "en": "It has 29 protons, 35 neutrons and 29 electrons, in shells 2, 8, 18, 1.",
+   "te": "Copper atom లో ఇరవై తొమ్మిది protons, ముప్పై ఐదు neutrons, ఇరవై తొమ్మిది electrons ఉంటాయి. వరుసగా ఒక్కో shell లో ఉండే electrons, రెండు, ఎనిమిది, పద్దెనిమిది, ఒకటి."
+  },
+  {
+   "n": "711",
+   "part": 21,
+   "key": "atom:30",
+   "en": "It has 30 protons, 35 neutrons and 30 electrons, in shells 2, 8, 18, 2.",
+   "te": "Zinc atom లో ముప్పై protons, ముప్పై ఐదు neutrons, ముప్పై electrons ఉంటాయి. వరుసగా ఒక్కో shell లో ఉండే electrons, రెండు, ఎనిమిది, పద్దెనిమిది, రెండు."
+  },
+  {
+   "n": "712",
+   "part": 22,
+   "key": "say:3",
+   "en": "Fantastic! You earned three stars!",
+   "te": "Fantastic! నువ్వు మూడు stars గెలిచావు!"
+  },
+  {
+   "n": "713",
+   "part": 22,
+   "key": "say:2",
+   "en": "Great work! Two stars!",
+   "te": "Great work! నీకు రెండు stars వచ్చాయి!"
+  },
+  {
+   "n": "714",
+   "part": 22,
+   "key": "say:1",
+   "en": "Good try! One star. Play again to get more!",
+   "te": "మంచి ప్రయత్నం! నీకు ఒక star వచ్చింది. మళ్ళీ ఆడి ఇంకా ఎక్కువ stars గెలుచుకో!"
+  },
+  {
+   "n": "715",
+   "part": 22,
+   "key": "say:0",
+   "en": "Keep practising, you will get better!",
+   "te": "Practice చేస్తూ ఉండు, నువ్వు తప్పకుండా ఇంకా బాగా చేస్తావు!"
+  },
+  {
+   "n": "716",
+   "part": 22,
+   "key": "score:total",
+   "en": "You got … out of [number] …",
+   "te": "మొత్తం ప్రశ్నలు,"
+  },
+  {
+   "n": "717",
+   "part": 22,
+   "key": "score:first",
+   "en": "… right the first time: [number]",
+   "te": "మొదటిసారే నువ్వు correct గా చెప్పినవి,"
+  },
+  {
+   "n": "718",
+   "part": 22,
+   "key": "score:right",
+   "en": "… correct: [number]",
+   "te": "వాటిలో నువ్వు correct గా చెప్పినవి,"
+  },
+  {
+   "n": "719",
+   "part": 22,
+   "key": "msg:3",
+   "en": "Superstar scientist.",
+   "te": "నువ్వు superstar scientist వి!"
+  },
+  {
+   "n": "720",
+   "part": 22,
+   "key": "msg:2",
+   "en": "Great work.",
+   "te": "Great work, చాలా బాగా చేశావు!"
+  },
+  {
+   "n": "721",
+   "part": 22,
+   "key": "msg:1",
+   "en": "Good try.",
+   "te": "మంచి ప్రయత్నం, ఇంకొంచెం practice చెయ్యి!"
+  },
+  {
+   "n": "722",
+   "part": 22,
+   "key": "msg:0",
+   "en": "Keep practising.",
+   "te": "Practice చేస్తూనే ఉండు, తప్పకుండా వస్తుంది!"
+  },
+  {
+   "n": "723",
+   "part": 22,
+   "key": "review:listen",
+   "en": "Tap Listen to all explanations to hear why each answer is right or wrong.",
+   "te": "ప్రతి జవాబు ఎందుకు correct, ఎందుకు wrong అని వినాలంటే, అన్ని వివరణలు విను అనే button ని tap చెయ్యి."
+  },
+  {
+   "n": "724",
+   "part": 22,
+   "key": "review:chose",
+   "en": "You chose …",
+   "te": "నువ్వు ఎంచుకున్న జవాబు,"
+  },
+  {
+   "n": "725",
+   "part": 22,
+   "key": "review:yes",
+   "en": "That is correct.",
+   "te": "అది correct!"
+  },
+  {
+   "n": "726",
+   "part": 22,
+   "key": "review:no",
+   "en": "That is not correct. The right answer is …",
+   "te": "అది correct కాదు. సరైన జవాబు,"
+  }
+ ],
+ "notes": {
+  "Helium is element number 2, not 1.": [
+   "z:2"
+  ],
+  "Lithium is element number 3, not 1.": [
+   "z:3"
+  ],
+  "Oxygen is element number 8, not 1.": [
+   "z:8"
+  ],
+  "Only the first letter is a capital. The second letter is always small: He.": [
+   "case:upper",
+   "opt:He"
+  ],
+  "A symbol always starts with a capital letter: He.": [
+   "case:lower",
+   "opt:He"
+  ],
+  "H is the symbol of Hydrogen, a different element.": [
+   "sy:H"
+  ],
+  "2 is the atomic number of Helium.": [
+   "z:2"
+  ],
+  "4 is the atomic number of Beryllium.": [
+   "z:4"
+  ],
+  "5 is the atomic number of Boron.": [
+   "z:5"
+  ],
+  "3 is the atomic number of Lithium.": [
+   "z:3"
+  ],
+  "6 is the atomic number of Carbon.": [
+   "z:6"
+  ],
+  "A one-letter symbol is always a capital letter: B.": [
+   "case:one",
+   "opt:B"
+  ],
+  "Bo is not the symbol of any element. Boron is written B.": [
+   "case:none",
+   "opt:B"
+  ],
+  "Br is the symbol of Bromine, a different element.": [
+   "sy:Br"
+  ],
+  "7 is the atomic number of Nitrogen.": [
+   "z:7"
+  ],
+  "12 is the atomic mass of Carbon, not its atomic number.": [
+   "mass:12"
+  ],
+  "A one-letter symbol is always a capital letter: N.": [
+   "case:one",
+   "opt:N"
+  ],
+  "Ni is the symbol of Nickel, a different element.": [
+   "sy:Ni"
+  ],
+  "Ne is the symbol of Neon, a different element.": [
+   "sy:Ne"
+  ],
+  "Nitrogen is element number 7, not 8.": [
+   "z:7"
+  ],
+  "Fluorine is element number 9, not 8.": [
+   "z:9"
+  ],
+  "Carbon is element number 6, not 8.": [
+   "z:6"
+  ],
+  "A one-letter symbol is always a capital letter: F.": [
+   "case:one",
+   "opt:F"
+  ],
+  "Fl is the symbol of Flerovium, a different element.": [
+   "sy:Fl"
+  ],
+  "Fe is the symbol of Iron, a different element.": [
+   "sy:Fe"
+  ],
+  "9 is the atomic number of Fluorine.": [
+   "z:9"
+  ],
+  "11 is the atomic number of Sodium.": [
+   "z:11"
+  ],
+  "8 is the atomic number of Oxygen.": [
+   "z:8"
+  ],
+  "Only the first letter is a capital. The second letter is always small: Na.": [
+   "case:upper",
+   "opt:Na"
+  ],
+  "The capital and small letters are the wrong way round. The right way is Na.": [
+   "case:swap",
+   "opt:Na"
+  ],
+  "So is not the symbol of any element. Sodium is written Na.": [
+   "case:none",
+   "opt:Na"
+  ],
+  "Only the first letter is a capital. The second letter is always small: Mg.": [
+   "case:upper",
+   "opt:Mg"
+  ],
+  "Mn is the symbol of Manganese, a different element.": [
+   "sy:Mn"
+  ],
+  "The capital and small letters are the wrong way round. The right way is Mg.": [
+   "case:swap",
+   "opt:Mg"
+  ],
+  "12 is the atomic number of Magnesium.": [
+   "z:12"
+  ],
+  "14 is the atomic number of Silicon.": [
+   "z:14"
+  ],
+  "27 is the atomic mass of Aluminium, not its atomic number.": [
+   "mass:27"
+  ],
+  "The symbol of Silver is Ag, not Si.": [
+   "is:Silver"
+  ],
+  "The symbol of Sulphur is S, not Si.": [
+   "is:Sulphur"
+  ],
+  "The symbol of Sodium is Na, not Si.": [
+   "is:Sodium"
+  ],
+  "16 is the atomic number of Sulphur.": [
+   "z:16"
+  ],
+  "31 is the atomic mass of Phosphorus, not its atomic number.": [
+   "mass:31"
+  ],
+  "Phosphorus is element number 15, not 16.": [
+   "z:15"
+  ],
+  "Chlorine is element number 17, not 16.": [
+   "z:17"
+  ],
+  "Silicon is element number 14, not 16.": [
+   "z:14"
+  ],
+  "Only the first letter is a capital. The second letter is always small: Cl.": [
+   "case:upper",
+   "opt:Cl"
+  ],
+  "A symbol always starts with a capital letter: Cl.": [
+   "case:lower",
+   "opt:Cl"
+  ],
+  "C is the symbol of Carbon, a different element.": [
+   "sy:C"
+  ],
+  "17 is the atomic number of Chlorine.": [
+   "z:17"
+  ],
+  "19 is the atomic number of Potassium.": [
+   "z:19"
+  ],
+  "20 is the atomic number of Calcium.": [
+   "z:20"
+  ],
+  "A one-letter symbol is always a capital letter: K.": [
+   "case:one",
+   "opt:K"
+  ],
+  "P is the symbol of Phosphorus, a different element.": [
+   "sy:P"
+  ],
+  "Po is the symbol of Polonium, a different element.": [
+   "sy:Po"
+  ],
+  "Only the first letter is a capital. The second letter is always small: Ca.": [
+   "case:upper",
+   "opt:Ca"
+  ],
+  "The capital and small letters are the wrong way round. The right way is Ca.": [
+   "case:swap",
+   "opt:Ca"
+  ],
+  "Calcium is element number 20, not 21.": [
+   "z:20"
+  ],
+  "Titanium is element number 22, not 21.": [
+   "z:22"
+  ],
+  "Sodium is element number 11, not 21.": [
+   "z:11"
+  ],
+  "Only the first letter is a capital. The second letter is always small: Ti.": [
+   "case:upper",
+   "opt:Ti"
+  ],
+  "A symbol always starts with a capital letter: Ti.": [
+   "case:lower",
+   "opt:Ti"
+  ],
+  "T is not the symbol of any element. Titanium is written Ti.": [
+   "case:none",
+   "opt:Ti"
+  ],
+  "The symbol of Tungsten is W, not V.": [
+   "is:Tungsten"
+  ],
+  "The symbol of Titanium is Ti, not V.": [
+   "is:Titanium"
+  ],
+  "The symbol of Chromium is Cr, not V.": [
+   "is:Chromium"
+  ],
+  "23 is the atomic number of Vanadium.": [
+   "z:23"
+  ],
+  "25 is the atomic number of Manganese.": [
+   "z:25"
+  ],
+  "26 is the atomic number of Iron.": [
+   "z:26"
+  ],
+  "Only the first letter is a capital. The second letter is always small: Mn.": [
+   "case:upper",
+   "opt:Mn"
+  ],
+  "Mg is the symbol of Magnesium, a different element.": [
+   "sy:Mg"
+  ],
+  "Ma is not the symbol of any element. Manganese is written Mn.": [
+   "case:none",
+   "opt:Mn"
+  ],
+  "The symbol of Fluorine is F, not Fe.": [
+   "is:Fluorine"
+  ],
+  "The symbol of Lead is Pb, not Fe.": [
+   "is:Lead"
+  ],
+  "The symbol of Copper is Cu, not Fe.": [
+   "is:Copper"
+  ],
+  "Only the first letter is a capital. The second letter is always small: Co.": [
+   "case:upper",
+   "opt:Co"
+  ],
+  "A symbol always starts with a capital letter: Co.": [
+   "case:lower",
+   "opt:Co"
+  ],
+  "Cb is not the symbol of any element. Cobalt is written Co.": [
+   "case:none",
+   "opt:Co"
+  ],
+  "27 is the atomic number of Cobalt.": [
+   "z:27"
+  ],
+  "29 is the atomic number of Copper.": [
+   "z:29"
+  ],
+  "30 is the atomic number of Zinc.": [
+   "z:30"
+  ],
+  "The symbol of Calcium is Ca, not Cu.": [
+   "is:Calcium"
+  ],
+  "The symbol of Cobalt is Co, not Cu.": [
+   "is:Cobalt"
+  ],
+  "The symbol of Chromium is Cr, not Cu.": [
+   "is:Chromium"
+  ],
+  "Only the first letter is a capital. The second letter is always small: Zn.": [
+   "case:upper",
+   "opt:Zn"
+  ],
+  "A symbol always starts with a capital letter: Zn.": [
+   "case:lower",
+   "opt:Zn"
+  ],
+  "Z is not the symbol of any element. Zinc is written Zn.": [
+   "case:none",
+   "opt:Zn"
+  ],
+  "Valency 2 would need a charge of 2+, like Mg^2+.": [
+   "no:i1:2"
+  ],
+  "Valency 3 would need a charge of 3+, like Al^3+.": [
+   "no:i1:3"
+  ],
+  "Valency 0 is for atoms that do not form ions, like the noble gases. Na^+ has a charge, so its valency is not 0.": [
+   "no:i1:0"
+  ],
+  "Ammonia is NH3, a neutral gas with no charge.": [
+   "no:i2:Ammonia"
+  ],
+  "Nitrate is NO3^−, made of nitrogen and oxygen.": [
+   "no:i2:Nitrate ion"
+  ],
+  "Nitride is N^3−, a single nitrogen atom that has gained three electrons.": [
+   "no:i2:Nitride ion"
+  ],
+  "Calcium loses two electrons, not one, so its charge is 2+.": [
+   "no:i3:Ca^+"
+  ],
+  "A minus sign means electrons were gained. Metals like calcium lose electrons and become positive.": [
+   "no:i3:Ca^2−"
+  ],
+  "C is carbon. The symbol of calcium is Ca.": [
+   "no:i3:C^2+"
+  ],
+  "The charge is 2−, so the valency is 2, not 1.": [
+   "no:i4:1"
+  ],
+  "Nothing in sulphate gives 3. Read the charge: 2−.": [
+   "no:i4:3"
+  ],
+  "4 is the number of oxygen atoms, not the valency.": [
+   "no:i4:4"
+  ],
+  "Chlorine is the element itself (Cl2 gas). Its ion gets the ending -ide.": [
+   "no:i5:Chlorine"
+  ],
+  "Chlorate is ClO3^−, which also contains oxygen.": [
+   "no:i5:Chlorate ion"
+  ],
+  "There is no ion called chloro ion. A single non-metal ion ends in -ide.": [
+   "no:i5:Chloro ion"
+  ],
+  "Hydroxide has a negative charge, not a positive one.": [
+   "no:i6:OH^+"
+  ],
+  "H^+ is the hydrogen ion. Hydroxide has oxygen too.": [
+   "no:i6:H^+"
+  ],
+  "O^2− is the oxide ion. Hydroxide is oxygen and hydrogen together: OH^−.": [
+   "no:i6:O^2−"
+  ],
+  "Al^3+ has a charge of 3+, so its valency is 3, not 1.": [
+   "no:i7:1"
+  ],
+  "Al^3+ has a charge of 3+, so its valency is 3, not 2.": [
+   "no:i7:2"
+  ],
+  "Aluminium does not form a 4+ ion. Its charge is 3+.": [
+   "no:i7:4"
+  ],
+  "Carbon dioxide is CO2, a neutral gas, not an ion.": [
+   "no:i8:Carbon dioxide"
+  ],
+  "A carbide ion is carbon alone, with no oxygen.": [
+   "no:i8:Carbide ion"
+  ],
+  "Hydrogen carbonate is HCO3^−. It has hydrogen and a charge of 1−.": [
+   "no:i8:Hydrogen carbonate ion"
+  ],
+  "NO2^− is the nitrite ion, with only two oxygen atoms.": [
+   "no:i9:NO2^−"
+  ],
+  "Nitrate has a charge of 1−, not 2−.": [
+   "no:i9:NO3^2−"
+  ],
+  "N^3− is the nitride ion, with no oxygen.": [
+   "no:i9:N^3−"
+  ],
+  "Anions are negative ions. Mg^2+ has a plus sign, so it is a cation.": [
+   "no:i10:Anion"
+  ],
+  "Phosphate has a charge of 3−, so its valency is 3, not 1.": [
+   "no:i11:1"
+  ],
+  "Phosphate has a charge of 3−, so its valency is 3, not 2.": [
+   "no:i11:2"
+  ],
+  "Zinc loses two electrons, so its charge is 2+, not 1+.": [
+   "no:i12:Zn^+"
+  ],
+  "Zinc does not form a 3+ ion. Its valency is 2.": [
+   "no:i12:Zn^3+"
+  ],
+  "Zinc is a metal. Metals lose electrons and become positive, so the sign is plus.": [
+   "no:i12:Zn^2−"
+  ],
+  "Oxygen is the element itself (O2 gas), not the ion.": [
+   "no:i13:Oxygen"
+  ],
+  "Ozone is O3, a molecule of three oxygen atoms with no charge.": [
+   "no:i13:Ozone"
+  ],
+  "Hydroxide is OH^−. It has hydrogen too and a charge of 1−.": [
+   "no:i13:Hydroxide ion"
+  ],
+  "SO3^2− is the sulphite ion, with three oxygen atoms.": [
+   "no:i14:SO3^2−"
+  ],
+  "S^2− is the sulphide ion, with no oxygen.": [
+   "no:i14:S^2−"
+  ],
+  "Sulphate has a charge of 2−, not 1−.": [
+   "no:i14:SO4^−"
+  ],
+  "Valency 2 would need a charge of 2+. K^+ has 1+.": [
+   "no:i15:2"
+  ],
+  "Valency 3 would need a charge of 3+. K^+ has 1+.": [
+   "no:i15:3"
+  ],
+  "K^+ has a charge, so its valency is not 0.": [
+   "no:i15:0"
+  ],
+  "Phosphide is P^3−, phosphorus alone with no oxygen.": [
+   "no:i16:Phosphide ion"
+  ],
+  "Phosphorus is the element itself, not an ion.": [
+   "no:i16:Phosphorus"
+  ],
+  "Phosphite has one oxygen atom less than phosphate.": [
+   "no:i16:Phosphite ion"
+  ],
+  "Na^+ is made of only one atom (sodium), so it is a simple ion.": [
+   "no:i17:Na^+"
+  ],
+  "Cl^− is made of only one atom (chlorine), so it is a simple ion.": [
+   "no:i17:Cl^−"
+  ],
+  "Mg^2+ is made of only one atom (magnesium), so it is a simple ion.": [
+   "no:i17:Mg^2+"
+  ],
+  "NH3 is ammonia, a neutral molecule with no charge.": [
+   "no:i18:NH3"
+  ],
+  "The ammonium ion is positive: NH4^+.": [
+   "no:i18:NH4^−"
+  ],
+  "N^3− is the nitride ion.": [
+   "no:i18:N^3−"
+  ],
+  "The charge is only 1−, so the valency is 1.": [
+   "no:i19:2"
+  ],
+  "The 3 counts the oxygen atoms. It is not the valency.": [
+   "no:i19:3"
+  ],
+  "Nothing in NO3^− gives 4. Read the charge: 1−.": [
+   "no:i19:4"
+  ],
+  "OH^− has a charge of 1−, so its valency is 1.": [
+   "no:i20:OH^−"
+  ],
+  "NO3^− has a charge of 1−, so its valency is 1.": [
+   "no:i20:NO3^−"
+  ],
+  "Al^3+ has a charge of 3+, so its valency is 3.": [
+   "no:i20:Al^3+"
+  ],
+  "Proust gave the law of constant proportions.": [
+   "no:l1:Joseph Proust"
+  ],
+  "Dalton gave the atomic theory.": [
+   "no:l1:John Dalton"
+  ],
+  "Berzelius suggested writing elements as letter symbols.": [
+   "no:l1:Berzelius"
+  ],
+  "Nothing new enters a closed flask, so the mass cannot increase.": [
+   "no:l3:More than 152.36 g"
+  ],
+  "Nothing escapes from a closed flask, so the mass cannot decrease.": [
+   "no:l3:Less than 152.36 g"
+  ],
+  "Matter never disappears. The flask and everything in it still have mass.": [
+   "no:l3:0 g"
+  ],
+  "Lavoisier gave the law of conservation of mass.": [
+   "no:l5:Antoine Lavoisier"
+  ],
+  "Avogadro is known for the Avogadro number and his law about gases.": [
+   "no:l5:Avogadro"
+  ],
+  "2 : 1 is the ratio of the number of atoms in H2O, not of their mass.": [
+   "no:l6:2 : 1"
+  ],
+  "One oxygen atom weighs 16, but water has two hydrogen atoms: 2 : 16, which is 1 : 8.": [
+   "no:l6:1 : 16"
+  ],
+  "This is upside down. Oxygen is the heavier part, so H : O is 1 : 8.": [
+   "no:l6:8 : 1"
+  ],
+  "Dalton said all matter is made of tiny particles called atoms, so the statement is true.": [
+   "no:l8:False"
+  ],
+  "Atoms are never created or destroyed in a chemical reaction, so the statement is false.": [
+   "no:l9:True"
+  ],
+  "Dalton said atoms of one element are identical in mass and properties, so the statement is true.": [
+   "no:l10:False"
+  ],
+  "Atoms do combine in small whole-number ratios, so the statement is true.": [
+   "no:l11:False"
+  ],
+  "Diatomic means 2 atom(s) in each molecule. Ar has 1.": [
+   "aty:Diatomic",
+   "has:Ar"
+  ],
+  "Triatomic means 3 atom(s) in each molecule. Ar has 1.": [
+   "aty:Triatomic",
+   "has:Ar"
+  ],
+  "Tetra-atomic means 4 atom(s) in each molecule. Ar has 1.": [
+   "aty:Tetra-atomic",
+   "has:Ar"
+  ],
+  "Monoatomic means 1 atom(s) in each molecule. Cl2 has 2.": [
+   "aty:Monoatomic",
+   "has:Cl2"
+  ],
+  "Triatomic means 3 atom(s) in each molecule. Cl2 has 2.": [
+   "aty:Triatomic",
+   "has:Cl2"
+  ],
+  "Tetra-atomic means 4 atom(s) in each molecule. Cl2 has 2.": [
+   "aty:Tetra-atomic",
+   "has:Cl2"
+  ],
+  "Monoatomic means 1 atom(s) in each molecule. O3 has 3.": [
+   "aty:Monoatomic",
+   "has:O3"
+  ],
+  "Diatomic means 2 atom(s) in each molecule. O3 has 3.": [
+   "aty:Diatomic",
+   "has:O3"
+  ],
+  "Tetra-atomic means 4 atom(s) in each molecule. O3 has 3.": [
+   "aty:Tetra-atomic",
+   "has:O3"
+  ],
+  "Monoatomic means 1 atom(s) in each molecule. P4 has 4.": [
+   "aty:Monoatomic",
+   "has:P4"
+  ],
+  "Diatomic means 2 atom(s) in each molecule. P4 has 4.": [
+   "aty:Diatomic",
+   "has:P4"
+  ],
+  "Triatomic means 3 atom(s) in each molecule. P4 has 4.": [
+   "aty:Triatomic",
+   "has:P4"
+  ]
+ }
+}

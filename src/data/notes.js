@@ -86,6 +86,9 @@ export function optionNote(item, opt) {
   return t('This is not correct. The right answer is {a}.', { a: t(item.a) });
 }
 
+/** The recorded clip for that note. */
+export const noteClip = (item, opt) => (opt === item.a ? `why:${item.id}` : `no:${item.id}:${opt}`);
+
 /** Every answer choice with right/wrong and its note, in the given order. */
 export function explainAll(item, order) {
   return order.map(opt => ({ opt, ok: opt === item.a, note: optionNote(item, opt) }));

@@ -1,0 +1,57 @@
+Element అంటే ఏమిటి? Element అంటే తెలుగులో మూలకం. ఒకే రకమైన atoms తో తయారైన pure substance ని element అంటారు. Hydrogen, oxygen, iron, gold, ఇవన్నీ elements. Scientists కి మొత్తం నూట పద్దెనిమిది elements తెలుసు. ఈ game లో నువ్వు మొదటి ముప్పై elements నేర్చుకుంటావు.
+
+Atomic number, అంటే పరమాణు సంఖ్య. ప్రతి atom మధ్యలో nucleus ఉంటుంది, దానిలో protons ఉంటాయి. ఎన్ని protons ఉన్నాయో, అదే దాని atomic number. Hydrogen లో ఒక proton ఉంది, కాబట్టి దాని atomic number one. Carbon లో ఆరు protons ఉన్నాయి, కాబట్టి దాని atomic number six.
+
+Atomic number వేరు, atomic mass వేరు. ఈ రెండింటినీ కలిపేసి confuse అవ్వకు. Carbon atomic number six, కానీ దాని atomic mass twelve. ఎందుకంటే mass లో neutrons ని కూడా లెక్కపెడతారు. ఈ game లో చాలా trick జవాబులు నిజానికి atomic masses, కాబట్టి జాగ్రత్త!
+
+Symbols, అంటే సంకేతాలు. ప్రతి element కి ఒకటి లేదా రెండు అక్షరాలతో చిన్న symbol ఉంటుంది. మొదటి అక్షరం ఎప్పుడూ capital లోనే ఉంటుంది. రెండో అక్షరం ఎప్పుడూ small లోనే ఉంటుంది. ఉదాహరణకి, Sodium symbol capital N, small A. రెండూ capital గా రాసినా తప్పే, రెండూ small గా రాసినా తప్పే.
+
+ఒకేలా కనిపించే symbols. ఇక్కడ జాగ్రత్తగా ఉండు! Capital C, small O అంటే cobalt. కానీ C, O రెండూ capital అయితే అది carbon monoxide, అంటే carbon, oxygen కలిసిన compound. Capital M, small G అంటే magnesium. Capital M, small N అంటే manganese. ఒక్క చిన్న అక్షరం మారితే చాలు, element మొత్తం మారిపోతుంది!
+
+ఇక ఆడదాం! ప్రతి ప్రశ్నని చదువు, నిజమైన element ని 3D లో చూడు, తర్వాత జవాబుని ఎంచుకో. నువ్వు జవాబు చెప్పాక, ఆ element atom కనిపిస్తుంది. దానిలో ఉన్న protons, neutrons, electrons అన్నీ చూడొచ్చు.
+
+కొన్ని symbols ఎందుకు వింతగా ఉంటాయి? చాలా symbols వాటి English పేరు నుంచే వస్తాయి, oxygen కి O లాగా. కానీ కొన్ని symbols పాత Latin పేర్ల నుంచి వచ్చాయి. అందుకే sodium symbol N A అని, iron symbol F E అని ఉంటుంది.
+
+ఐదు Latin పేర్లు, మొదటి భాగం. Gold అంటే బంగారం, Latin లో Aurum, symbol A U. Silver అంటే వెండి, Latin లో Argentum, symbol A G. Iron అంటే ఇనుము, Latin లో Ferrum, symbol F E. Sodium ని Latin లో Natrium అంటారు, symbol N A. Potassium ని Latin లో Kalium అంటారు, symbol K.
+
+ఐదు Latin పేర్లు, రెండో భాగం. Copper అంటే రాగి, Latin లో Cuprum, symbol C U. Mercury అంటే పాదరసం, Latin లో Hydrargyrum, symbol H G. Lead అంటే సీసం, Latin లో Plumbum, symbol P B. Tin అంటే తగరం, Latin లో Stannum, symbol S N. Tungsten ని Latin లో Wolfram అంటారు, symbol W.
+
+గుర్తుపెట్టుకోవడానికి ఒక చిన్న trick. పూర్వం plumbers, lead pipes తో పని చేసేవాళ్ళు. Lead ని Latin లో Plumbum అంటారు, ఆ link గుర్తుపెట్టుకో. Ferrous అనే మాట కూడా Ferrum నుంచే వచ్చింది. ఇలాంటి links వెతుక్కుంటే, symbols చాలా easy గా గుర్తుంటాయి.
+
+ఇక ఆడదాం! ప్రతి Latin పేరుని దాని element దగ్గరికి drag చెయ్యి. లేదా ముందు పేరుని tap చేసి, తర్వాత box ని tap చెయ్యి. తప్పు box లో వేస్తే అది వెనక్కి వచ్చేస్తుంది, సరైన box మెరుస్తుంది.
+
+Ion అంటే ఏమిటి? Electric charge ఉన్న atom ని, లేదా atoms group ని ion అంటారు. తెలుగులో దీన్ని అయాను అంటాం. Atoms తమ electrons ని పోగొట్టుకున్నప్పుడు, లేదా కొత్త electrons ని తీసుకున్నప్పుడు ions గా మారతాయి.
+
+Cations, ఇంకా anions. ఒక atom electrons ని పోగొట్టుకుంటే, అది positive గా మారుతుంది. Positive ion ని cation అంటారు, N A plus, లేదా M G, two plus లాగా. ఒక atom electrons ని తీసుకుంటే, అది negative గా మారుతుంది. Negative ion ని anion అంటారు, C L minus, లేదా O, two minus లాగా.
+
+Valency, అంటే సంయోజకత. Ion మీద ఎంత charge ఉందో, అదే దాని valency. N A plus కి valency one. C A, two plus కి valency two. A L, three plus కి valency three. Valency చెప్పేటప్పుడు plus, minus చూడనవసరం లేదు, number ని మాత్రమే చూడాలి.
+
+Polyatomic ions. కొన్ని ions లో చాలా atoms ఒక group గా కలిసి ఉండి, ఒకే charge ని పంచుకుంటాయి. వాటినే polyatomic ions అంటారు. అవి ఏంటంటే, N H four, one plus, ammonium. O H minus, hydroxide. N O three, one minus, nitrate. S O four, two minus, sulphate. C O three, two minus, carbonate. P O four, three minus, phosphate.
+
+అందరూ పడిపోయే ఒక trap. N O three, one minus లో three అంటే, మూడు oxygen atoms ఉన్నాయని అర్థం. అది charge కాదు. దాని charge one minus, కాబట్టి nitrate valency one. ఎప్పుడూ charge నే చూడాలి, గుర్తుపెట్టుకో.
+
+పేరు చివర ఐడ్ అని వచ్చే ions. ఒకే non-metal atom తో వచ్చిన ion పేరు, చివర్లో ఐడ్ అని ముగుస్తుంది. Chlorine, chloride గా మారుతుంది. Oxygen, oxide గా మారుతుంది. Oxygen ఉన్న groups పేర్లు చాలాసార్లు ఏట్ అని ముగుస్తాయి, nitrate, sulphate లాగా.
+
+Formula ని ఎలా తయారు చెయ్యాలి? ఏ compound కి అయినా, మొత్తం మీద charge ఉండదు. కాబట్టి positive ions, negative ions రెండూ balance అవ్వాలి. ప్రతి ion ఎన్ని కావాలో, criss-cross method తో మనం తెలుసుకోవచ్చు.
+
+Step one, ions ని రాయడం. ముందు cation ని రాయి, తర్వాత anion ని రాయి. వాటి valency కూడా రాయి. Aluminium oxide ని చూద్దాం. A L, three plus కి valency three. O, two minus కి valency two.
+
+Step two, cross చెయ్యడం. ప్రతి valency ని అవతలి ion వైపు తీసుకెళ్ళి, దాని కింద రాయాలి. Aluminium దగ్గర ఉన్న three, oxygen కిందకి వెళ్తుంది. Oxygen దగ్గర ఉన్న two, aluminium కిందకి వెళ్తుంది. అప్పుడు మనకి A L two O three వస్తుంది.
+
+Step three, brackets. O H, లేదా S O four లాంటి group రెండు లేదా మూడు సార్లు వస్తే, దాన్ని brackets లో పెట్టాలి. ఉదాహరణకి, C A, bracket లో O H, two. Group ఒక్కసారి మాత్రమే వస్తే, brackets అవసరం లేదు.
+
+Step four, cut down చెయ్యడం, అంటే సూక్ష్మీకరించడం. రెండు సంఖ్యలు ఒకటే అయితే, వాటిని cut down చెయ్యాలి. Calcium oxide కి ముందు C A two O two వస్తుంది. Cut down చేశాక, అది C A O అవుతుంది. Number one ని మనం ఎప్పుడూ రాయము.
+
+ఇక ఆడదాం! ప్రతి valency number ని అవతలి వైపుకి drag చెయ్యి. అవసరమైతే brackets పెట్టు, లేదా cut down చెయ్యి. అంతా అయిపోయాక, ఫార్ములా సిద్ధం అనే button ని tap చెయ్యి.
+
+Law of conservation of mass, అంటే ద్రవ్యరాశి నిత్యత్వ నియమం. Chemical reaction లో mass కొత్తగా పుట్టదు, ఉన్నది నాశనం అవ్వదు అని Antoine Lavoisier నిరూపించారు. Products మొత్తం mass, reactants మొత్తం mass కి సమానంగా ఉంటుంది.
+
+Law of constant proportions, అంటే స్థిర అనుపాత నియమం. ఒక compound లో elements ఎప్పుడూ ఒకే mass ratio లో ఉంటాయని Joseph Proust నిరూపించారు. నీళ్ళలో hydrogen, oxygen ఎప్పుడూ one is to eight mass ratio లోనే ఉంటాయి. ఆ నీళ్ళు ఎక్కడి నుంచి వచ్చినా సరే.
+
+Dalton atomic theory. John Dalton ఏం చెప్పారంటే, ప్రతి పదార్థం atoms అనే చిన్న చిన్న particles తో తయారైంది. Reaction లో atoms ని కొత్తగా పుట్టించలేం, నాశనం చెయ్యలేం. ఒకే element లోని atoms అన్నీ ఒకేలా ఉంటాయి. Atoms చిన్న whole number ratio లో కలిసి compounds ని తయారు చేస్తాయి.
+
+Atomicity, అంటే పరమాణుకత. ఒక element molecule లో ఎన్ని atoms ఉన్నాయో, అదే దాని atomicity. Argon లో ఒకే ఒక్క atom ఉంటుంది, కాబట్టి అది monoatomic. Chlorine, C L two, diatomic. Ozone, O three, triatomic. Phosphorus, P four, tetra-atomic.
+
+Molecular mass, అంటే అణు ద్రవ్యరాశి. ఒక molecule లో ఉన్న అన్ని atoms mass ని కలిపితే, molecular mass వస్తుంది. నీళ్ళు, అంటే H two O. One plus one plus sixteen, మొత్తం eighteen U. Carbon dioxide, అంటే C O two. Twelve plus sixteen plus sixteen, మొత్తం forty-four U.
+
+ఇక ఆడదాం! ప్రశ్నలకి జవాబులు చెప్పు. కొన్నింటికి number keypad ఉంటుంది. అక్కడ number ని type చేసి, సరిచూడు అనే button ని నొక్కు. ప్రతి ప్రశ్నతో పాటు atomic masses కూడా కనిపిస్తాయి.

@@ -1,0 +1,45 @@
+Proust చెప్పింది law of constant proportions.
+
+Dalton చెప్పింది atomic theory.
+
+Elements ని అక్షరాలతో, symbols గా రాయాలని చెప్పింది Berzelius.
+
+Closed flask లోకి కొత్తగా ఏదీ వెళ్ళదు, కాబట్టి mass పెరగదు.
+
+Closed flask నుంచి ఏదీ బయటికి పోదు, కాబట్టి mass తగ్గదు.
+
+పదార్థం ఎప్పుడూ మాయం అవ్వదు. Flask కి, దానిలో ఉన్న వాటికి ఇంకా mass ఉంటుంది.
+
+Lavoisier చెప్పింది law of conservation of mass.
+
+Avogadro number, ఇంకా gases గురించి చెప్పిన law వల్ల Avogadro famous అయ్యారు.
+
+Two is to one అనేది H two O లో ఉన్న atoms ratio. అది mass ratio కాదు.
+
+ఒక oxygen atom mass sixteen, కానీ నీళ్ళలో రెండు hydrogen atoms ఉంటాయి. కాబట్టి two is to sixteen, అంటే one is to eight.
+
+ఇది తిరగబడింది. Oxygen బరువైనది, కాబట్టి hydrogen, oxygen ratio one is to eight.
+
+ప్రతి పదార్థం atoms అనే చిన్న particles తో తయారైందని Dalton చెప్పారు, కాబట్టి ఈ statement నిజం.
+
+Chemical reaction లో atoms ఎప్పుడూ కొత్తగా పుట్టవు, నాశనం అవ్వవు. కాబట్టి ఈ statement తప్పు.
+
+ఒకే element లోని atoms అన్నీ mass లో, properties లో ఒకేలా ఉంటాయని Dalton చెప్పారు, కాబట్టి ఈ statement నిజం.
+
+Atoms నిజంగానే చిన్న whole number ratio లో కలుస్తాయి, కాబట్టి ఈ statement నిజం.
+
+Monoatomic అంటే, ప్రతి molecule లో ఒకే ఒక్క atom ఉండాలి.
+
+Diatomic అంటే, ప్రతి molecule లో రెండు atoms ఉండాలి.
+
+Triatomic అంటే, ప్రతి molecule లో మూడు atoms ఉండాలి.
+
+Tetra-atomic అంటే, ప్రతి molecule లో నాలుగు atoms ఉండాలి.
+
+కానీ argon లో ఒకే ఒక్క atom ఉంటుంది.
+
+కానీ chlorine లో రెండు atoms ఉంటాయి.
+
+కానీ ozone లో మూడు atoms ఉంటాయి.
+
+కానీ phosphorus లో నాలుగు atoms ఉంటాయి.

@@ -1,0 +1,89 @@
+మెరుస్తున్న బాణం గుర్తు వెంట, ప్రతి valency number ని అవతలి ion దగ్గరికి drag చెయ్యి. లేదా ముందు number ని tap చేసి, తర్వాత box ని tap చెయ్యి.
+
+ప్రతి valency ని అవతలి ion దగ్గరికి drag చెయ్యి. ఇదే criss-cross.
+
+కరెక్ట్! ఈ number sodium కిందకి వెళ్తుంది. ఇప్పుడు రెండో number ని పెట్టు!
+
+కరెక్ట్! ఈ number potassium కిందకి వెళ్తుంది. ఇప్పుడు రెండో number ని పెట్టు!
+
+కరెక్ట్! ఈ number ammonium కిందకి వెళ్తుంది. ఇప్పుడు రెండో number ని పెట్టు!
+
+కరెక్ట్! ఈ number calcium కిందకి వెళ్తుంది. ఇప్పుడు రెండో number ని పెట్టు!
+
+కరెక్ట్! ఈ number magnesium కిందకి వెళ్తుంది. ఇప్పుడు రెండో number ని పెట్టు!
+
+కరెక్ట్! ఈ number zinc కిందకి వెళ్తుంది. ఇప్పుడు రెండో number ని పెట్టు!
+
+కరెక్ట్! ఈ number aluminium కిందకి వెళ్తుంది. ఇప్పుడు రెండో number ని పెట్టు!
+
+కరెక్ట్! ఈ number chloride కిందకి వెళ్తుంది. ఇప్పుడు రెండో number ని పెట్టు!
+
+కరెక్ట్! ఈ number hydroxide కిందకి వెళ్తుంది. ఇప్పుడు రెండో number ని పెట్టు!
+
+కరెక్ట్! ఈ number nitrate కిందకి వెళ్తుంది. ఇప్పుడు రెండో number ని పెట్టు!
+
+కరెక్ట్! ఈ number oxide కిందకి వెళ్తుంది. ఇప్పుడు రెండో number ని పెట్టు!
+
+కరెక్ట్! ఈ number sulphate కిందకి వెళ్తుంది. ఇప్పుడు రెండో number ని పెట్టు!
+
+కరెక్ట్! ఈ number carbonate కిందకి వెళ్తుంది. ఇప్పుడు రెండో number ని పెట్టు!
+
+కరెక్ట్! ఈ number phosphate కిందకి వెళ్తుంది. ఇప్పుడు రెండో number ని పెట్టు!
+
+Cross చెయ్యాలి! Sodium valency, అవతల మెరుస్తున్న box లోకి వెళ్ళాలి.
+
+Cross చెయ్యాలి! Potassium valency, అవతల మెరుస్తున్న box లోకి వెళ్ళాలి.
+
+Cross చెయ్యాలి! Ammonium valency, అవతల మెరుస్తున్న box లోకి వెళ్ళాలి.
+
+Cross చెయ్యాలి! Calcium valency, అవతల మెరుస్తున్న box లోకి వెళ్ళాలి.
+
+Cross చెయ్యాలి! Magnesium valency, అవతల మెరుస్తున్న box లోకి వెళ్ళాలి.
+
+Cross చెయ్యాలి! Zinc valency, అవతల మెరుస్తున్న box లోకి వెళ్ళాలి.
+
+Cross చెయ్యాలి! Aluminium valency, అవతల మెరుస్తున్న box లోకి వెళ్ళాలి.
+
+Cross చెయ్యాలి! Chloride valency, అవతల మెరుస్తున్న box లోకి వెళ్ళాలి.
+
+Cross చెయ్యాలి! Hydroxide valency, అవతల మెరుస్తున్న box లోకి వెళ్ళాలి.
+
+Cross చెయ్యాలి! Nitrate valency, అవతల మెరుస్తున్న box లోకి వెళ్ళాలి.
+
+Cross చెయ్యాలి! Oxide valency, అవతల మెరుస్తున్న box లోకి వెళ్ళాలి.
+
+Cross చెయ్యాలి! Sulphate valency, అవతల మెరుస్తున్న box లోకి వెళ్ళాలి.
+
+Cross చెయ్యాలి! Carbonate valency, అవతల మెరుస్తున్న box లోకి వెళ్ళాలి.
+
+Cross చెయ్యాలి! Phosphate valency, అవతల మెరుస్తున్న box లోకి వెళ్ళాలి.
+
+చాలా బాగా cross చేశావు! ఇప్పుడు ఏం చెయ్యాలి? Brackets పెట్టాలా, cut down చెయ్యాలా, లేక formula ready అయిపోయిందా?
+
+ఇప్పుడు ఈ number ఎక్కడికి వెళ్ళాలో, ఆ box ని tap చెయ్యి.
+
+ముందు ఒక valency number ని ఎంచుకో, తర్వాత ఈ box ని tap చెయ్యి.
+
+Group చుట్టూ brackets పెట్టేశాం. ఇంకా ఏమైనా చెయ్యాలా?
+
+Two is to two, cut down చేస్తే one is to one అయింది. ఇంకా ఏమైనా చెయ్యాలా?
+
+Three is to three, cut down చేస్తే one is to one అయింది. ఇంకా ఏమైనా చెయ్యాలా?
+
+ముందు cut down చెయ్యి, ఎందుకంటే రెండు సంఖ్యలు ఒకటే.
+
+Brackets ఇప్పటికే పెట్టేశాం.
+
+ఇక్కడ brackets అవసరం లేదు. Atoms group రెండు లేదా మూడు సార్లు వచ్చినప్పుడు మాత్రమే brackets పెట్టాలి.
+
+ఇప్పటికే cut down చేసేశాం.
+
+ఇక్కడ cut down చెయ్యలేం. రెండు సంఖ్యలు ఒకటే అయినప్పుడు మాత్రమే cut down చెయ్యాలి, two, two లాగా.
+
+Formula ఇంకా ready కాలేదు. రెండు సంఖ్యలు ఒకటే ఉన్నాయి, కాబట్టి ముందు cut down చెయ్యి.
+
+Formula ఇంకా ready కాలేదు. ఒక atoms group ఒకటి కంటే ఎక్కువ సార్లు వచ్చింది, కాబట్టి brackets పెట్టాలి.
+
+భలే, నువ్వే సరిచేశావు!
+
+Number one ని మనం ఎప్పుడూ రాయము, గుర్తుపెట్టుకో.

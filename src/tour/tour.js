@@ -43,7 +43,7 @@ export function startTour(steps, { onClose } = {}) {
   const line = $('.ta-line'), headPath = $('.ta-head');
   const mascot = createMascot(root);
 
-  let i = -1, busy = false, closed = false, talkCall = null, targetEl = null;
+  let i = -1, busy = false, closed = false, talkCall = null, talkId = 0, targetEl = null;
   const narrow = () => innerWidth < 700;
   const mascotH = () => (narrow() ? Math.min(150, innerHeight * 0.2) : Math.max(170, Math.min(300, innerHeight * 0.32)));
   mascot.size(mascotH());
@@ -155,10 +155,11 @@ export function startTour(steps, { onClose } = {}) {
     return el.querySelectorAll('.w');
   }
 
-  function speak(text) {
+  function speak(text, clips) {
     talkCall?.kill();
     mascot.talk(true);
-    const spoken = readAloud() && audio.say(text, { onend: () => { if (!closed) mascot.talk(false); } });
+    const id = ++talkId; // when a line is cut off by the next one, his mouth keeps moving for the new line
+    const spoken = readAloud() && audio.say(text, { clips, onend: () => { if (!closed && id === talkId) mascot.talk(false); } });
     // without a voice, move the mouth for about as long as it takes to read the line
     if (!spoken) talkCall = gsap.delayedCall(Math.min(5, 0.5 + text.split(' ').length * 0.2), () => mascot.talk(false));
   }
@@ -219,7 +220,7 @@ export function startTour(steps, { onClose } = {}) {
     gsap.fromTo($('.tb-title'), { opacity: 0, x: -14, filter: 'blur(6px)' }, { opacity: 1, x: 0, filter: 'blur(0px)', duration: 0.4, ease: 'power3.out', delay: 0.08 });
     gsap.fromTo(ws, { opacity: 0, x: -10, filter: 'blur(5px)' }, { opacity: 1, x: 0, filter: 'blur(0px)', duration: 0.32, ease: 'power2.out', stagger: 0.04, delay: 0.16 });
     drawArrow(r, L.bx, L.by, L.bw, bubble.offsetHeight);
-    speak(`${t(st.title)}. ${t(st.text)}`);
+    speak(`${t(st.title)}. ${t(st.text)}`, [`tour:${i}`]);
     $('.tb-next').focus({ preventScroll: true });
     busy = false;
   }
@@ -250,7 +251,7 @@ export function startTour(steps, { onClose } = {}) {
     mascot.talk(false);
     gsap.to([bubble, arrow], { opacity: 0, duration: 0.2 });
     gsap.to(spot, { opacity: 0, duration: 0.3 });
-    if (finished && readAloud()) audio.say('Have fun, scientist!');
+    if (finished && readAloud()) audio.say('Have fun, scientist!', { clips: ['tour:end'] });
     await mascot.leave();
     await gsap.to($('.tour-dim'), { opacity: 0, duration: 0.3 });
     mascot.destroy();

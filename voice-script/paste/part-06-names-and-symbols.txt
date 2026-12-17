@@ -1,0 +1,283 @@
+Hydrogen.
+
+Helium.
+
+Lithium.
+
+Carbon.
+
+Nitrogen.
+
+Oxygen.
+
+Fluorine.
+
+Sodium.
+
+Silicon.
+
+Phosphorus.
+
+Sulphur.
+
+Chlorine.
+
+Potassium.
+
+Calcium.
+
+Scandium.
+
+Titanium.
+
+Vanadium.
+
+Chromium.
+
+Iron, అంటే ఇనుము.
+
+Cobalt.
+
+Copper, అంటే రాగి.
+
+Silver, అంటే వెండి.
+
+Gold, అంటే బంగారం.
+
+Mercury, అంటే పాదరసం.
+
+Lead, అంటే సీసం.
+
+Tin, అంటే తగరం.
+
+Tungsten.
+
+Capital H, small E.
+
+Capital H, capital E.
+
+Small H, small E.
+
+Capital H.
+
+Capital B.
+
+Small B.
+
+Capital B, small O.
+
+Capital B, small R.
+
+Capital N.
+
+Small N.
+
+Capital N, small I.
+
+Capital N, small E.
+
+Capital F.
+
+Small F.
+
+Capital F, small L.
+
+Capital F, small E.
+
+Capital N, small A.
+
+Capital N, capital A.
+
+Small N, capital A.
+
+Capital S, small O.
+
+Capital M, small G.
+
+Capital M, capital G.
+
+Capital M, small N.
+
+Small M, capital G.
+
+Capital C, small L.
+
+Capital C, capital L.
+
+Small C, small L.
+
+Capital C.
+
+Capital K.
+
+Small K.
+
+Capital P.
+
+Capital P, small O.
+
+Capital C, small A.
+
+Capital C, capital A.
+
+Small C, capital A.
+
+Capital T, small I.
+
+Capital T, capital I.
+
+Small T, small I.
+
+Capital T.
+
+Capital M, capital N.
+
+Capital M, small A.
+
+Capital C, small O.
+
+Capital C, capital O.
+
+Small C, small O.
+
+Capital C, small B.
+
+Capital Z, small N.
+
+Capital Z, capital N.
+
+Small Z, small N.
+
+Capital Z.
+
+Ammonium ion.
+
+Ammonia.
+
+Nitrate ion.
+
+Nitride ion.
+
+C A, two plus.
+
+C A plus.
+
+C A, two minus.
+
+C, two plus.
+
+Chloride ion.
+
+Chlorate ion.
+
+Chloro ion.
+
+O H minus.
+
+O H plus.
+
+H plus.
+
+O, two minus.
+
+Carbonate ion.
+
+Carbon dioxide.
+
+Carbide ion.
+
+Hydrogen carbonate ion.
+
+N O three, one minus.
+
+N O two, one minus.
+
+N O three, two minus.
+
+N, three minus.
+
+Cation, కాటయాను.
+
+Anion, ఆనయాను.
+
+Z N, two plus.
+
+Z N plus.
+
+Z N, three plus.
+
+Z N, two minus.
+
+Oxide ion.
+
+Ozone.
+
+Hydroxide ion.
+
+S O four, two minus.
+
+S O three, two minus.
+
+S, two minus.
+
+S O four, one minus.
+
+Phosphate ion.
+
+Phosphide ion.
+
+Phosphite ion.
+
+N H four, one plus.
+
+N A plus.
+
+C L minus.
+
+M G, two plus.
+
+N H three.
+
+N H four, one minus.
+
+C O three, two minus.
+
+A L, three plus.
+
+Antoine Lavoisier.
+
+Joseph Proust.
+
+John Dalton.
+
+Berzelius.
+
+One hundred fifty-two point three six grams.
+
+One hundred fifty-two point three six grams కంటే ఎక్కువ.
+
+One hundred fifty-two point three six grams కంటే తక్కువ.
+
+Zero grams.
+
+Avogadro.
+
+One is to eight.
+
+Two is to one.
+
+One is to sixteen.
+
+Eight is to one.
+
+True, నిజం.
+
+False, తప్పు.
+
+Monoatomic, ఏకపరమాణుక.
+
+Diatomic, ద్విపరమాణుక.
+
+Triatomic, త్రిపరమాణుక.
+
+Tetra-atomic, చతుఃపరమాణుక.

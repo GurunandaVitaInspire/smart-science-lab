@@ -1,0 +1,69 @@
+Board A. ప్రతి Latin పేరుని దాని element దగ్గరికి drag చెయ్యి. ఈ board లో ఉన్నవి, Gold, Silver, Iron, Sodium, Potassium.
+
+Board B. ప్రతి Latin పేరుని దాని element దగ్గరికి drag చెయ్యి. ఈ board లో ఉన్నవి, Copper, Mercury, Lead, Tin, Tungsten.
+
+Aurum. ఇప్పుడు Aurum కి సరిపోయే element box ని tap చెయ్యి.
+
+Argentum. ఇప్పుడు Argentum కి సరిపోయే element box ని tap చెయ్యి.
+
+Ferrum. ఇప్పుడు Ferrum కి సరిపోయే element box ని tap చెయ్యి.
+
+Natrium. ఇప్పుడు Natrium కి సరిపోయే element box ని tap చెయ్యి.
+
+Kalium. ఇప్పుడు Kalium కి సరిపోయే element box ని tap చెయ్యి.
+
+Cuprum. ఇప్పుడు Cuprum కి సరిపోయే element box ని tap చెయ్యి.
+
+Hydrargyrum. ఇప్పుడు Hydrargyrum కి సరిపోయే element box ని tap చెయ్యి.
+
+Plumbum. ఇప్పుడు Plumbum కి సరిపోయే element box ని tap చెయ్యి.
+
+Stannum. ఇప్పుడు Stannum కి సరిపోయే element box ని tap చెయ్యి.
+
+Wolfram. ఇప్పుడు Wolfram కి సరిపోయే element box ని tap చెయ్యి.
+
+Gold, అంటే బంగారం. దీన్ని Latin లో Aurum అంటారు. అందుకే దీని symbol capital A, small U.
+
+Silver, అంటే వెండి. దీన్ని Latin లో Argentum అంటారు. అందుకే దీని symbol capital A, small G.
+
+Iron, అంటే ఇనుము. దీన్ని Latin లో Ferrum అంటారు. అందుకే దీని symbol capital F, small E.
+
+Sodium. దీన్ని Latin లో Natrium అంటారు. అందుకే దీని symbol capital N, small A.
+
+Potassium. దీన్ని Latin లో Kalium అంటారు. అందుకే దీని symbol capital K.
+
+Copper, అంటే రాగి. దీన్ని Latin లో Cuprum అంటారు. అందుకే దీని symbol capital C, small U.
+
+Mercury, అంటే పాదరసం. దీన్ని Latin లో Hydrargyrum అంటారు. అందుకే దీని symbol capital H, small G.
+
+Lead, అంటే సీసం. దీన్ని Latin లో Plumbum అంటారు. అందుకే దీని symbol capital P, small B.
+
+Tin, అంటే తగరం. దీన్ని Latin లో Stannum అంటారు. అందుకే దీని symbol capital S, small N.
+
+Tungsten. దీన్ని Latin లో Wolfram అంటారు. అందుకే దీని symbol capital W.
+
+అది కాదు. Aurum అంటే Gold. మెరుస్తున్న box కనిపిస్తుందా? దాన్ని అక్కడికి drag చెయ్యి.
+
+అది కాదు. Argentum అంటే Silver. మెరుస్తున్న box కనిపిస్తుందా? దాన్ని అక్కడికి drag చెయ్యి.
+
+అది కాదు. Ferrum అంటే Iron. మెరుస్తున్న box కనిపిస్తుందా? దాన్ని అక్కడికి drag చెయ్యి.
+
+అది కాదు. Natrium అంటే Sodium. మెరుస్తున్న box కనిపిస్తుందా? దాన్ని అక్కడికి drag చెయ్యి.
+
+అది కాదు. Kalium అంటే Potassium. మెరుస్తున్న box కనిపిస్తుందా? దాన్ని అక్కడికి drag చెయ్యి.
+
+అది కాదు. Cuprum అంటే Copper. మెరుస్తున్న box కనిపిస్తుందా? దాన్ని అక్కడికి drag చెయ్యి.
+
+అది కాదు. Hydrargyrum అంటే Mercury. మెరుస్తున్న box కనిపిస్తుందా? దాన్ని అక్కడికి drag చెయ్యి.
+
+అది కాదు. Plumbum అంటే Lead. మెరుస్తున్న box కనిపిస్తుందా? దాన్ని అక్కడికి drag చెయ్యి.
+
+అది కాదు. Stannum అంటే Tin. మెరుస్తున్న box కనిపిస్తుందా? దాన్ని అక్కడికి drag చెయ్యి.
+
+అది కాదు. Wolfram అంటే Tungsten. మెరుస్తున్న box కనిపిస్తుందా? దాన్ని అక్కడికి drag చెయ్యి.
+
+దీనికి సరిపోయే Latin పేరు ఏది?
+
+Board పూర్తయింది! ఐదూ సరిగ్గా match చేశావు. ఇదిగో, నీకోసం glitter stars!
+
+ముందు ఒక Latin పేరుని ఎంచుకో. దాన్ని drag చెయ్యి, లేదా tap చేసి, తర్వాత box ని tap చెయ్యి.

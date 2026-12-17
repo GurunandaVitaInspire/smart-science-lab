@@ -10,7 +10,7 @@ import { Stage } from '../three/engine.js';
 import { modelFor } from '../three/models.js';
 import { BY_Z, CATS } from '../data/elements.js';
 import { IONS } from '../data/questions.js';
-import { explainAll, questionText } from '../data/notes.js';
+import { explainAll, questionText, noteClip } from '../data/notes.js';
 import { t } from '../i18n.js';
 import { narrate, narrateAll, hush, sayOption, readAloud } from '../narrate.js';
 import { cheer } from '../audio.js';
@@ -45,7 +45,10 @@ export function mountQuiz(body, { items, session, onDone, mode = 'learn' }) {
     if (cur.key != null) return `${q}. ${t('Type the answer on the keypad and press Check.')}`;
     return `${q}. ${order.map((o, k) => `${KEYS[k]}: ${sayOption(t(o))}`).join('. ')}.`;
   };
-  const readQuestion = () => narrate(`${t('Question {n}', { n: i + 1 })}. ${questionLine()}`);
+  const readQuestion = () => narrate(`${t('Question {n}', { n: i + 1 })}. ${questionLine()}`,
+    { clips: ['q', `n:${i + 1}`, `ask:${cur.id}`, ...(cur.key != null ? ['keypad'] : order.flatMap((o, k) => [`key:${KEYS[k]}`, `opt:${o}`]))] });
+  const cheerLine = () => { const c = cheer(); return { text: t(c), clips: [`cheer:${c}`] }; };
+  const knownLine = () => ({ text: t('Now you know it.'), clips: ['known'] });
 
   function next() {
     nextCtl?.cancel(); nextCtl = null;
@@ -92,7 +95,7 @@ export function mountQuiz(body, { items, session, onDone, mode = 'learn' }) {
         lockAll();
         const pts = session.correct(b, { quiet: true });
         reveal();
-        explain('good', `${icon('check')} ${t('Correct')} <span class="pts">+${pts}</span>`, t(cheer()));
+        explain('good', `${icon('check')} ${t('Correct')} <span class="pts">+${pts}</span>`, cheerLine());
       } else {
         state = 'retry';
         b.classList.add('wrong');
@@ -104,7 +107,7 @@ export function mountQuiz(body, { items, session, onDone, mode = 'learn' }) {
         reveal();
         const ans = t(cur.a);
         feedback('bad', `${icon('x')} ${t('Not quite. The answer is {a}. Tap it to learn it.', { a: `<b class="ans">${F(ans)}</b>` })}`, '');
-        narrate(t('Not quite. The answer is {a}. Tap it to learn it.', { a: sayOption(ans) }));
+        narrate(t('Not quite. The answer is {a}. Tap it to learn it.', { a: sayOption(ans) }), { clips: ['retry', `opt:${cur.a}`, 'retry:tap'] });
       }
     } else if (state === 'retry' && b.dataset.v === cur.a) {
       state = 'done';
@@ -112,7 +115,7 @@ export function mountQuiz(body, { items, session, onDone, mode = 'learn' }) {
       b.querySelector('.tap-hand')?.remove();
       lockAll();
       session.learned(b, { quiet: true });
-      explain('learn', `${icon('sparkles')} ${t('Now you know it. No points this time, but you learnt it.')}`, t('Now you know it.'));
+      explain('learn', `${icon('sparkles')} ${t('Now you know it. No points this time, but you learnt it.')}`, knownLine());
     }
   }
 
@@ -133,7 +136,7 @@ export function mountQuiz(body, { items, session, onDone, mode = 'learn' }) {
     if (cur.key != null) {
       feedback(kind, head, t(cur.w), 0);
       if (!readAloud()) startNext(7000);
-      else narrateAll([spokenHead, t(cur.w)]).then(done => { if (done !== false) startNext(2600); });
+      else narrateAll([spokenHead, { text: t(cur.w), clips: [`why:${cur.id}`] }]).then(done => { if (done !== false) startNext(2600); });
       return;
     }
     const list = explainAll(cur, order);
@@ -141,8 +144,8 @@ export function mountQuiz(body, { items, session, onDone, mode = 'learn' }) {
         <span class="opt-key">${KEYS[k]}</span>
         <div><b>${optText(x.opt)}</b> <span class="why-tag">${x.ok ? `${icon('check')} ${t('Correct')}` : `${icon('x')} ${t('Not correct')}`}</span><p>${F(x.note)}</p></div></li>`).join('')}</ol>`;
     feedback(kind, head, '', 0, html);
-    const lines = [spokenHead, t("Let's look at every answer."),
-      ...list.map((x, k) => `${KEYS[k]}: ${sayOption(t(x.opt))}. ${x.ok ? t('Correct.') : t('Not correct.')} ${x.note}`)];
+    const lines = [spokenHead, { text: t("Let's look at every answer."), clips: ['every'] },
+      ...list.map((x, k) => ({ text: `${KEYS[k]}: ${sayOption(t(x.opt))}. ${x.ok ? t('Correct.') : t('Not correct.')} ${x.note}`, clips: [`key:${KEYS[k]}`, `opt:${x.opt}`, x.ok ? 'ok' : 'no', noteClip(cur, x.opt)] }))];
     const rows = [...root.querySelectorAll('.why')];
     narrateAll(lines, { onitem: n => rows.forEach((r, k) => r.classList.toggle('reading', k === n - 2)) })
       .then(done => { rows.forEach(r => r.classList.remove('reading')); if (done !== false) startNext(2600); });
@@ -235,7 +238,7 @@ export function mountQuiz(body, { items, session, onDone, mode = 'learn' }) {
           state = 'done'; disp.classList.add('right'); lockKeys();
           const pts = session.correct(disp, { quiet: true });
           reveal();
-          explain('good', `${icon('check')} ${t('Correct')} · <b>${ansText}</b> <span class="pts">+${pts}</span>`, t(cheer()));
+          explain('good', `${icon('check')} ${t('Correct')} · <b>${ansText}</b> <span class="pts">+${pts}</span>`, cheerLine());
         } else {
           state = 'retry';
           session.wrong(disp, { quiet: true });
@@ -243,13 +246,13 @@ export function mountQuiz(body, { items, session, onDone, mode = 'learn' }) {
           setTimeout(() => { v = ''; upd(); disp.classList.remove('bad'); disp.classList.add('reveal'); }, 700);
           reveal();
           feedback('bad', `${icon('x')} ${t('Not quite. The answer is {a}. Type it on the keypad and press Check.', { a: `<b class="ans">${ansText}</b>` })}`, t(cur.w), 0);
-          narrate(`${t('Not quite. The answer is {a}. Type it on the keypad and press Check.', { a: ansText })} ${t(cur.w)}`);
+          narrate(`${t('Not quite. The answer is {a}. Type it on the keypad and press Check.', { a: ansText })} ${t(cur.w)}`, { clips: ['retry', `ans:${ansText}`, 'retry:type', `why:${cur.id}`] });
         }
       } else if (state === 'retry') {
         if (ok) {
           state = 'done'; disp.classList.remove('reveal'); disp.classList.add('learned'); lockKeys();
           session.learned(chk, { quiet: true });
-          explain('learn', `${icon('sparkles')} ${t('Now you know it. No points this time, but you learnt it.')}`, t('Now you know it.'));
+          explain('learn', `${icon('sparkles')} ${t('Now you know it. No points this time, but you learnt it.')}`, knownLine());
         } else { disp.classList.add('bad'); audio.wrong(); }
       }
     };

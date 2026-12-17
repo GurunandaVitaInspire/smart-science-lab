@@ -1,0 +1,59 @@
+Hydrogen atom లో ఒక proton, ఒక electron ఉంటాయి. Neutrons అసలు ఉండవు. ఒకే shell లో ఉండే electrons, ఒకటి.
+
+Helium atom లో రెండు protons, రెండు neutrons, రెండు electrons ఉంటాయి. ఒకే shell లో ఉండే electrons, రెండు.
+
+Lithium atom లో మూడు protons, నాలుగు neutrons, మూడు electrons ఉంటాయి. వరుసగా ఒక్కో shell లో ఉండే electrons, రెండు, ఒకటి.
+
+Beryllium atom లో నాలుగు protons, ఐదు neutrons, నాలుగు electrons ఉంటాయి. వరుసగా ఒక్కో shell లో ఉండే electrons, రెండు, రెండు.
+
+Boron atom లో ఐదు protons, ఆరు neutrons, ఐదు electrons ఉంటాయి. వరుసగా ఒక్కో shell లో ఉండే electrons, రెండు, మూడు.
+
+Carbon atom లో ఆరు protons, ఆరు neutrons, ఆరు electrons ఉంటాయి. వరుసగా ఒక్కో shell లో ఉండే electrons, రెండు, నాలుగు.
+
+Nitrogen atom లో ఏడు protons, ఏడు neutrons, ఏడు electrons ఉంటాయి. వరుసగా ఒక్కో shell లో ఉండే electrons, రెండు, ఐదు.
+
+Oxygen atom లో ఎనిమిది protons, ఎనిమిది neutrons, ఎనిమిది electrons ఉంటాయి. వరుసగా ఒక్కో shell లో ఉండే electrons, రెండు, ఆరు.
+
+Fluorine atom లో తొమ్మిది protons, పది neutrons, తొమ్మిది electrons ఉంటాయి. వరుసగా ఒక్కో shell లో ఉండే electrons, రెండు, ఏడు.
+
+Neon atom లో పది protons, పది neutrons, పది electrons ఉంటాయి. వరుసగా ఒక్కో shell లో ఉండే electrons, రెండు, ఎనిమిది.
+
+Sodium atom లో పదకొండు protons, పన్నెండు neutrons, పదకొండు electrons ఉంటాయి. వరుసగా ఒక్కో shell లో ఉండే electrons, రెండు, ఎనిమిది, ఒకటి.
+
+Magnesium atom లో పన్నెండు protons, పన్నెండు neutrons, పన్నెండు electrons ఉంటాయి. వరుసగా ఒక్కో shell లో ఉండే electrons, రెండు, ఎనిమిది, రెండు.
+
+Aluminium atom లో పదమూడు protons, పద్నాలుగు neutrons, పదమూడు electrons ఉంటాయి. వరుసగా ఒక్కో shell లో ఉండే electrons, రెండు, ఎనిమిది, మూడు.
+
+Silicon atom లో పద్నాలుగు protons, పద్నాలుగు neutrons, పద్నాలుగు electrons ఉంటాయి. వరుసగా ఒక్కో shell లో ఉండే electrons, రెండు, ఎనిమిది, నాలుగు.
+
+Phosphorus atom లో పదిహేను protons, పదహారు neutrons, పదిహేను electrons ఉంటాయి. వరుసగా ఒక్కో shell లో ఉండే electrons, రెండు, ఎనిమిది, ఐదు.
+
+Sulphur atom లో పదహారు protons, పదహారు neutrons, పదహారు electrons ఉంటాయి. వరుసగా ఒక్కో shell లో ఉండే electrons, రెండు, ఎనిమిది, ఆరు.
+
+Chlorine atom లో పదిహేడు protons, పందొమ్మిది neutrons, పదిహేడు electrons ఉంటాయి. వరుసగా ఒక్కో shell లో ఉండే electrons, రెండు, ఎనిమిది, ఏడు.
+
+Argon atom లో పద్దెనిమిది protons, ఇరవై రెండు neutrons, పద్దెనిమిది electrons ఉంటాయి. వరుసగా ఒక్కో shell లో ఉండే electrons, రెండు, ఎనిమిది, ఎనిమిది.
+
+Potassium atom లో పందొమ్మిది protons, ఇరవై neutrons, పందొమ్మిది electrons ఉంటాయి. వరుసగా ఒక్కో shell లో ఉండే electrons, రెండు, ఎనిమిది, ఎనిమిది, ఒకటి.
+
+Calcium atom లో ఇరవై protons, ఇరవై neutrons, ఇరవై electrons ఉంటాయి. వరుసగా ఒక్కో shell లో ఉండే electrons, రెండు, ఎనిమిది, ఎనిమిది, రెండు.
+
+Scandium atom లో ఇరవై ఒక్క protons, ఇరవై నాలుగు neutrons, ఇరవై ఒక్క electrons ఉంటాయి. వరుసగా ఒక్కో shell లో ఉండే electrons, రెండు, ఎనిమిది, తొమ్మిది, రెండు.
+
+Titanium atom లో ఇరవై రెండు protons, ఇరవై ఆరు neutrons, ఇరవై రెండు electrons ఉంటాయి. వరుసగా ఒక్కో shell లో ఉండే electrons, రెండు, ఎనిమిది, పది, రెండు.
+
+Vanadium atom లో ఇరవై మూడు protons, ఇరవై ఎనిమిది neutrons, ఇరవై మూడు electrons ఉంటాయి. వరుసగా ఒక్కో shell లో ఉండే electrons, రెండు, ఎనిమిది, పదకొండు, రెండు.
+
+Chromium atom లో ఇరవై నాలుగు protons, ఇరవై ఎనిమిది neutrons, ఇరవై నాలుగు electrons ఉంటాయి. వరుసగా ఒక్కో shell లో ఉండే electrons, రెండు, ఎనిమిది, పదమూడు, ఒకటి.
+
+Manganese atom లో ఇరవై ఐదు protons, ముప్పై neutrons, ఇరవై ఐదు electrons ఉంటాయి. వరుసగా ఒక్కో shell లో ఉండే electrons, రెండు, ఎనిమిది, పదమూడు, రెండు.
+
+Iron atom లో ఇరవై ఆరు protons, ముప్పై neutrons, ఇరవై ఆరు electrons ఉంటాయి. వరుసగా ఒక్కో shell లో ఉండే electrons, రెండు, ఎనిమిది, పద్నాలుగు, రెండు.
+
+Cobalt atom లో ఇరవై ఏడు protons, ముప్పై రెండు neutrons, ఇరవై ఏడు electrons ఉంటాయి. వరుసగా ఒక్కో shell లో ఉండే electrons, రెండు, ఎనిమిది, పదిహేను, రెండు.
+
+Nickel atom లో ఇరవై ఎనిమిది protons, ముప్పై ఒక్క neutrons, ఇరవై ఎనిమిది electrons ఉంటాయి. వరుసగా ఒక్కో shell లో ఉండే electrons, రెండు, ఎనిమిది, పదహారు, రెండు.
+
+Copper atom లో ఇరవై తొమ్మిది protons, ముప్పై ఐదు neutrons, ఇరవై తొమ్మిది electrons ఉంటాయి. వరుసగా ఒక్కో shell లో ఉండే electrons, రెండు, ఎనిమిది, పద్దెనిమిది, ఒకటి.
+
+Zinc atom లో ముప్పై protons, ముప్పై ఐదు neutrons, ముప్పై electrons ఉంటాయి. వరుసగా ఒక్కో shell లో ఉండే electrons, రెండు, ఎనిమిది, పద్దెనిమిది, రెండు.

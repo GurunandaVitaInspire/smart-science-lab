@@ -8,7 +8,7 @@ import { Stage } from '../three/engine.js';
 import { sampleModel } from '../three/models.js';
 import { lookFor } from '../data/elements.js';
 import { t } from '../i18n.js';
-import { narrate, hush, sayOption } from '../narrate.js';
+import { narrate, hush, sayOption, readAloud } from '../narrate.js';
 
 export function mountLatin(body, { boards, session, onDone }) {
   const root = h(`<div class="latin">
@@ -47,7 +47,7 @@ export function mountLatin(body, { boards, session, onDone }) {
     audio.whoosh();
     $('.kind-chip').textContent = t(B.name);
     $('.qnum').textContent = t('Board {n} of {total}', { n: bi + 1, total: boards.length });
-    narrate(`${t(B.name)}. ${t('Drag each Latin name to its element.')} ${B.pairs.map(p => t(p.el)).join(', ')}.`);
+    narrate(`${t(B.name)}. ${t('Drag each Latin name to its element.')} ${B.pairs.map(p => t(p.el)).join(', ')}.`, { clips: [`board:${B.name}`] });
     $('.feedback').hidden = true;
     $('.lrows').innerHTML = B.pairs.map((p, i) => `<div class="lrow tilt" data-tilt-max="6" data-i="${i}">
         <span class="licon">${p.icon}</span><span class="lname">${t(p.el)}</span>
@@ -67,7 +67,7 @@ export function mountLatin(body, { boards, session, onDone }) {
     sel?.classList.remove('sel'); sel = chip; chip.classList.add('sel');
     const p = B.pairs[+chip.dataset.i];
     say('', t('Now tap the element box for {latin}.', { latin: `<b>${p.latin}</b>` }));
-    narrate(`${p.latin}. ${t('Now tap the element box for {latin}.', { latin: p.latin })}`);
+    narrate(`${p.latin}. ${t('Now tap the element box for {latin}.', { latin: p.latin })}`, { clips: [`chip:${p.latin}`] });
   }
 
   function place(chip, box) {
@@ -84,7 +84,7 @@ export function mountLatin(body, { boards, session, onDone }) {
       const fact = t('{el} is {latin} in Latin, so its symbol is {sym}.', { el: t(p.el), latin: p.latin, sym: p.sym });
       if (missed.has(i)) { session.learned(box, { quiet: true }); say('learn', `${icon('sparkles')} ${t('Yes.')} <b>${t(p.el)}</b> → <b>${p.latin} (${p.sym})</b>. ${t('No points for this one, but now you know it.')}`); }
       else { const pts = session.correct(box, { small: true, quiet: true }); say('good', `${icon('check')} <b>${t(p.el)}</b> → <b>${p.latin} (${p.sym})</b> <span class="pts">+${pts}</span>`); }
-      narrate(t('{el} is {latin} in Latin, so its symbol is {sym}.', { el: t(p.el), latin: p.latin, sym: sayOption(p.sym) }));
+      narrate(t('{el} is {latin} in Latin, so its symbol is {sym}.', { el: t(p.el), latin: p.latin, sym: sayOption(p.sym) }), { clips: [`latin:${p.latin}`] });
       void fact;
       session.step();
       holdUntil = performance.now() + 2500;
@@ -99,7 +99,7 @@ export function mountLatin(body, { boards, session, onDone }) {
       else audio.wrong();
       holdUntil = performance.now() + 2500;
       say('bad', `${icon('x')} ${t('Not that one. {latin} belongs to {el}. See the glowing box? Drag it there.', { latin: `<b>${p.latin} (${p.sym})</b>`, el: `<b>${t(p.el)}</b>` })}`);
-      narrate(t('Not that one. {latin} belongs to {el}. See the glowing box? Drag it there.', { latin: p.latin, el: t(p.el) }));
+      narrate(t('Not that one. {latin} belongs to {el}. See the glowing box? Drag it there.', { latin: p.latin, el: t(p.el) }), { clips: [`latinno:${p.latin}`] });
       show(p, false);
     }
   }
@@ -111,12 +111,12 @@ export function mountLatin(body, { boards, session, onDone }) {
 
   function finishBoard() {
     banner(t('Board complete'), t('{a} of {b} first time', { a: B.pairs.length - missed.size, b: B.pairs.length }));
-    narrate(`${t('Board complete')}! ${t('All {n} matched. Glitter stars for you!', { n: B.pairs.length })}`);
+    const told = narrate(`${t('Board complete')}! ${t('All {n} matched. Glitter stars for you!', { n: B.pairs.length })}`, { clips: ['latin:done'] });
     rain(160);
     audio.streak();
     const fb = $('.feedback'); fb.hidden = false; fb.className = 'feedback good';
     fb.innerHTML = `<div class="fb-text"><div class="fb-head">${icon('sparkles')} ${t('All {n} matched. Glitter stars for you!', { n: B.pairs.length })}</div></div><button class="next-btn">${bi + 1 >= boards.length ? t('Finish') : t('Next board')} ${icon('next')}</button>`;
-    nextCtl = autoNext(fb.querySelector('.next-btn'), 4200, load);
+    nextCtl = autoNext(fb.querySelector('.next-btn'), readAloud() ? 2600 : 4200, load, told);
   }
 
   function wire() {
@@ -146,7 +146,7 @@ export function mountLatin(body, { boards, session, onDone }) {
     root.querySelectorAll('.drop').forEach(d => d.addEventListener('click', () => {
       if (d.disabled) return;
       if (sel) place(sel, d);
-      else { say('', t('Pick a Latin name chip first (drag it, or tap it and then tap a box).')); narrate(t('Pick a Latin name chip first (drag it, or tap it and then tap a box).')); }
+      else { say('', t('Pick a Latin name chip first (drag it, or tap it and then tap a box).')); narrate(t('Pick a Latin name chip first (drag it, or tap it and then tap a box).'), { clips: ['latin:pick'] }); }
     }));
     root.querySelectorAll('.lrow').forEach(r => r.addEventListener('pointerenter', () => {
       if (r.classList.contains('done') || dragging || performance.now() < holdUntil) return;
@@ -156,7 +156,9 @@ export function mountLatin(body, { boards, session, onDone }) {
       if (e.target.closest('.drop') || sel) return;
       const p = B.pairs[+r.dataset.i];
       show(p, r.classList.contains('done'));
-      narrate(r.classList.contains('done') ? t('{el} is {latin} in Latin, so its symbol is {sym}.', { el: t(p.el), latin: p.latin, sym: sayOption(p.sym) }) : `${t(p.el)}. ${t('Which Latin name belongs to it?')}`);
+      const done = r.classList.contains('done');
+      narrate(done ? t('{el} is {latin} in Latin, so its symbol is {sym}.', { el: t(p.el), latin: p.latin, sym: sayOption(p.sym) }) : `${t(p.el)}. ${t('Which Latin name belongs to it?')}`,
+        { clips: done ? [`latin:${p.latin}`] : [`opt:${p.el}`, 'latin:which'] });
     }));
   }
 

@@ -18,7 +18,6 @@ const MODELS = [
 export async function openSettings() {
   document.querySelector('.settings-back')?.remove();
   if (!serverKeys.checked) await checkServerKeys();
-  const tel = speech.hasDeviceVoice('te');
   const status = (ok, server) => ok ? `<span class="st ok">${icon('check')} ${server ? t('Ready (server key)') : t('Ready')}</span>` : `<span class="st">${t('Not set up')}</span>`;
   const m = h(`<div class="modal-back settings-back"><div class="modal settings" role="dialog" aria-modal="true" aria-label="${t('Settings')}">
     <button class="m-close" aria-label="${t('Close')}">${icon('x')}</button>
@@ -36,7 +35,7 @@ export async function openSettings() {
       <div class="seg" data-k="engine">
         ${[['auto', t('Auto')], ['device', t('Device voice')], ['eleven', 'ElevenLabs'], ['bhashini', 'Bhashini']].map(([k, v]) => `<button data-v="${k}" class="${settings.engine === k ? 'on' : ''}">${v}</button>`).join('')}
       </div>
-      <p class="hint">${t('Auto uses Bhashini or ElevenLabs for Telugu when they are set up, otherwise the device voice.')} ${tel ? t('This device has a Telugu voice.') : t('This device has no Telugu voice, so Telugu audio needs ElevenLabs or Bhashini.')}</p>
+      <p class="hint">${t('Auto plays the recorded voice in Telugu. In English it uses ElevenLabs when it is set up, otherwise the device voice.')}</p>
       <button class="mbtn small" data-a="test">${icon('play')} ${t('Test the voice')}</button>
     </section>
 
@@ -77,7 +76,7 @@ export async function openSettings() {
       return;
     }
     const a = e.target.closest('[data-a]')?.dataset.a;
-    if (a === 'test') { audio.tap(); speech.say(t('Hello! I am Ravi, your lab buddy. Let us learn chemistry together.')); }
+    if (a === 'test') { audio.tap(); speech.say(t('Hello! I am Ravi, your lab buddy. Let us learn chemistry together.'), { clips: ['test'] }); }
     if (a === 'voices') {
       const r = await fetch('/api/eleven?voices=1', { headers: keyHeaders() });
       const j = await r.json().catch(() => ({}));

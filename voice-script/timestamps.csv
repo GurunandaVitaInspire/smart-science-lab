@@ -1,0 +1,727 @@
+﻿line,clip,start,end,seconds,sentence,"heard (automatic, English)"
+001,001.mp3,00:00:00.00,00:00:05.41,5.41,Smart Science Lab కి welcome! Belt మీద నుంచి నీకు నచ్చిన game ని ఎంచుకో.,Smart Science Lab Key Welcome.
+002,002.mp3,00:00:05.95,00:00:15.51,9.56,"హాయ్, నేను రవి! నేను నీ lab buddy ని. ఈ రోజు మనం games ఆడుతూ Atoms and Molecules నేర్చుకుందాం. రా, నీకు అన్నీ చూపిస్తాను!","Hi, I am Ravi. I am your lab buddy. Today we will learn games, atoms and molecules. Come, I will show you everything."
+003,003.mp3,00:00:16.02,00:00:28.71,12.70,"ఇది game belt. దీని మీద ఉన్న ప్రతి plate ఒక game. Belt ని ఆపాలంటే దాని మీద mouse ఉంచు, తిప్పాలంటే పక్కకి జరుపు, game ని open చెయ్యాలంటే plate ని tap చెయ్యి.","This is Game Belt. Each plate on this is a game. If you want to stop the belt, hold the mouse on it. If you want to remove it, tap on the plate to open the game."
+004,004.mp3,00:00:29.22,00:00:39.33,10.11,"ఇవి ring colours. Plate చుట్టూ ఉన్న ring colour చూస్తే, ఆ game ఎంత కష్టమో నీకు తెలుస్తుంది. Easy నుంచి challenge వరకు అన్నీ ఉన్నాయి.","These are ring colors. If you look at the ring colors around the plate, you will know how difficult that game is. There are all the challenges from easy to difficult."
+005,005.mp3,00:00:39.87,00:00:52.10,12.24,"ఇక్కడ ఐదు games ఉన్నాయి. Element Quiz, Latin Names, Ions, Criss-Cross, ఇంకా Laws and Masses. ప్రతి game లో నువ్వు గెలిచిన stars ఇక్కడే కనిపిస్తాయి.","Here are the five games. Element quiz, Latin names, Ions, Criss Cross, Inkalors and masses. You will find the stars you won in each game here."
+006,006.mp3,00:00:52.66,00:01:04.08,11.42,"ఇది Element Lab. దీన్ని open చేస్తే, ముప్పై elements ని 3D లో తిప్పి చూడొచ్చు. అవి నిజంగా ఎలా ఉంటాయో, వాటి atoms లోపల ఎలా ఉంటాయో తెలుసుకోవచ్చు.","This is Element Lab. If you open this, you can see 30 elements in 3D. You can see how they are, how they are inside the atoms."
+007,007.mp3,00:01:04.66,00:01:19.53,14.88,"ఆడటానికి రెండు పద్ధతులు ఉన్నాయి. ఆడుతూ నేర్చుకో అనే mode లో, ప్రతి జవాబుని అప్పటికప్పుడే వివరిస్తాను. నీ జ్ఞానాన్ని పరీక్షించుకో అనే mode లో, ముందు నువ్వే జవాబులు చెప్పాలి, చివర్లో అన్నీ వివరిస్తాను.",I will give you the answer to both the answers to both the answers.
+008,008.mp3,00:01:20.10,00:01:35.83,15.73,"ఇవి నీ controls. ఇక్కడ English, తెలుగు మధ్య మార్చుకోవచ్చు. Light, dark కూడా మార్చుకోవచ్చు. Music, sounds, నా voice, వీటిని on లేదా off చెయ్యొచ్చు. Voice settings కావాలంటే gear button ని నొక్కు.","Evening controls. Here you can change between English and Telugu. You can change light and dark too. You can turn off music, sounds, voice or other settings. If you want to set voice, you can turn on the gear button."
+009,009.mp3,00:01:36.42,00:01:48.47,12.05,"ఇక ఆడదాం! మూలకాలతో మొదలుపెట్టు అనే button ని tap చెయ్యి, లేదా belt మీద నీకు నచ్చిన plate ని ఎంచుకో. నేను మళ్ళీ కావాలంటే, గైడ్ button నొక్కి పిలువు.","Now, tap the button to start with the thumb and press the button on the belt. If you want to know more, click the guide button."
+010,010.mp3,00:01:48.97,00:01:51.39,2.41,"బాగా enjoy చెయ్యి, చిన్న scientist!","Enjoy your childhood, young scientist."
+011,011.mp3,00:01:51.95,00:01:58.17,6.22,"హలో! నేను రవి, నీ lab buddy ని. రా, మనం కలిసి chemistry నేర్చుకుందాం.","Hello, I am Ravi. I am your lab buddy. Come, let's learn chemistry together."
+012,012.mp3,00:01:58.65,00:02:07.08,8.43,"Element Quiz. ఒకటి నుంచి ముప్పై వరకు ఉన్న elements పేర్లు, symbols, atomic numbers ఇందులో నేర్చుకుంటావు.","Element Quiz You will learn the elements, pairs, symbols, atomic numbers from one to thirty."
+013,013.mp3,00:02:07.62,00:02:14.54,6.92,"Latin Names. ప్రతి element ని దాని Latin పేరు, symbol దగ్గరికి drag చెయ్యాలి.","Latin names, each element should be dragged along the symbol."
+014,014.mp3,00:02:15.06,00:02:20.59,5.54,"Ions. పద్నాలుగు ions కి valency, పేరు, formula కనిపెట్టాలి.","IONs 14 IONs must be called Valency, name and formula."
+015,015.mp3,00:02:21.15,00:02:27.97,6.82,"Criss-Cross. Valencies ని cross చేసి, brackets పెట్టి, cut down చేసి, formula తయారు చెయ్యాలి.",Criss cross. Cross the valencies and cut down the brackets to make the formula.
+016,016.mp3,00:02:28.50,00:02:39.10,10.60,"Laws and Masses. Conservation of mass, constant proportions, Dalton చెప్పిన theory, atomicity, molecular mass, ఇవన్నీ ఇందులో ఉన్నాయి.","Laws and masses. Conservation of mass, constant proportions, Dalton-cheppina theory, atomicity, molecular mass, all of these are present."
+017,017.mp3,00:02:39.62,00:02:49.10,9.47,"Element Lab. ముప్పై elements ని 3D లో తిప్పి చూడు. నిజమైన element ఎలా ఉంటుందో, దాని atom ఎలా ఉంటుందో తెలుసుకో.","Element Lab, look at 30 elements in 3D and find out how the real element will look like and how the real item will look like."
+018,018.mp3,00:02:49.63,00:03:04.19,14.56,"ఎలా ఆడాలో విను. Element గురించి వచ్చిన ప్రశ్నని చదువు. సరైన జవాబుని tap చెయ్యి. Capital, small అక్షరాలని జాగ్రత్తగా చూడు. జవాబు చెప్పాక ఆ element atom ని 3D లో చూడొచ్చు.","Listen carefully to the question of the element in the game. Tap the correct answer and carefully look at the capital small. After answering, you can see the element atom in 3D."
+019,019.mp3,00:03:04.74,00:03:18.42,13.68,"ఎలా ఆడాలో విను. ఒక Latin పేరుని దాని element దగ్గరికి drag చెయ్యి. లేదా ముందు పేరుని tap చేసి, తర్వాత box ని tap చెయ్యి. Board మొత్తం పూర్తి చేస్తే glitter stars గెలుస్తావు.","How to play? First, drag a Latin name from the element. Then tap the name and then tap the box. If you complete the board, you will win Glitter Stars."
+020,020.mp3,00:03:18.99,00:03:36.01,17.02,"ఎలా ఆడాలో విను. Ion కి valency, పేరు, లేదా formula కనిపెట్టు. ఎర్రగా మెరిస్తే అది positive ion, అంటే cation. నీలంగా మెరిస్తే అది negative ion, అంటే anion. 3D ion ని తిప్పి, దాని atoms ని చూడు.",How to play? Listen.
+021,021.mp3,00:03:36.58,00:03:54.38,17.80,ఎలా ఆడాలో విను. ప్రతి valency number ని అవతలి ion దగ్గరికి drag చెయ్యి. ఒక group రెండు లేదా మూడు సార్లు వస్తే brackets పెట్టు. రెండు సంఖ్యలు ఒకటే అయితే cut down చెయ్యి. చివర్లో ఫార్ములా సిద్ధం button ని tap చేస్తే compound తయారవుతుంది.,"How to play? Listen. Drag the valency number to the other side of the screen. If a group comes 2 or 3 times, place brackets. If both the signs are the same, cut down. Tap the formula system button in the chiver to make the compound."
+022,022.mp3,00:03:54.90,00:04:07.43,12.53,ఎలా ఆడాలో విను. Chemistry laws మీద వచ్చే ప్రశ్నలకి జవాబులు చెప్పు. కొన్ని ప్రశ్నలకి number keypad ఉంటుంది. Atomic masses అన్నీ 3D models మీద కనిపిస్తాయి.,How to play the game? Tell the questions on the chemistry laws and some questions will have a keypad. All the atomic masses will be found on the 3D models.
+023,023.mp3,00:04:07.94,00:04:14.71,6.76,"ఇప్పుడు ఆడుతూ నేర్చుకో, లేదా నీ జ్ఞానాన్ని పరీక్షించుకో, ఈ రెండిట్లో ఒక mode ని ఎంచుకో.","Now, learn the art of women, or try to be a wise man. Try to become a model in these two."
+024,024.mp3,00:04:15.22,00:04:24.80,9.57,"ఆడుతూ నేర్చుకో. ప్రతి ప్రశ్న దగ్గర నీకు help దొరుకుతుంది. నువ్వు జవాబు చెప్పిన తర్వాత, ప్రతి option ని చదివి వివరిస్తాను.","Learn from the questions. You will get help from each question. After you answer, I will give you the option to read."
+025,025.mp3,00:04:25.31,00:04:37.14,11.82,"నీ జ్ఞానాన్ని పరీక్షించుకో. Hints ఏమీ ఉండవు, ప్రతి ప్రశ్నకి ఒక్క జవాబు మాత్రమే ఎంచుకోవాలి. Correct అయినా, wrong అయినా, చివర్లో అన్ని జవాబులని వివరిస్తాను.","You should only accept one answer to every question. Correct or wrong, I will give you all the answers in the end."
+026,026.mp3,00:04:37.69,00:04:58.26,20.56,"Element అంటే ఏమిటి? Element అంటే తెలుగులో మూలకం. ఒకే రకమైన atoms తో తయారైన pure substance ని element అంటారు. Hydrogen, oxygen, iron, gold, ఇవన్నీ elements. Scientists కి మొత్తం నూట పద్దెనిమిది elements తెలుసు. ఈ game లో నువ్వు మొదటి ముప్పై elements నేర్చుకుంటావు.","Element means emity, Element means intelligence, and Moolakam. They are called pure substances made of the same amount of atoms. Hydrogen, Oxygen, Iron, Gold, all these elements. Scientists know all the elements of the whole universe. You will learn 30 elements in this game."
+027,027.mp3,00:04:58.81,00:05:19.54,20.72,"Atomic number, అంటే పరమాణు సంఖ్య. ప్రతి atom మధ్యలో nucleus ఉంటుంది, దానిలో protons ఉంటాయి. ఎన్ని protons ఉన్నాయో, అదే దాని atomic number. Hydrogen లో ఒక proton ఉంది, కాబట్టి దాని atomic number one. Carbon లో ఆరు protons ఉన్నాయి, కాబట్టి దాని atomic number six.",Atomic number means the amount of the atom. Every atom has a nucleus in the middle. It has protons in it. How many protons are there? The same atomic number. There is a proton in hydrogen. So it is atomic number one. It has 6 protons in carbon. So it is atomic number
+028,028.mp3,00:05:20.10,00:05:40.35,20.25,"Atomic number వేరు, atomic mass వేరు. ఈ రెండింటినీ కలిపేసి confuse అవ్వకు. Carbon atomic number six, కానీ దాని atomic mass twelve. ఎందుకంటే mass లో neutrons ని కూడా లెక్కపెడతారు. ఈ game లో చాలా trick జవాబులు నిజానికి atomic masses, కాబట్టి జాగ్రత్త!","Atomic number, atomic mass, carbon atomic number 6, because of which neutrons are also included in the mass."
+029,029.mp3,00:05:40.90,00:06:01.78,20.88,"Symbols, అంటే సంకేతాలు. ప్రతి element కి ఒకటి లేదా రెండు అక్షరాలతో చిన్న symbol ఉంటుంది. మొదటి అక్షరం ఎప్పుడూ capital లోనే ఉంటుంది. రెండో అక్షరం ఎప్పుడూ small లోనే ఉంటుంది. ఉదాహరణకి, Sodium symbol capital N, small A. రెండూ capital గా రాసినా తప్పే, రెండూ small గా రాసినా తప్పే.","symbols means signs. Each element has a small symbol with two letters. The first letter is always in the capital. The second letter is always in the small. For example, the sodium symbol N small a is not written as two capital letters, but two small letters."
+030,030.mp3,00:06:02.35,00:06:30.00,27.65,"ఒకేలా కనిపించే symbols. ఇక్కడ జాగ్రత్తగా ఉండు! Capital C, small O అంటే cobalt. కానీ C, O రెండూ capital అయితే అది carbon monoxide, అంటే carbon, oxygen కలిసిన compound. Capital M, small G అంటే magnesium. Capital M, small N అంటే manganese. ఒక్క చిన్న అక్షరం మారితే చాలు, element మొత్తం మారిపోతుంది!",Okayla kanipinche symbols. Ikkada jagratthaga hundu. Capital C small o hante cobalt. Kani C o hendu capital aite adhi carbon monoxide hante carbon oxygen kalisina compound. Capital M small g hante magnesium. Capital
+031,031.mp3,00:06:30.52,00:06:46.46,15.94,"ఇక ఆడదాం! ప్రతి ప్రశ్నని చదువు, నిజమైన element ని 3D లో చూడు, తర్వాత జవాబుని ఎంచుకో. నువ్వు జవాబు చెప్పాక, ఆ element atom కనిపిస్తుంది. దానిలో ఉన్న protons, neutrons, electrons అన్నీ చూడొచ్చు.","Now let us ask each question. Read the true element in 3D. Then write the answer. After you answer, that element will appear as an atom. You can see all the protons, neutrons, electrons in it."
+032,032.mp3,00:06:47.01,00:07:04.39,17.38,"కొన్ని symbols ఎందుకు వింతగా ఉంటాయి? చాలా symbols వాటి English పేరు నుంచే వస్తాయి, oxygen కి O లాగా. కానీ కొన్ని symbols పాత Latin పేర్ల నుంచి వచ్చాయి. అందుకే sodium symbol N A అని, iron symbol F E అని ఉంటుంది.","Some symbols are different. Many symbols come from the English name. Oxygen is O, but some symbols come from the Latin name. That is why sodium symbol N is called iron symbol Fe."
+033,033.mp3,00:07:05.00,00:07:34.79,29.79,"ఐదు Latin పేర్లు, మొదటి భాగం. Gold అంటే బంగారం, Latin లో Aurum, symbol A U. Silver అంటే వెండి, Latin లో Argentum, symbol A G. Iron అంటే ఇనుము, Latin లో Ferrum, symbol F E. Sodium ని Latin లో Natrium అంటారు, symbol N A. Potassium ని Latin లో Kalium అంటారు, symbol K.",The first part of the fifth Latin is called gold. Thank you.
+034,034.mp3,00:07:35.32,00:08:00.38,25.06,"ఐదు Latin పేర్లు, రెండో భాగం. Copper అంటే రాగి, Latin లో Cuprum, symbol C U. Mercury అంటే పాదరసం, Latin లో Hydrargyrum, symbol H G. Lead అంటే సీసం, Latin లో Plumbum, symbol P B. Tin అంటే తగరం, Latin లో Stannum, symbol S N. Tungsten ని Latin లో Wolfram అంటారు, symbol W.","5 Latin names, 2 parts. Copper means Ragi, Latin means Kupram, symbol C.U. Mercury means Padrasam, Latin means Hydro-Rajiram, symbol H.G. Lead means Seesam, Latin means Plumbum, symbol P.B. Tin means"
+035,035.mp3,00:08:00.93,00:08:19.81,18.88,"గుర్తుపెట్టుకోవడానికి ఒక చిన్న trick. పూర్వం plumbers, lead pipes తో పని చేసేవాళ్ళు. Lead ని Latin లో Plumbum అంటారు, ఆ link గుర్తుపెట్టుకో. Ferrous అనే మాట కూడా Ferrum నుంచే వచ్చింది. ఇలాంటి links వెతుక్కుంటే, symbols చాలా easy గా గుర్తుంటాయి.","To remember, a small trick is to work with the lead pipes of the plumber. They call the lead as plumber in Latin. Remember that link. The word ferrous also came from ferrum. If you search for such links, you will find very easy symbols."
+036,036.mp3,00:08:20.36,00:08:35.61,15.25,"ఇక ఆడదాం! ప్రతి Latin పేరుని దాని element దగ్గరికి drag చెయ్యి. లేదా ముందు పేరుని tap చేసి, తర్వాత box ని tap చెయ్యి. తప్పు box లో వేస్తే అది వెనక్కి వచ్చేస్తుంది, సరైన box మెరుస్తుంది.","Now let's play. Every Latin name is dragged to the element. If you tap the first name, then tap the box. If you put it in the wrong box, it will come to the top. The box will be right."
+037,037.mp3,00:08:36.21,00:08:52.99,16.78,"Ion అంటే ఏమిటి? Electric charge ఉన్న atom ని, లేదా atoms group ని ion అంటారు. తెలుగులో దీన్ని అయాను అంటాం. Atoms తమ electrons ని పోగొట్టుకున్నప్పుడు, లేదా కొత్త electrons ని తీసుకున్నప్పుడు ions గా మారతాయి.","Ion means the atom charged by electric charge or the atoms group. In Telugu it is called ion. When atoms take electrons or take new electrons, they change to ions."
+038,038.mp3,00:08:53.57,00:09:18.55,24.98,"Cations, ఇంకా anions. ఒక atom electrons ని పోగొట్టుకుంటే, అది positive గా మారుతుంది. Positive ion ని cation అంటారు, N A plus, లేదా M G, two plus లాగా. ఒక atom electrons ని తీసుకుంటే, అది negative గా మారుతుంది. Negative ion ని anion అంటారు, C L minus, లేదా O, two minus లాగా.","Cataeons, Anions, if you put an atom electron in it, it becomes positive. Cataeons are positive ions. N A plus, or M G, 2 plus, like. If you take an atom electron, it becomes negative. Cataeons are negative ions. C"
+039,039.mp3,00:09:19.07,00:09:38.85,19.78,"Valency, అంటే సంయోజకత. Ion మీద ఎంత charge ఉందో, అదే దాని valency. N A plus కి valency one. C A, two plus కి valency two. A L, three plus కి valency three. Valency చెప్పేటప్పుడు plus, minus చూడనవసరం లేదు, number ని మాత్రమే చూడాలి.","Valency means the time limit. The same value that the ion charges is the same. NA plus the valency 1, CA2 plus the valency 2, AL3 plus the valency 3. Valency is not required to see plus or minus. We just have to see the number."
+040,040.mp3,00:09:39.42,00:10:08.70,29.28,"Polyatomic ions. కొన్ని ions లో చాలా atoms ఒక group గా కలిసి ఉండి, ఒకే charge ని పంచుకుంటాయి. వాటినే polyatomic ions అంటారు. అవి ఏంటంటే, N H four, one plus, ammonium. O H minus, hydroxide. N O three, one minus, nitrate. S O four, two minus, sulphate. C O three, two minus, carbonate. P O four, three minus, phosphate.",polyatomic ions.
+041,041.mp3,00:10:09.26,00:10:25.21,15.95,"అందరూ పడిపోయే ఒక trap. N O three, one minus లో three అంటే, మూడు oxygen atoms ఉన్నాయని అర్థం. అది charge కాదు. దాని charge one minus, కాబట్టి nitrate valency one. ఎప్పుడూ charge నే చూడాలి, గుర్తుపెట్టుకో.","One trap that everyone has fallen for. NO3, 1 minus 3 means that there are 3 oxygen atoms. That is not a charge. It is charge 1 minus, therefore, nitrate valency 1. You should always see the charge itself. Remember that."
+042,042.mp3,00:10:25.74,00:10:45.61,19.87,"పేరు చివర ఐడ్ అని వచ్చే ions. ఒకే non-metal atom తో వచ్చిన ion పేరు, చివర్లో ఐడ్ అని ముగుస్తుంది. Chlorine, chloride గా మారుతుంది. Oxygen, oxide గా మారుతుంది. Oxygen ఉన్న groups పేర్లు చాలాసార్లు ఏట్ అని ముగుస్తాయి, nitrate, sulphate లాగా.","The name of the plant is Iod. The Iod is a non-metal atom. Chlorine, chloride, oxygen, oxide. The group of oxygen is called 8. It is like nitrate and sulphate."
+043,043.mp3,00:10:46.18,00:11:02.39,16.21,"Formula ని ఎలా తయారు చెయ్యాలి? ఏ compound కి అయినా, మొత్తం మీద charge ఉండదు. కాబట్టి positive ions, negative ions రెండూ balance అవ్వాలి. ప్రతి ion ఎన్ని కావాలో, criss-cross method తో మనం తెలుసుకోవచ్చు.","How to prepare the formula? The compound has a charge of positive ions, negative ions, and two balances. We can know that each ion is a crisscross method."
+044,044.mp3,00:11:02.93,00:11:19.48,16.54,"Step one, ions ని రాయడం. ముందు cation ని రాయి, తర్వాత anion ని రాయి. వాటి valency కూడా రాయి. Aluminium oxide ని చూద్దాం. A L, three plus కి valency three. O, two minus కి valency two.","Step one, let's look at aluminum oxide."
+045,045.mp3,00:11:19.98,00:11:38.42,18.44,"Step two, cross చెయ్యడం. ప్రతి valency ని అవతలి ion వైపు తీసుకెళ్ళి, దాని కింద రాయాలి. Aluminium దగ్గర ఉన్న three, oxygen కిందకి వెళ్తుంది. Oxygen దగ్గర ఉన్న two, aluminium కిందకి వెళ్తుంది. అప్పుడు మనకి A L two O three వస్తుంది.","Step 2, cross the arm, take the valence of the valence, remove the iron from the body, and put it under the arm. The aluminum is at the bottom of the body, and the oxygen is at the bottom of the body. The oxygen is at the bottom of the body, and"
+046,046.mp3,00:11:39.01,00:11:57.24,18.23,"Step three, brackets. O H, లేదా S O four లాంటి group రెండు లేదా మూడు సార్లు వస్తే, దాన్ని brackets లో పెట్టాలి. ఉదాహరణకి, C A, bracket లో O H, two. Group ఒక్కసారి మాత్రమే వస్తే, brackets అవసరం లేదు.","Step 3, Brackets OH or SO4, a group of 2 or 3 times, should be placed in brackets. For example, if CA, in brackets OH2, a group of 1 time, there is no need for brackets."
+047,047.mp3,00:11:57.75,00:12:15.40,17.66,"Step four, cut down చెయ్యడం, అంటే సూక్ష్మీకరించడం. రెండు సంఖ్యలు ఒకటే అయితే, వాటిని cut down చెయ్యాలి. Calcium oxide కి ముందు C A two O two వస్తుంది. Cut down చేశాక, అది C A O అవుతుంది. Number one ని మనం ఎప్పుడూ రాయము.",Step 4. Cutdown.
+048,048.mp3,00:12:15.99,00:12:28.90,12.92,"ఇక ఆడదాం! ప్రతి valency number ని అవతలి వైపుకి drag చెయ్యి. అవసరమైతే brackets పెట్టు, లేదా cut down చెయ్యి. అంతా అయిపోయాక, ఫార్ములా సిద్ధం అనే button ని tap చెయ్యి.","Now let's play. Drag the Valency number to the top left corner. If necessary, place the brackets or cut down. Tap the Formula Siddham button to close all the brackets."
+049,049.mp3,00:12:29.41,00:12:46.71,17.30,"Law of conservation of mass, అంటే ద్రవ్యరాశి నిత్యత్వ నియమం. Chemical reaction లో mass కొత్తగా పుట్టదు, ఉన్నది నాశనం అవ్వదు అని Antoine Lavoisier నిరూపించారు. Products మొత్తం mass, reactants మొత్తం mass కి సమానంగా ఉంటుంది.","Law of conservation of mass means Dravidraasi Nithyatvaniyamam. Chemical reaction law mass Kothaga Puttadhu, Unnadi Nashanam Avadhu, and Antoin Lawos here, Nirupi Charu. Products, Motham mass,"
+050,050.mp3,00:12:47.25,00:13:07.02,19.77,"Law of constant proportions, అంటే స్థిర అనుపాత నియమం. ఒక compound లో elements ఎప్పుడూ ఒకే mass ratio లో ఉంటాయని Joseph Proust నిరూపించారు. నీళ్ళలో hydrogen, oxygen ఎప్పుడూ one is to eight mass ratio లోనే ఉంటాయి. ఆ నీళ్ళు ఎక్కడి నుంచి వచ్చినా సరే.",Law of constant proportions means the law of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of the state of
+051,051.mp3,00:13:07.58,00:13:29.05,21.47,"Dalton atomic theory. John Dalton ఏం చెప్పారంటే, ప్రతి పదార్థం atoms అనే చిన్న చిన్న particles తో తయారైంది. Reaction లో atoms ని కొత్తగా పుట్టించలేం, నాశనం చెయ్యలేం. ఒకే element లోని atoms అన్నీ ఒకేలా ఉంటాయి. Atoms చిన్న whole number ratio లో కలిసి compounds ని తయారు చేస్తాయి.","Dalton Atomic Theory. John Dalton said that every ingredient was made with small particles called atoms. In reaction, atoms cannot be reborn or destroyed. All the atoms in one element are the same. The atoms form small whole number ratios and make compounds."
+052,052.mp3,00:13:29.59,00:13:53.07,23.48,"Atomicity, అంటే పరమాణుకత. ఒక element molecule లో ఎన్ని atoms ఉన్నాయో, అదే దాని atomicity. Argon లో ఒకే ఒక్క atom ఉంటుంది, కాబట్టి అది monoatomic. Chlorine, C L two, diatomic. Ozone, O three, triatomic. Phosphorus, P four, tetra-atomic.","Atomicity means a parallel story. It is the same atomicity that has many atoms in an element molecule. It has one atom in the argon. Therefore, it is monoatomic. Chlorine Cl2 diatomic. Ozone O3 thiatomic. Ozone O3 tri"
+053,053.mp3,00:13:53.66,00:14:16.24,22.58,"Molecular mass, అంటే అణు ద్రవ్యరాశి. ఒక molecule లో ఉన్న అన్ని atoms mass ని కలిపితే, molecular mass వస్తుంది. నీళ్ళు, అంటే H two O. One plus one plus sixteen, మొత్తం eighteen U. Carbon dioxide, అంటే C O two. Twelve plus sixteen plus sixteen, మొత్తం forty-four U.","Molecular mass means anodromyurase. If we combine all the atoms in a molecule, molecular mass will come. Water means H2O. 1 plus 1 plus 16 plus 18u. Carbon dioxide means CO2. 12 plus 16 plus 16 plus 44u."
+054,054.mp3,00:14:16.78,00:14:31.41,14.63,"ఇక ఆడదాం! ప్రశ్నలకి జవాబులు చెప్పు. కొన్నింటికి number keypad ఉంటుంది. అక్కడ number ని type చేసి, సరిచూడు అనే button ని నొక్కు. ప్రతి ప్రశ్నతో పాటు atomic masses కూడా కనిపిస్తాయి.",Now let's play. Answer the questions. There is a number keypad at home. Type the number there and press the button to see the answer. Every question will also show atomic masses.
+055,055.mp3,00:14:31.98,00:14:34.14,2.16,Awesome! అదిరిపోయింది!,Awesome! Adheri Pohindi
+056,056.mp3,00:14:34.70,00:14:36.59,1.88,Brilliant! భలే చెప్పావు!,Brilliant!
+057,057.mp3,00:14:37.10,00:14:38.99,1.89,Super! చాలా బాగుంది!,Super! Very good!
+058,058.mp3,00:14:39.50,00:14:41.30,1.79,Excellent! శభాష్!,Excellent. Shabash.
+059,059.mp3,00:14:41.90,00:14:43.85,1.95,అంతే! సరిగ్గా పట్టేశావు!,"That's it, you have properly slept."
+060,060.mp3,00:14:44.42,00:14:46.34,1.92,Fantastic! అదరగొట్టావు!,Fantastic! Adara Gottayo!
+061,061.mp3,00:14:46.85,00:14:49.17,2.32,Great job! చాలా బాగా చేశావు!,Great job! Chala Baga Chesao!
+062,062.mp3,00:14:49.74,00:14:52.11,2.37,"Wow, correct! కరెక్ట్‌గా చెప్పావు!",Wow! Correct! Correct!
+063,063.mp3,00:14:52.62,00:14:55.22,2.60,Perfect! ఒక్క తప్పు కూడా లేదు!,Perfect! No mistakes at all!
+064,064.mp3,00:14:55.73,00:14:57.86,2.13,Superb! నీకు తిరుగే లేదు!,Superb! You don't have to answer.
+065,065.mp3,00:14:58.39,00:14:59.32,0.92,ప్రశ్న నంబర్,Question number.
+066,066.mp3,00:14:59.89,00:15:00.87,0.98,Option A.,Option A.
+067,067.mp3,00:15:01.42,00:15:02.34,0.92,Option B.,Option B
+068,068.mp3,00:15:02.86,00:15:03.83,0.97,Option C.,Option C
+069,069.mp3,00:15:04.38,00:15:05.10,0.72,Option D.,Option D.
+070,070.mp3,00:15:05.66,00:15:08.73,3.07,ఇప్పుడు ప్రతి జవాబుని ఒక్కొక్కటిగా చూద్దాం.,Now let's see each answer one by one.
+071,071.mp3,00:15:09.26,00:15:10.02,0.75,ఇది correct.,This is correct.
+072,072.mp3,00:15:10.53,00:15:11.62,1.09,ఇది correct కాదు.,This is not correct.
+073,073.mp3,00:15:12.14,00:15:15.66,3.52,"అయ్యో, అది కాదు. సరైన జవాబు ఏంటంటే,","Oh no, not that. What's the right answer?"
+074,074.mp3,00:15:16.22,00:15:18.57,2.35,దాన్ని tap చేసి నేర్చుకో.,Tap it and learn.
+075,075.mp3,00:15:19.09,00:15:22.90,3.81,"దాన్ని keypad మీద type చేసి, సరిచూడు button ని నొక్కు.",Type it on the keypad and press the OK button.
+076,076.mp3,00:15:23.42,00:15:28.16,4.74,"నీ జవాబుని keypad మీద type చేసి, సరిచూడు button ని నొక్కు.",Type your answer on the keypad and press the button.
+077,077.mp3,00:15:28.70,00:15:30.42,1.72,ఇప్పుడు నీకు తెలిసిపోయింది!,Now you know.
+078,078.mp3,00:15:30.95,00:15:31.46,0.50,Zero.,0
+079,079.mp3,00:15:31.99,00:15:32.31,0.32,One.,1.
+080,080.mp3,00:15:32.89,00:15:33.06,0.17,Two.,Do.
+081,081.mp3,00:15:33.59,00:15:33.94,0.35,Three.,Three.
+082,082.mp3,00:15:34.49,00:15:34.82,0.34,Four.,Four.
+083,083.mp3,00:15:35.38,00:15:35.83,0.46,Five.,Five
+084,084.mp3,00:15:36.38,00:15:36.95,0.57,Six.,6.
+085,085.mp3,00:15:37.50,00:15:38.01,0.50,Seven.,7.
+086,086.mp3,00:15:38.56,00:15:39.01,0.45,Eight.,8.
+087,087.mp3,00:15:39.58,00:15:39.96,0.38,Nine.,9
+088,088.mp3,00:15:40.55,00:15:40.89,0.35,Ten.,10.
+089,089.mp3,00:15:41.42,00:15:41.95,0.53,Eleven.,11.
+090,090.mp3,00:15:42.48,00:15:42.87,0.39,Twelve.,12
+091,091.mp3,00:15:43.43,00:15:44.07,0.63,Thirteen.,13.
+092,092.mp3,00:15:44.66,00:15:45.17,0.51,Fourteen.,14.
+093,093.mp3,00:15:45.77,00:15:46.34,0.57,Fifteen.,15.
+094,094.mp3,00:15:46.87,00:15:47.48,0.61,Sixteen.,16.
+095,095.mp3,00:15:47.99,00:15:48.75,0.76,Seventeen.,17.
+096,096.mp3,00:15:49.26,00:15:49.91,0.65,Eighteen.,18.
+097,097.mp3,00:15:50.47,00:15:51.25,0.79,Nineteen.,19
+098,098.mp3,00:15:51.83,00:15:52.35,0.51,Twenty.,20
+099,099.mp3,00:15:52.95,00:15:53.62,0.67,Twenty-one.,21
+100,100.mp3,00:15:54.16,00:15:54.78,0.62,Twenty-two.,22
+101,101.mp3,00:15:55.35,00:15:56.11,0.75,Twenty-three.,23
+102,102.mp3,00:15:56.71,00:15:57.51,0.80,Twenty-four.,24
+103,103.mp3,00:15:58.08,00:15:58.84,0.76,Twenty-five.,25
+104,104.mp3,00:15:59.43,00:16:00.36,0.92,Twenty-six.,26
+105,105.mp3,00:16:00.95,00:16:01.72,0.76,Twenty-seven.,27
+106,106.mp3,00:16:02.32,00:16:03.07,0.75,Twenty-eight.,28
+107,107.mp3,00:16:03.60,00:16:04.42,0.82,Twenty-nine.,29
+108,108.mp3,00:16:04.96,00:16:05.54,0.59,Thirty.,30
+109,109.mp3,00:16:06.08,00:16:06.83,0.75,Thirty-one.,31
+110,110.mp3,00:16:07.34,00:16:09.17,1.84,Eleven point three grams.,11.3 grams
+111,111.mp3,00:16:09.77,00:16:11.09,1.31,Forty-four grams.,44 grams
+112,112.mp3,00:16:11.66,00:16:13.30,1.63,Twenty-four grams.,24 grams.
+113,113.mp3,00:16:13.82,00:16:14.76,0.94,Eighteen U.,18U
+114,114.mp3,00:16:15.37,00:16:16.76,1.40,Forty-four U.,44 U
+115,115.mp3,00:16:17.35,00:16:18.70,1.36,Seventeen U.,17 U
+116,116.mp3,00:16:19.26,00:16:20.68,1.42,Ninety-eight U.,98 U
+117,117.mp3,00:16:21.20,00:16:23.64,2.45,Fifty-eight point five U.,58.5 U
+118,118.mp3,00:16:24.23,00:16:25.04,0.82,Hydrogen.,Hydrogen
+119,119.mp3,00:16:25.61,00:16:26.18,0.58,Helium.,HALIUM
+120,120.mp3,00:16:26.70,00:16:27.54,0.84,Lithium.,Lithium
+121,121.mp3,00:16:28.07,00:16:28.66,0.59,Carbon.,Carbon
+122,122.mp3,00:16:29.16,00:16:29.95,0.78,Nitrogen.,Nitrogen
+123,123.mp3,00:16:30.46,00:16:31.14,0.68,Oxygen.,oxygen
+124,124.mp3,00:16:31.68,00:16:32.32,0.64,Fluorine.,Fluorine
+125,125.mp3,00:16:32.86,00:16:33.52,0.66,Sodium.,Sodium?
+126,126.mp3,00:16:34.07,00:16:34.75,0.68,Silicon.,silicon
+127,127.mp3,00:16:35.28,00:16:36.09,0.81,Phosphorus.,Phosphorus
+128,128.mp3,00:16:36.62,00:16:37.14,0.52,Sulphur.,Sulphur
+129,129.mp3,00:16:37.67,00:16:38.22,0.55,Chlorine.,chlorine
+130,130.mp3,00:16:38.79,00:16:39.58,0.78,Potassium.,Potassium
+131,131.mp3,00:16:40.14,00:16:40.80,0.66,Calcium.,calcium
+132,132.mp3,00:16:41.34,00:16:42.17,0.83,Scandium.,Scandium
+133,133.mp3,00:16:42.72,00:16:43.53,0.81,Titanium.,Titanium
+134,134.mp3,00:16:44.05,00:16:44.82,0.77,Vanadium.,Vanadium
+135,135.mp3,00:16:45.35,00:16:46.03,0.68,Chromium.,Chromium
+136,136.mp3,00:16:46.53,00:16:48.34,1.81,"Iron, అంటే ఇనుము.","Iron, that is, enum."
+137,137.mp3,00:16:48.87,00:16:49.50,0.63,Cobalt.,Kobal
+138,138.mp3,00:16:50.07,00:16:51.93,1.86,"Copper, అంటే రాగి.",Copper means ragi.
+139,139.mp3,00:16:52.46,00:16:54.31,1.85,"Silver, అంటే వెండి.",Silver and they Wendy
+140,140.mp3,00:16:54.86,00:16:56.97,2.12,"Gold, అంటే బంగారం.",Gold Ante Bangaram
+141,141.mp3,00:16:57.50,00:16:59.85,2.35,"Mercury, అంటే పాదరసం.","Mercury, Ante-Patharasam"
+142,142.mp3,00:17:00.38,00:17:02.54,2.17,"Lead, అంటే సీసం.","lead, ante, sesam."
+143,143.mp3,00:17:03.11,00:17:04.61,1.50,"Tin, అంటే తగరం.","Pin, Ante, Tagaram."
+144,144.mp3,00:17:05.11,00:17:05.73,0.62,Tungsten.,Bungsten
+145,145.mp3,00:17:06.32,00:17:08.48,2.16,"Capital H, small E.",capital H small e
+146,146.mp3,00:17:09.03,00:17:12.09,3.06,"Capital H, capital E.","capital H, capital E"
+147,147.mp3,00:17:12.62,00:17:14.94,2.33,"Small H, small E.","small h, small e"
+148,148.mp3,00:17:15.50,00:17:16.60,1.10,Capital H.,capital H
+149,149.mp3,00:17:17.19,00:17:18.24,1.05,Capital B.,Capital B
+150,150.mp3,00:17:18.78,00:17:19.59,0.81,Small B.,Small B
+151,151.mp3,00:17:20.16,00:17:22.13,1.97,"Capital B, small O.",capital B small o
+152,152.mp3,00:17:22.70,00:17:24.68,1.98,"Capital B, small R.",capital B small r
+153,153.mp3,00:17:25.27,00:17:26.29,1.02,Capital N.,Capital N
+154,154.mp3,00:17:26.86,00:17:27.74,0.88,Small N.,small n
+155,155.mp3,00:17:28.30,00:17:30.63,2.34,"Capital N, small I.",capital N small i
+156,156.mp3,00:17:31.20,00:17:33.64,2.44,"Capital N, small E.",capital N small e
+157,157.mp3,00:17:34.23,00:17:35.39,1.16,Capital F.,capital F.
+158,158.mp3,00:17:35.89,00:17:36.75,0.86,Small F.,small f
+159,159.mp3,00:17:36.95,00:17:39.06,2.11,"Capital F, small L.",capital F small l
+160,160.mp3,00:17:39.59,00:17:42.07,2.48,"Capital F, small E.",capital F small e
+161,161.mp3,00:17:42.62,00:17:44.87,2.24,"Capital N, small A.",capital N small a
+162,162.mp3,00:17:45.43,00:17:47.58,2.14,"Capital N, capital A.",N A
+163,163.mp3,00:17:48.15,00:17:50.17,2.02,"Small N, capital A.",small n capital A
+164,164.mp3,00:17:50.70,00:17:53.18,2.48,"Capital S, small O.",capital S small o
+165,165.mp3,00:17:53.76,00:17:55.84,2.08,"Capital M, small G.",capital M small g
+166,166.mp3,00:17:56.38,00:17:58.57,2.18,"Capital M, capital G.","capital M, capital G."
+167,167.mp3,00:17:59.12,00:18:01.47,2.35,"Capital M, small N.",capital M small n
+168,168.mp3,00:18:01.97,00:18:04.31,2.33,"Small M, capital G.",small m capital G.
+169,169.mp3,00:18:04.87,00:18:07.35,2.48,"Capital C, small L.",capital C small l
+170,170.mp3,00:18:07.91,00:18:10.45,2.54,"Capital C, capital L.","Capital C, Capital L"
+171,171.mp3,00:18:10.93,00:18:13.05,2.12,"Small C, small L.",small c small l
+172,172.mp3,00:18:13.58,00:18:14.63,1.06,Capital C.,Capital C
+173,173.mp3,00:18:15.18,00:18:16.32,1.13,Capital K.,Capital K
+174,174.mp3,00:18:16.86,00:18:17.74,0.88,Small K.,small k
+175,175.mp3,00:18:18.31,00:18:19.23,0.92,Capital P.,capital P.
+176,176.mp3,00:18:19.83,00:18:22.07,2.24,"Capital P, small O.",capital P small o
+177,177.mp3,00:18:22.63,00:18:24.26,1.63,"Capital C, small A.",capital C small a
+178,178.mp3,00:18:24.79,00:18:27.11,2.32,"Capital C, capital A.","Capital C, capital A"
+179,179.mp3,00:18:27.66,00:18:29.90,2.24,"Small C, capital A.",small c capital A
+180,180.mp3,00:18:30.47,00:18:32.73,2.26,"Capital T, small I.",capital T small i
+181,181.mp3,00:18:33.27,00:18:35.38,2.11,"Capital T, capital I.","capital T, capital I."
+182,182.mp3,00:18:35.89,00:18:37.92,2.03,"Small T, small I.",small t small i
+183,183.mp3,00:18:38.47,00:18:39.52,1.05,Capital T.,Capital T
+184,184.mp3,00:18:40.07,00:18:42.61,2.54,"Capital M, capital N.","capital M, capital N."
+185,185.mp3,00:18:43.20,00:18:45.53,2.32,"Capital M, small A.",capital M small a
+186,186.mp3,00:18:46.08,00:18:48.35,2.27,"Capital C, small O.",capital C small o
+187,187.mp3,00:18:48.87,00:18:51.61,2.74,"Capital C, capital O.","capital C, capital O"
+188,188.mp3,00:18:52.13,00:18:54.38,2.25,"Small C, small O.",small c small o
+189,189.mp3,00:18:54.94,00:18:57.24,2.30,"Capital C, small B.",capital C small b
+190,190.mp3,00:18:57.76,00:18:59.98,2.22,"Capital Z, small N.",capital Z small n
+191,191.mp3,00:19:00.55,00:19:02.90,2.36,"Capital Z, capital N.","capital Z, capital N"
+192,192.mp3,00:19:03.41,00:19:05.55,2.13,"Small Z, small N.",small z small n
+193,193.mp3,00:19:06.07,00:19:07.26,1.19,Capital Z.,capital Z
+194,194.mp3,00:19:07.83,00:19:09.22,1.40,Ammonium ion.,Ammonium iron
+195,195.mp3,00:19:09.74,00:19:10.40,0.66,Ammonia.,Ammonia
+196,196.mp3,00:19:10.93,00:19:12.24,1.31,Nitrate ion.,Nitrate ion
+197,197.mp3,00:19:12.78,00:19:14.02,1.24,Nitride ion.,Nitride iron
+198,198.mp3,00:19:14.55,00:19:16.84,2.29,"C A, two plus.",C A 2 plus.
+199,199.mp3,00:19:17.42,00:19:18.55,1.12,C A plus.,C A plus
+200,200.mp3,00:19:19.12,00:19:21.57,2.45,"C A, two minus.",C A 2 minus.
+201,201.mp3,00:19:22.14,00:19:23.55,1.41,"C, two plus.",C2 plus.
+202,202.mp3,00:19:24.07,00:19:25.36,1.29,Chloride ion.,chloride ion
+203,203.mp3,00:19:25.91,00:19:27.12,1.21,Chlorate ion.,Chlorate iron
+204,204.mp3,00:19:27.66,00:19:28.95,1.29,Chloro ion.,Chloroion
+205,205.mp3,00:19:29.49,00:19:31.07,1.58,O H minus.,OH-
+206,206.mp3,00:19:31.66,00:19:33.41,1.75,O H plus.,OH plus.
+207,207.mp3,00:19:33.98,00:19:34.74,0.76,H plus.,H plus
+208,208.mp3,00:19:35.26,00:19:37.59,2.33,"O, two minus.",O2 minus.
+209,209.mp3,00:19:38.14,00:19:39.53,1.38,Carbonate ion.,Carbonate ion.
+210,210.mp3,00:19:40.07,00:19:41.38,1.31,Carbon dioxide.,Carbon dioxide.
+211,211.mp3,00:19:41.92,00:19:43.18,1.26,Carbide ion.,Carbide ion.
+212,212.mp3,00:19:43.74,00:19:45.85,2.11,Hydrogen carbonate ion.,Hydrogen carbonate ion.
+213,213.mp3,00:19:46.38,00:19:48.74,2.37,"N O three, one minus.",NO3 1 minus
+214,214.mp3,00:19:49.26,00:19:51.27,2.01,"N O two, one minus.",in O2 1 minus.
+215,215.mp3,00:19:51.82,00:19:54.85,3.03,"N O three, two minus.",NO32 minus
+216,216.mp3,00:19:55.41,00:19:56.99,1.58,"N, three minus.",N3 minus
+217,217.mp3,00:19:57.60,00:19:59.36,1.76,"Cation, కాటయాను.","KTN, Katayanu"
+218,218.mp3,00:19:59.92,00:20:01.63,1.71,"Anion, ఆనయాను.","Ani an, anayano."
+219,219.mp3,00:20:02.21,00:20:04.07,1.86,"Z N, two plus.",Zn 2 plus.
+220,220.mp3,00:20:04.61,00:20:06.12,1.51,Z N plus.,z n plus
+221,221.mp3,00:20:06.69,00:20:08.66,1.97,"Z N, three plus.",Zn3 plus.
+222,222.mp3,00:20:09.16,00:20:11.38,2.21,"Z N, two minus.",Zn2-
+223,223.mp3,00:20:11.90,00:20:13.07,1.16,Oxide ion.,Oxide ion
+224,224.mp3,00:20:13.58,00:20:14.22,0.64,Ozone.,ozone
+225,225.mp3,00:20:14.79,00:20:16.47,1.68,Hydroxide ion.,Hydroxide ion
+226,226.mp3,00:20:17.02,00:20:19.44,2.43,"S O four, two minus.",SO4 2 minus
+227,227.mp3,00:20:20.06,00:20:22.45,2.40,"S O three, two minus.",SO3 2 minus
+228,228.mp3,00:20:23.02,00:20:24.81,1.79,"S, two minus.",S 2 minus.
+229,229.mp3,00:20:25.35,00:20:27.44,2.09,"S O four, one minus.",SO4 1 minus
+230,230.mp3,00:20:28.03,00:20:29.38,1.35,Phosphate ion.,phosphate ion
+231,231.mp3,00:20:29.96,00:20:31.46,1.50,Phosphide ion.,POSFIDE ION
+232,232.mp3,00:20:31.99,00:20:33.42,1.43,Phosphite ion.,Phosphoid iron.
+233,233.mp3,00:20:33.98,00:20:36.29,2.31,"N H four, one plus.",NH4 1 plus
+234,234.mp3,00:20:36.87,00:20:38.13,1.27,N A plus.,n a plus
+235,235.mp3,00:20:38.70,00:20:40.74,2.04,C L minus.,Cl minus
+236,236.mp3,00:20:41.34,00:20:43.30,1.96,"M G, two plus.",Mg2 plus
+237,237.mp3,00:20:43.82,00:20:44.65,0.84,N H three.,NH3
+238,238.mp3,00:20:45.18,00:20:47.31,2.12,"N H four, one minus.",in H4 1 minus.
+239,239.mp3,00:20:47.82,00:20:50.11,2.29,"C O three, two minus.",CO3 2 minus.
+240,240.mp3,00:20:50.70,00:20:52.85,2.15,"A L, three plus.",a l 3 plus.
+241,241.mp3,00:20:53.42,00:20:55.21,1.79,Antoine Lavoisier.,Antoine Lavoisier
+242,242.mp3,00:20:55.73,00:20:57.02,1.29,Joseph Proust.,Joseph Proust
+243,243.mp3,00:20:57.57,00:20:58.66,1.10,John Dalton.,John Dalton
+244,244.mp3,00:20:59.18,00:21:00.13,0.95,Berzelius.,Berzelis
+245,245.mp3,00:21:00.69,00:21:03.61,2.91,One hundred fifty-two point three six grams.,152.36 grams.
+246,246.mp3,00:21:04.14,00:21:08.42,4.28,One hundred fifty-two point three six grams కంటే ఎక్కువ.,152.36 grams can't a qua
+247,247.mp3,00:21:08.93,00:21:12.74,3.81,One hundred fifty-two point three six grams కంటే తక్కువ.,152.36 grams Kandey Takua
+248,248.mp3,00:21:13.25,00:21:14.36,1.11,Zero grams.,0 grams
+249,249.mp3,00:21:14.94,00:21:15.75,0.81,Avogadro.,Avogadro
+250,250.mp3,00:21:16.30,00:21:17.77,1.47,One is to eight.,1 is 2 8
+251,251.mp3,00:21:18.31,00:21:19.62,1.31,Two is to one.,"2 is 2, 1."
+252,252.mp3,00:21:20.13,00:21:21.86,1.73,One is to sixteen.,1 is to 16.
+253,253.mp3,00:21:22.37,00:21:23.52,1.15,Eight is to one.,8 is to 1.
+254,254.mp3,00:21:24.07,00:21:25.10,1.03,"True, నిజం.","Ruh, Nizam."
+255,255.mp3,00:21:25.70,00:21:27.06,1.36,"False, తప్పు.",False. Tapu.
+256,256.mp3,00:21:27.58,00:21:30.24,2.66,"Monoatomic, ఏకపరమాణుక.","Mono atomic, a capparamanuka."
+257,257.mp3,00:21:30.78,00:21:33.11,2.33,"Diatomic, ద్విపరమాణుక.",Diatomic Dviparam Anuka
+258,258.mp3,00:21:33.67,00:21:35.93,2.26,"Triatomic, త్రిపరమాణుక.",Triatomic Triparamanuka
+259,259.mp3,00:21:36.47,00:21:38.90,2.43,"Tetra-atomic, చతుఃపరమాణుక.",Petra Atomic Chethuparam Anuka
+260,260.mp3,00:21:39.41,00:21:42.16,2.75,Atomic number one ఉన్న element ఏది?,Atomic number 1 element is
+261,261.mp3,00:21:42.72,00:21:44.52,1.80,Helium కి symbol ఏమిటి?,Helium key symbol emity.
+262,262.mp3,00:21:44.70,00:21:50.26,5.56,"Capital L, small I, ఈ symbol ఉన్న element కి atomic number ఎంత?",Capital L small i is the atomic number of this symbol.
+263,263.mp3,00:21:50.78,00:21:53.28,2.50,Beryllium కి atomic number ఎంత?,"Barry Liam's atomic number, NTA"
+264,264.mp3,00:21:53.81,00:21:55.78,1.97,Boron కి symbol ఏమిటి?,Boron's Symbol Emity
+265,265.mp3,00:21:56.31,00:22:01.30,4.99,"Capital C, ఈ symbol ఉన్న element కి atomic number ఎంత?",Capital C is the atomic number for this symbol element.
+266,266.mp3,00:22:01.81,00:22:03.90,2.10,Nitrogen కి symbol ఏమిటి?,Nitrogen's Symbol Emity
+267,267.mp3,00:22:04.45,00:22:07.45,3.00,Atomic number eight ఉన్న element ఏది?,Atomic number A2 element is
+268,268.mp3,00:22:08.00,00:22:09.68,1.68,Fluorine కి symbol ఏమిటి?,Florenti Symbol Emity
+269,269.mp3,00:22:10.23,00:22:16.38,6.15,"Capital N, small E, ఈ symbol ఉన్న element కి atomic number ఎంత?",Capital N small e is the atomic number of this symbol.
+270,270.mp3,00:22:16.94,00:22:18.72,1.78,Sodium కి symbol ఏమిటి?,Sodium's Symbol Emity
+271,271.mp3,00:22:19.25,00:22:21.46,2.21,Magnesium కి symbol ఏమిటి?,Magnesium's Symbol Amity
+272,272.mp3,00:22:21.98,00:22:24.33,2.35,Aluminium కి atomic number ఎంత?,Aluminium key atomic number and
+273,273.mp3,00:22:24.88,00:22:29.39,4.51,"Capital S, small I, ఇది ఏ element కి symbol?",capital S small i is the A element key symbol
+274,274.mp3,00:22:29.93,00:22:32.65,2.72,Phosphorus కి atomic number ఎంత?,What is the atomic number of phosphorus?
+275,275.mp3,00:22:33.17,00:22:36.11,2.93,Atomic number sixteen ఉన్న element ఏది?,Atomic number 16 element is
+276,276.mp3,00:22:36.63,00:22:38.62,1.99,Chlorine కి symbol ఏమిటి?,Chlorine key symbol emity
+277,277.mp3,00:22:39.21,00:22:44.81,5.59,"Capital A, small R, ఈ symbol ఉన్న element కి atomic number ఎంత?","Capital A, small r, e symbol unna element ki atomic number entha."
+278,278.mp3,00:22:45.35,00:22:47.34,1.99,Potassium కి symbol ఏమిటి?,Potassium Key Symbol Emity
+279,279.mp3,00:22:47.90,00:22:50.00,2.10,Calcium కి symbol ఏమిటి?,Calcium key symbol emity
+280,280.mp3,00:22:50.54,00:22:53.63,3.09,Atomic number twenty-one ఉన్న element ఏది?,Atomic number 21 element is
+281,281.mp3,00:22:54.22,00:22:56.18,1.96,Titanium కి symbol ఏమిటి?,Titanium's Symbol Limit
+282,282.mp3,00:22:56.71,00:22:59.89,3.18,"Capital V, ఇది ఏ element కి symbol?",Capital V is the symbol of any element.
+283,283.mp3,00:23:00.46,00:23:02.59,2.13,Chromium కి atomic number ఎంత?,Chromium key atomic number N
+284,284.mp3,00:23:03.09,00:23:05.31,2.22,Manganese కి symbol ఏమిటి?,"Manganese's symbol, enmity."
+285,285.mp3,00:23:05.83,00:23:10.52,4.69,"Capital F, small E, ఇది ఏ element కి symbol?",Capital F small E is the element symbol
+286,286.mp3,00:23:11.11,00:23:12.82,1.71,Cobalt కి symbol ఏమిటి?,Cobalt's symbol emity
+287,287.mp3,00:23:13.35,00:23:19.04,5.69,"Capital N, small I, ఈ symbol ఉన్న element కి atomic number ఎంత?",Capital N small i is the atomic number of this symbol element.
+288,288.mp3,00:23:19.59,00:23:23.55,3.96,"Capital C, small U, ఇది ఏ element కి symbol?",capital C small u is the symbol of any element.
+289,289.mp3,00:23:24.06,00:23:25.76,1.70,Zinc కి symbol ఏమిటి?,Zincky Symbol Emity
+290,290.mp3,00:23:26.31,00:23:33.76,7.45,"Hydrogen symbol, capital H. ఇది మొట్టమొదటి element, అన్నిటికంటే తేలికైనది కూడా ఇదే.","Hydrogen Symbol, Capital H, this is the first element."
+291,291.mp3,00:23:34.32,00:23:44.38,10.06,"Helium symbol, capital H, small E. మొదటి అక్షరం capital, రెండో అక్షరం small. H ఒక్కటే ఉంటే అది Hydrogen అవుతుంది.","Helium symbol capital H small e, Modati Aksharam capital, Rendo Aksharam small, H1tey untey adhi hydrogen autthundi."
+292,292.mp3,00:23:44.94,00:23:50.67,5.73,"Lithium atomic number three. దానిలో మూడు protons, మూడు electrons ఉంటాయి.",Lithium atomic number 3.
+293,293.mp3,00:23:51.26,00:23:56.55,5.29,"Beryllium అనేది నాలుగో element, కాబట్టి దాని atomic number four.","Beryllium anethinolgoe element, Khabad T, Dani atomic number 4."
+294,294.mp3,00:23:57.09,00:24:06.63,9.55,"Boron symbol, capital B. ఒకే అక్షరం ఉన్న symbol ఎప్పుడూ capital లోనే ఉంటుంది. B R అంటే Bromine, అది వేరే element.","Boron symbol, capital B, a symbol that has a single letter always remains in the capital. Br means bromine, that is another element."
+295,295.mp3,00:24:07.20,00:24:16.31,9.11,"Carbon అనేది ఆరో element, కాబట్టి దాని atomic number six. Twelve అనేది దాని atomic mass, atomic number కాదు.","Carbon is the R-O element, therefore atomic number 6. 12 is atomic mass, not atomic number."
+296,296.mp3,00:24:16.85,00:24:23.93,7.09,"Nitrogen symbol, capital N. N I అంటే Nickel, N E అంటే Neon.","Nitrogen symbol capital N, N i ante nickel, N e ante neon."
+297,297.mp3,00:24:24.45,00:24:29.12,4.66,Oxygen అనేది ఎనిమిదో element. దాని symbol capital O.,"Oxygen and any other element, the symbol capital O."
+298,298.mp3,00:24:29.69,00:24:35.01,5.32,"Fluorine symbol, capital F. F E అంటే Iron, అంటే ఇనుము.","Florine symbol capital F, F e, e-iron, anti-inumu."
+299,299.mp3,00:24:35.58,00:24:40.21,4.63,"Neon అనేది పదో element, కాబట్టి దాని atomic number ten.","Neon is the 10th element, hence atomic number 10."
+300,300.mp3,00:24:40.78,00:24:51.30,10.52,"Sodium symbol, capital N, small A. ఇది Natrium అనే Latin పేరు నుంచి వచ్చింది. మొదటి అక్షరం capital, రెండో అక్షరం small.","Sodium symbol capital N small a, this is the name of the Latin called as Nettrium. The first axiom is capital, the second axiom is small."
+301,301.mp3,00:24:51.41,00:24:58.62,7.21,"Magnesium symbol, capital M, small G. M N అంటే Manganese, అది వేరే element.",Magnesium symbol capital M small g mn and a manganese are the very element.
+302,302.mp3,00:24:59.17,00:25:07.63,8.46,"Aluminium అనేది పదమూడో element, కాబట్టి దాని atomic number thirteen. Twenty-seven అనేది దాని atomic mass.","Aluminium Anethi 13th Element, Kabati Dhani Atomic Number 13, 27 Anethi Dhani Atomic Mass."
+303,303.mp3,00:25:08.22,00:25:16.49,8.27,"S I అంటే Silicon. Silver symbol A G, Sulphur symbol S, Sodium symbol N A.",Si-ante silicon silver symbol AG sulfur symbol S sodium symbol NA
+304,304.mp3,00:25:17.05,00:25:25.84,8.79,"Phosphorus అనేది పదిహేనో element, కాబట్టి దాని atomic number fifteen. Thirty-one అనేది దాని atomic mass.","Posphorus, Padiheno, element, Kabati, Dani Atomic, number 15. 31, Dani Atomic, mass."
+305,305.mp3,00:25:26.39,00:25:31.33,4.93,Sulphur అనేది పదహారో element. దాని symbol capital S.,"Sulfur, anethi, padaharo element, dhani symbol capital S."
+306,306.mp3,00:25:31.90,00:25:39.28,7.37,"Chlorine symbol, capital C, small L. C ఒక్కటే ఉంటే అది Carbon అవుతుంది.",chlorine symbol capital C small l C only one is carbon
+307,307.mp3,00:25:39.82,00:25:45.60,5.78,"Argon అనేది పద్దెనిమిదో element, కాబట్టి దాని atomic number eighteen.","Argon is the 10th element, as it is atomic number 18."
+308,308.mp3,00:25:46.14,00:25:53.78,7.63,"Potassium symbol, capital K. ఇది Kalium అనే Latin పేరు నుంచి వచ్చింది. P అంటే Phosphorus.",Potassium symbol capital K. This is from the name of the column and a Latin. P means Phosphorus.
+309,309.mp3,00:25:54.32,00:25:58.83,4.51,"Calcium symbol ఇలా రాయాలి, capital C, small A.",Calcium symbol Ilarayali capital C small a
+310,310.mp3,00:25:59.35,00:26:07.22,7.88,Scandium అనేది ఇరవై ఒకటో element. ఇరవయ్యో element అయిన Calcium తర్వాత వెంటనే ఇదే వస్తుంది.,"Scandium is 21 elements. After 20 elements, calcium comes immediately."
+311,311.mp3,00:26:07.85,00:26:12.57,4.72,"Titanium symbol ఇలా రాయాలి, capital T, small I.",Titanium symbol Ilarayali capital T small i
+312,312.mp3,00:26:13.10,00:26:20.23,7.13,"V అంటే Vanadium, అది ఇరవై మూడో element. Tungsten symbol W.","We, meaning Vanadium, is the 23rd element."
+313,313.mp3,00:26:20.79,00:26:26.90,6.11,"Chromium అనేది ఇరవై నాలుగో element, కాబట్టి దాని atomic number twenty-four.","Chromium anethi 24 go element, Kabatti, Dani atomic number 24."
+314,314.mp3,00:26:27.41,00:26:32.96,5.55,"Manganese symbol, capital M, small N. M G అంటే Magnesium.",Manganese symbol capital M small n mg and a magnesium.
+315,315.mp3,00:26:33.49,00:26:41.85,8.35,"F E అంటే Iron, అంటే ఇనుము. ఇది Ferrum అనే Latin పేరు నుంచి వచ్చింది. Fluorine symbol F.","F E, that is iron, means this. This is from the Latin name Ferrum."
+316,316.mp3,00:26:42.39,00:26:53.51,11.12,"Capital C, small O అంటే Cobalt. C, O రెండూ capital అయితే అది Carbon monoxide, అంటే Carbon, Oxygen కలిసిన compound!","C O, two capital I, is the carbon monoxide, and take carbon oxygen cobalt."
+317,317.mp3,00:26:54.06,00:27:00.20,6.15,"Nickel అనేది ఇరవై ఎనిమిదో element, కాబట్టి దాని atomic number twenty-eight.","Nikkela is the 28th element, because it is atomic number 28."
+318,318.mp3,00:27:00.78,00:27:07.42,6.65,"C U అంటే Copper, అంటే రాగి. ఇది Cuprum అనే Latin పేరు నుంచి వచ్చింది.","C.U. means copper, means ragi. This came from the Latin name C.U.Pram."
+319,319.mp3,00:27:07.97,00:27:13.47,5.50,"Zinc symbol, capital Z, small N. ఇది ముప్పయ్యో element.",Zinc symbol capital Z small n is the 30 element
+320,320.mp3,00:27:14.06,00:27:21.77,7.71,"మొదటి అక్షరం మాత్రమే capital లో ఉండాలి, రెండో అక్షరం ఎప్పుడూ small లోనే ఉండాలి. సరైన symbol,",The first symbol should be in the capital and the second symbol should be in the small. A simple symbol.
+321,321.mp3,00:27:22.31,00:27:27.20,4.89,"Symbol ఎప్పుడూ capital అక్షరంతోనే మొదలవ్వాలి. సరైన symbol,",Symbols should always start with capital letters. Right Symbols?
+322,322.mp3,00:27:27.75,00:27:32.88,5.13,"ఒకే అక్షరం ఉన్న symbol ని ఎప్పుడూ capital లోనే రాయాలి. సరైన symbol,",The symbol of a single object must always be in the capital. The correct symbol.
+323,323.mp3,00:27:33.42,00:27:40.67,7.25,"Capital, small అక్షరాలు తారుమారు అయ్యాయి. మొదటిది capital, రెండోది small ఉండాలి. సరైన symbol,",Capital. Small Aksharaa are six. The first is capital. The second is small. The correct symbol.
+324,324.mp3,00:27:41.27,00:27:45.06,3.79,"ఈ symbol ఏ element కీ లేదు. సరైన symbol,",This symbol is not an element key.
+325,325.mp3,00:27:45.58,00:27:49.72,4.15,Helium కి atomic number two. మనం అడిగింది అది కాదు.,Helium key atomic number two. Manam Adigindi Adi Kaaadu.
+326,326.mp3,00:27:50.30,00:27:54.48,4.18,Lithium కి atomic number three. మనం అడిగింది అది కాదు.,Lithium key atomic number 3.
+327,327.mp3,00:27:55.02,00:27:59.31,4.29,Oxygen కి atomic number eight. మనం అడిగింది అది కాదు.,Oxygen key Atomic number 8.
+328,328.mp3,00:27:59.51,00:28:03.73,4.22,Capital H అనేది Hydrogen symbol. అది వేరే element.,"Capital H is the hydrogen symbol, that is a different element."
+329,329.mp3,00:28:04.29,00:28:08.71,4.42,Beryllium కి atomic number four. మనం అడిగింది అది కాదు.,Beryllium key atomic number 4.
+330,330.mp3,00:28:09.25,00:28:13.47,4.22,Boron కి atomic number five. మనం అడిగింది అది కాదు.,Boron's atomic number 5 We did not do that.
+331,331.mp3,00:28:13.99,00:28:18.38,4.39,Carbon కి atomic number six. మనం అడిగింది అది కాదు.,"Carbon, atomic number 6."
+332,332.mp3,00:28:18.95,00:28:24.10,5.14,"Capital B, small R అనేది Bromine symbol. అది వేరే element.","Capital B, small r anethi bromine symbol, that is a different element."
+333,333.mp3,00:28:24.69,00:28:29.06,4.37,Nitrogen కి atomic number seven. మనం అడిగింది అది కాదు.,Nitrogen is not the atomic number 7 we asked.
+334,334.mp3,00:28:29.59,00:28:34.07,4.48,"Twelve అనేది Carbon కి atomic mass, atomic number కాదు.",12. Carbon's Atomic Mass. Atomic Number.
+335,335.mp3,00:28:34.62,00:28:39.48,4.86,"Capital N, small I అనేది Nickel symbol. అది వేరే element.","Capital N, small i, anedi Nikhil symbol, adhi vere element."
+336,336.mp3,00:28:39.98,00:28:45.07,5.09,"Capital N, small E అనేది Neon symbol. అది వేరే element.","Capital N, small e, aneti, neon symbol, adhi vera element."
+337,337.mp3,00:28:45.62,00:28:49.96,4.35,Fluorine కి atomic number nine. మనం అడిగింది అది కాదు.,Florentine is atomic number 9.
+338,338.mp3,00:28:50.46,00:28:56.58,6.11,"Capital F, small L అనేది Flerovium symbol. అది వేరే element.","capital F small l aneti, phlerovium symbol, adhi vere element."
+339,339.mp3,00:28:57.11,00:29:02.35,5.24,"Capital F, small E అనేది Iron symbol. అది వేరే element.","Capital F, small e, and the iron symbol, that is, a different element."
+340,340.mp3,00:29:02.85,00:29:07.18,4.34,Sodium కి atomic number eleven. మనం అడిగింది అది కాదు.,Sodium key atomic number 11.
+341,341.mp3,00:29:07.75,00:29:12.92,5.17,"Capital M, small N అనేది Manganese symbol. అది వేరే element.",Capital M small n and the manganese symbol are the different elements.
+342,342.mp3,00:29:13.50,00:29:17.65,4.15,Magnesium కి atomic number twelve. మనం అడిగింది అది కాదు.,Magnesium key atomic number 12. Manam Adigindi Adi Khaadu.
+343,343.mp3,00:29:18.22,00:29:23.11,4.88,Silicon కి atomic number fourteen. మనం అడిగింది అది కాదు.,"Silicon's atomic number 14. We did it, not that."
+344,344.mp3,00:29:23.67,00:29:28.77,5.10,"Twenty-seven అనేది Aluminium కి atomic mass, atomic number కాదు.",27 is the atomic mass of aluminium. Not atomic number.
+345,345.mp3,00:29:29.34,00:29:34.40,5.06,"Silver కి symbol ఇది కాదు. దాని symbol, capital A, small G.","Silver is not the symbol, but the symbol A small g."
+346,346.mp3,00:29:34.94,00:29:39.79,4.85,"Sulphur కి symbol ఇది కాదు. దాని symbol, capital S.",Sulfur key symbol is not Sulfur key symbol S
+347,347.mp3,00:29:40.29,00:29:46.22,5.93,"Sodium కి symbol ఇది కాదు. దాని symbol, capital N, small A.",Sodium is not a symbol. It is a symbol capital N small a.
+348,348.mp3,00:29:46.79,00:29:50.99,4.21,Sulphur కి atomic number sixteen. మనం అడిగింది అది కాదు.,"Sulfur is atomic number 16. We asked, but it is not."
+349,349.mp3,00:29:51.59,00:29:56.71,5.12,"Thirty-one అనేది Phosphorus కి atomic mass, atomic number కాదు.",31. The phosphorus key atomic mass atomic number
+350,350.mp3,00:29:57.29,00:30:01.97,4.68,Phosphorus కి atomic number fifteen. మనం అడిగింది అది కాదు.,Phosphorus key atomic number 15.
+351,351.mp3,00:30:02.55,00:30:07.41,4.86,Chlorine కి atomic number seventeen. మనం అడిగింది అది కాదు.,Chlorine key atomic number 17 Manam Adigindi Adi Khaadu.
+352,352.mp3,00:30:07.99,00:30:12.12,4.12,Capital C అనేది Carbon symbol. అది వేరే element.,Capital C is the carbon symbol. That is another element.
+353,353.mp3,00:30:12.71,00:30:17.12,4.40,Potassium కి atomic number nineteen. మనం అడిగింది అది కాదు.,Potassium- Atomic- No. 19.
+354,354.mp3,00:30:17.66,00:30:22.59,4.92,Calcium కి atomic number twenty. మనం అడిగింది అది కాదు.,Calcium key atomic number 20.
+355,355.mp3,00:30:23.12,00:30:27.72,4.60,Capital P అనేది Phosphorus symbol. అది వేరే element.,"Capital P is the phosphorus symbol, that is another element."
+356,356.mp3,00:30:28.32,00:30:33.48,5.17,"Capital P, small O అనేది Polonium symbol. అది వేరే element.","Capital P small o is a polonium symbol, that is a different element."
+357,357.mp3,00:30:34.06,00:30:38.82,4.76,Titanium కి atomic number twenty-two. మనం అడిగింది అది కాదు.,Titanium atomic number 22.
+358,358.mp3,00:30:39.35,00:30:44.18,4.84,"Tungsten కి symbol ఇది కాదు. దాని symbol, capital W.",Tungsten is not a symbol. It is a symbol of capital W.
+359,359.mp3,00:30:44.70,00:30:50.18,5.48,"Titanium కి symbol ఇది కాదు. దాని symbol, capital T, small I.","Titanium is not the symbol of this. It is the symbol of capital T, small i."
+360,360.mp3,00:30:50.70,00:30:56.04,5.34,"Chromium కి symbol ఇది కాదు. దాని symbol, capital C, small R.",Chromium's symbol is not this. Danish symbol capital C small r
+361,361.mp3,00:30:56.54,00:31:00.79,4.25,Vanadium కి atomic number twenty-three. మనం అడిగింది అది కాదు.,Vanadium key atomic number 23.
+362,362.mp3,00:31:00.94,00:31:05.86,4.92,Manganese కి atomic number twenty-five. మనం అడిగింది అది కాదు.,"Manganese key, atomic number 25, we did not ask."
+363,363.mp3,00:31:06.37,00:31:11.38,5.02,Iron కి atomic number twenty-six. మనం అడిగింది అది కాదు.,Ion key atomic number 26.
+364,364.mp3,00:31:11.90,00:31:17.78,5.87,"Capital M, small G అనేది Magnesium symbol. అది వేరే element.","Capital M, small g, anedi magnesium symbol, adhi vera element."
+365,365.mp3,00:31:18.34,00:31:22.66,4.33,"Fluorine కి symbol ఇది కాదు. దాని symbol, capital F.","Florine's symbol is not this, but its symbol is F."
+366,366.mp3,00:31:23.17,00:31:28.35,5.17,"Lead కి symbol ఇది కాదు. దాని symbol, capital P, small B.","Lady's symbol is not this, but her symbol is capital P small b."
+367,367.mp3,00:31:28.88,00:31:33.96,5.09,"Copper కి symbol ఇది కాదు. దాని symbol, capital C, small U.","Copper is not the symbol. It is the symbol capital C, small U."
+368,368.mp3,00:31:34.55,00:31:39.62,5.07,Cobalt కి atomic number twenty-seven. మనం అడిగింది అది కాదు.,Cobalt's atomic number 27. We did not ask for it.
+369,369.mp3,00:31:40.16,00:31:44.43,4.27,Copper కి atomic number twenty-nine. మనం అడిగింది అది కాదు.,Copper key Atomic number 29.
+370,370.mp3,00:31:45.02,00:31:49.07,4.05,Zinc కి atomic number thirty. మనం అడిగింది అది కాదు.,Zinqui Atomic Number 30
+371,371.mp3,00:31:49.59,00:31:55.47,5.88,"Calcium కి symbol ఇది కాదు. దాని symbol, capital C, small A.","Calcium key symbol is not this, but this symbol capital C small a."
+372,372.mp3,00:31:55.99,00:32:01.70,5.71,"Cobalt కి symbol ఇది కాదు. దాని symbol, capital C, small O.",Cobalt key symbol is not this. It is symbol capital C small o.
+373,373.mp3,00:32:02.21,00:32:05.14,2.93,N A plus కి valency ఎంత?,N A plus key valency nth
+374,374.mp3,00:32:05.65,00:32:09.61,3.95,"N H four, one plus ని ఏమని పిలుస్తారు?","NH4, what will you call 1 plus?"
+375,375.mp3,00:32:10.14,00:32:13.18,3.04,Calcium ion కి formula ఏమిటి?,calcium ion key formula MIT
+376,376.mp3,00:32:13.73,00:32:17.78,4.05,"S O four, two minus కి valency ఎంత?",So42 minus key valency nth
+377,377.mp3,00:32:18.31,00:32:21.74,3.43,C L minus ని ఏమని పిలుస్తారు?,What will you call CL-?
+378,378.mp3,00:32:22.31,00:32:25.43,3.12,Hydroxide ion కి formula ఏమిటి?,Hydroxide ion key formula MIT
+379,379.mp3,00:32:25.98,00:32:29.30,3.32,"A L, three plus కి valency ఎంత?",AL 3 plus key valency nth
+380,380.mp3,00:32:29.83,00:32:33.31,3.48,"C O three, two minus ని ఏమని పిలుస్తారు?",What will you call CO3 2 minus?
+381,381.mp3,00:32:33.81,00:32:36.65,2.85,Nitrate ion కి formula ఏమిటి?,Nitrate ion key formula emity
+382,382.mp3,00:32:37.19,00:32:41.65,4.46,"M G, two plus ని cation అంటారా, లేక anion అంటారా?",MG 2 Plus is known as Cation or Indian.
+383,383.mp3,00:32:42.23,00:32:46.54,4.31,"P O four, three minus కి valency ఎంత?",Po4 3 minus key valency nth
+384,384.mp3,00:32:47.09,00:32:49.59,2.50,Zinc ion కి formula ఏమిటి?,"Zinc, iron key formula MIT"
+385,385.mp3,00:32:50.13,00:32:53.29,3.15,"O, two minus ని ఏమని పిలుస్తారు?",O2 minus ni e mani pili ussarao?
+386,386.mp3,00:32:53.83,00:32:56.39,2.57,Sulphate ion కి formula ఏమిటి?,Sulfate ion key formula emity
+387,387.mp3,00:32:56.95,00:32:59.39,2.44,K plus కి valency ఎంత?,K plus key valency nth
+388,388.mp3,00:32:59.91,00:33:03.64,3.73,"P O four, three minus ని ఏమని పిలుస్తారు?",What will you call P043-?
+389,389.mp3,00:33:04.21,00:33:06.81,2.60,వీటిలో polyatomic ion ఏది?,Waitilopolyatomic iron AD
+390,390.mp3,00:33:07.34,00:33:10.29,2.95,Ammonium ion కి formula ఏమిటి?,Ammonium ion key formula emity.
+391,391.mp3,00:33:10.86,00:33:17.11,6.25,"N O three, one minus కి valency ఎంత? జాగ్రత్త, మూడు oxygens ఉన్నాయి!",NO3 1-K valency n-ta jagratta moodo oxygen sunnai.
+392,392.mp3,00:33:17.65,00:33:20.83,3.17,వీటిలో valency two ఉన్న ion ఏది?,What is the father of Valency II?
+393,393.mp3,00:33:21.43,00:33:27.33,5.89,Charge one plus అంటే valency one. Sodium ఒక electron ని ఇచ్చేస్తుంది.,Charge 1 plus means valency 1. Sodium gives an electron.
+394,394.mp3,00:33:27.89,00:33:37.56,9.66,"N H four, one plus అనేది ammonium ion. Ammonia అంటే N H three, దానికి charge ఉండదు, అది neutral molecule.","NH4, 1 plus anethy, ammonium ion. Ammonia means NH3. It has a charge, it is a neutral molecule."
+395,395.mp3,00:33:38.07,00:33:45.21,7.14,"Calcium రెండు electrons ని ఇచ్చేస్తుంది, కాబట్టి దాని ion C A, two plus.","Calcium 2 electrons need to be given, thus, Danian Ca2+."
+396,396.mp3,00:33:45.73,00:33:55.08,9.35,"మొత్తం group కి charge two minus, కాబట్టి valency two. అక్కడ ఉన్న four, oxygen atoms ఎన్ని ఉన్నాయో మాత్రమే చెబుతుంది.","The total group will be charged 2 minus, therefore, valency 2 will be charged 4 oxygen atoms."
+397,397.mp3,00:33:55.66,00:34:00.79,5.12,"Chlorine atom ఒక electron ని తీసుకుని, chloride ion గా మారుతుంది.",Chlorine atom takes an electron and turns into chloride ion.
+398,398.mp3,00:34:01.35,00:34:08.59,7.24,"Hydroxide ion అంటే O H minus. ఇది రెండు atoms ఉన్న group, దీని valency one.",Hydroxide ion means OH-. This is the group of two atoms. The new valency 1.
+399,399.mp3,00:34:09.11,00:34:12.13,3.03,Charge three plus అంటే valency three.,"Charge 3 plus, that is Valency 3."
+400,400.mp3,00:34:12.70,00:34:21.64,8.93,"C O three, two minus అనేది carbonate ion. Hydrogen carbonate అంటే H C O three, one minus.","CO3 2 minus anethic carbonate ion. Hydrogen carbonate, that is, HCO3 1 minus."
+401,401.mp3,00:34:22.22,00:34:30.97,8.75,"Nitrate ion అంటే N O three, one minus, దాని valency one. N O two, one minus అంటే nitrite.","Nitrate ion means NO3 1 minus, then valency 1, NO2 1 minus means nitrite."
+402,402.mp3,00:34:31.51,00:34:37.33,5.82,Positive ion ని cation అంటారు. Negative ion ని anion అంటారు.,Positive Ayanna Katayan. Negative Ayanna Anayan.
+403,403.mp3,00:34:37.93,00:34:42.84,4.91,"Phosphate కి charge three minus, కాబట్టి దాని valency three.",Post-fate key charge 3 minus Kabaddi Danie Valenci 3.
+404,404.mp3,00:34:43.41,00:34:48.75,5.34,"Zinc ion అంటే Z N, two plus, దాని valency two.",zinc ionante Zn 2 plus than valency 2.
+405,405.mp3,00:34:49.26,00:34:54.56,5.30,"Oxygen atom రెండు electrons ని తీసుకుని, oxide ion గా మారుతుంది.",Oxygen atom rendu electrons ni tisku ni oxide ion ga marutundi.
+406,406.mp3,00:34:55.09,00:35:04.59,9.49,"Sulphate అంటే S O four, two minus. S O three, two minus అంటే sulphite, S, two minus అంటే sulphide.",Sulfate-ante SO4 2-SO3 2-ante Sulfide S2-ante Sulfide
+407,407.mp3,00:35:05.11,00:35:07.68,2.57,Charge one plus అంటే valency one.,Charge 1 plus means Valency 1.
+408,408.mp3,00:35:08.23,00:35:12.64,4.41,"P O four, three minus అనేది phosphate ion.",PO4 3-anethyphosphate ion.
+409,409.mp3,00:35:13.18,00:35:23.30,10.13,"N H four, one plus లో ఒక nitrogen, నాలుగు hydrogens కలిసి ఒక group గా ఉంటాయి. ఆ group మొత్తానికి ఒకే charge ఉంటుంది.","NH4, 1 plus low, 1 nitrogen, 4 hydrogens, 1 group will be formed. That group will have a single charge."
+410,410.mp3,00:35:23.82,00:35:30.62,6.80,"Ammonium ion అంటే N H four, one plus. N H three అంటే ammonia gas.","Ammonium ion means NH4, 1 plus NH3 means ammonia gas."
+411,411.mp3,00:35:31.17,00:35:40.11,8.94,"మూడు oxygens ని కాదు, charge ని చూడాలి. N O three, one minus కి charge one minus, కాబట్టి valency one.",3.
+412,412.mp3,00:35:40.63,00:35:47.01,6.38,"Carbonate, C O three, two minus కి charge two minus, కాబట్టి దాని valency two.",Carbonate CO3 2-K charge 2-Cobartty Danivalency 2.
+413,413.mp3,00:35:47.57,00:35:52.99,5.41,"Valency two అవ్వాలంటే charge two plus ఉండాలి, M G, two plus లాగా.",Valency 2 Avval means Charge 2 plus should be there. MG 2 plus Laga.
+414,414.mp3,00:35:53.50,00:35:59.39,5.89,"Valency three అవ్వాలంటే charge three plus ఉండాలి, A L, three plus లాగా.","Valency 3 avval means Charge 3 plus should be there, AL 3 plus laga."
+415,415.mp3,00:35:59.97,00:36:11.22,11.24,"Valency zero అనేది, ions గా మారని atoms కి మాత్రమే ఉంటుంది, noble gases లాగా. N A plus కి charge ఉంది, కాబట్టి దాని valency zero కాదు.","Valency zero means that the atoms are only changing to ions. As a noble gases, the N a plus has a charge, so it is not valency zero."
+416,416.mp3,00:36:11.74,00:36:17.21,5.47,Ammonia అంటే N H three. అది charge లేని neutral gas.,Ammonia means NH3. That is charge-lain neutral gas.
+417,417.mp3,00:36:17.73,00:36:25.39,7.66,"Nitrate అంటే N O three, one minus. అది nitrogen, oxygen తో తయారైంది.","Nitrate means NO3 1 minus, that is nitrogen, oxygen is prepared."
+418,418.mp3,00:36:25.89,00:36:32.88,6.98,"Nitride అంటే N, three minus. అది మూడు electrons ని తీసుకున్న ఒకే nitrogen atom.",Nitride means N3- that is the same nitrogen atom that takes 3 electrons.
+419,419.mp3,00:36:33.42,00:36:41.03,7.61,"Calcium ఒక electron ని కాదు, రెండు electrons ని పోగొట్టుకుంటుంది. కాబట్టి దాని charge two plus.","Calcium, not one electron, but two electrons will go away. So, it charges 2 plus."
+420,420.mp3,00:36:41.57,00:36:50.24,8.66,Minus sign అంటే electrons ని తీసుకున్నట్టు. Calcium లాంటి metals electrons ని పోగొట్టుకుని positive గా మారతాయి.,Minus sign means that the electrons are taken. Calcium like metals are positively transformed by changing the electrons.
+421,421.mp3,00:36:50.79,00:36:56.18,5.39,"C అంటే carbon. Calcium symbol, capital C, small A.",C. Ante-carbon. Calcium Symbol. Capital C. Small A.
+422,422.mp3,00:36:56.70,00:37:01.05,4.35,"Charge two minus ఉంది, కాబట్టి valency two, one కాదు.","Charge 2 minus undi, Kabaddi Valencipe 2, 1 kaadu."
+423,423.mp3,00:37:01.59,00:37:06.57,4.98,"Sulphate లో three ఎక్కడా లేదు. Charge ని చూడు, అది two minus.",Sulfate is nowhere in the three. Look at the charge. That is two minus.
+424,424.mp3,00:37:07.13,00:37:12.47,5.34,"Four అనేది oxygen atoms ఎన్ని ఉన్నాయో చెబుతుంది, valency కాదు.","Or, it says that oxygen atoms are not valency."
+425,425.mp3,00:37:13.03,00:37:21.01,7.99,"Chlorine అంటే అసలు element, C L two gas. దాని ion పేరు చివర్లో ఐడ్ అని వస్తుంది.","Chlorine means element, Cl2 gas. It is called IED in the past."
+426,426.mp3,00:37:21.59,00:37:28.41,6.83,"Chlorate అంటే C L O three, one minus. దానిలో oxygen కూడా ఉంటుంది.","Chlorate means ClO3, 1 minus. It also contains oxygen."
+427,427.mp3,00:37:28.55,00:37:35.74,7.20,Chloro ion అనేది అసలు లేదు. ఒకే non-metal atom ఉన్న ion పేరు ఐడ్ తో ముగుస్తుంది.,Chloro-Ayan is not at all. It has a non-metal atom called Ayan.
+428,428.mp3,00:37:36.30,00:37:40.18,3.88,"Hydroxide కి negative charge ఉంటుంది, positive కాదు.",Hydroxide has negative charge. It is not positive.
+429,429.mp3,00:37:40.70,00:37:46.41,5.70,H plus అంటే hydrogen ion. Hydroxide లో oxygen కూడా ఉంటుంది.,H plus means hydrogen ion. Oxygen in hydroxide also exists.
+430,430.mp3,00:37:46.93,00:37:56.64,9.70,"O, two minus అంటే oxide ion. Hydroxide లో oxygen, hydrogen రెండూ కలిసి ఉంటాయి, O H minus.","O2 minus, that is, oxide ion. Hydroxide has two oxygens and hydrogen. O H minus."
+431,431.mp3,00:37:57.18,00:38:04.63,7.45,"A L, three plus కి charge three plus, కాబట్టి దాని valency three, one కాదు.",AL 3 plus key charge 3 plus Kabati Danny Valancy 3 1 Kalu
+432,432.mp3,00:38:05.18,00:38:12.07,6.89,"A L, three plus కి charge three plus, కాబట్టి దాని valency three, two కాదు.",AL 3 plus key charge 3 plus cup at t Danie Valency 3 2 Kalu
+433,433.mp3,00:38:12.64,00:38:18.11,5.48,Aluminium ఎప్పుడూ four plus ion గా మారదు. దాని charge three plus.,Aluminium is always 4 plus iron. It is charged 3 plus.
+434,434.mp3,00:38:18.71,00:38:24.15,5.44,"Carbon dioxide అంటే C O two. అది neutral gas, ion కాదు.","Carbon dioxide means CO2, that is neutral gas, not iron."
+435,435.mp3,00:38:24.72,00:38:29.26,4.55,"Carbide ion లో carbon మాత్రమే ఉంటుంది, oxygen ఉండదు.","Carbide iron contains only carbon, and it does not contain oxygen."
+436,436.mp3,00:38:29.82,00:38:38.58,8.76,"Hydrogen carbonate అంటే H C O three, one minus. దానిలో hydrogen ఉంటుంది, దాని charge one minus.",Hydrogen carbonate means HCO3 1 minus.
+437,437.mp3,00:38:39.20,00:38:47.23,8.03,"N O two, one minus అంటే nitrite ion. దానిలో రెండు oxygen atoms మాత్రమే ఉంటాయి.","NO2, 1 minus, that is, nitrite ion."
+438,438.mp3,00:38:47.74,00:38:51.80,4.07,"Nitrate కి charge one minus, two minus కాదు.",Nitrate key charge 1-2-kadu
+439,439.mp3,00:38:52.38,00:38:57.36,4.98,"N, three minus అంటే nitride ion. దానిలో oxygen ఉండదు.","N3 minus means nitride ion, which contains oxygen."
+440,440.mp3,00:38:57.90,00:39:05.20,7.30,"Anion అంటే negative ion. M G, two plus కి plus sign ఉంది, కాబట్టి అది cation.",Aniyan means negative ion. MG2 plus key plus sign on the right side.
+441,441.mp3,00:39:05.76,00:39:11.91,6.14,"Phosphate కి charge three minus, కాబట్టి దాని valency three, one కాదు.",phosphate key charge 3 minus kabad t dani valency 3 1 kādu
+442,442.mp3,00:39:12.49,00:39:18.27,5.78,"Phosphate కి charge three minus, కాబట్టి దాని valency three, two కాదు.",Postfate key charge 3 minus Kabati Danivalency 3 2 Kaadu.
+443,443.mp3,00:39:18.78,00:39:25.70,6.92,"Zinc రెండు electrons ని పోగొట్టుకుంటుంది, కాబట్టి దాని charge two plus, one plus కాదు.","Zinc, two electrons, will be able to go, as it is not charge 2 plus 1 plus."
+444,444.mp3,00:39:26.20,00:39:30.97,4.76,Zinc ఎప్పుడూ three plus ion గా మారదు. దాని valency two.,"Zinc always becomes 3 plus iron, that is Valency 2."
+445,445.mp3,00:39:31.49,00:39:38.65,7.16,"Zinc ఒక metal. Metals electrons ని పోగొట్టుకుని positive గా మారతాయి, కాబట్టి sign plus ఉండాలి.","Zinc, a metal, metals electrons need to be positive and positive, thus there should be a sign."
+446,446.mp3,00:39:39.18,00:39:44.11,4.93,"Oxygen అంటే అసలు element, O two gas. అది ion కాదు.","Oxygen is not an element or gas, it is not iron."
+447,447.mp3,00:39:44.70,00:39:51.26,6.57,"Ozone అంటే O three. అది మూడు oxygen atoms ఉన్న molecule, దానికి charge ఉండదు.",Ozone means O3. It is a molecule with three oxygen atoms. It has no charge.
+448,448.mp3,00:39:51.83,00:39:59.61,7.78,"Hydroxide అంటే O H minus. దానిలో hydrogen కూడా ఉంటుంది, దాని charge one minus.",Hydroxide means OH-. It also contains hydrogen. It charges 1 minus.
+449,449.mp3,00:40:00.13,00:40:06.75,6.62,"S O three, two minus అంటే sulphite ion. దానిలో మూడు oxygen atoms ఉంటాయి.","S O3 2 minus, means sulphide ion."
+450,450.mp3,00:40:07.34,00:40:12.78,5.44,"S, two minus అంటే sulphide ion. దానిలో oxygen ఉండదు.",S2 minus means sulphide ion.
+451,451.mp3,00:40:13.34,00:40:17.27,3.93,"Sulphate కి charge two minus, one minus కాదు.",Sulfate key charge 2-1-Kadu
+452,452.mp3,00:40:17.82,00:40:24.08,6.26,Valency two అవ్వాలంటే charge two plus ఉండాలి. K plus కి one plus మాత్రమే ఉంది.,"If you want to get Valency 2, you need Charge 2 plus. There is only one plus for K plus."
+453,453.mp3,00:40:24.61,00:40:30.97,6.35,Valency three అవ్వాలంటే charge three plus ఉండాలి. K plus కి one plus మాత్రమే ఉంది.,"If you want to get a balance of 3, you need to have a charge of 3+. There is only one plus for K+."
+454,454.mp3,00:40:31.51,00:40:36.22,4.72,"K plus కి charge ఉంది, కాబట్టి దాని valency zero కాదు.","K plus has a charge, therefore its valency is not zero."
+455,455.mp3,00:40:36.84,00:40:44.07,7.23,"Phosphide అంటే P, three minus. దానిలో phosphorus మాత్రమే ఉంటుంది, oxygen ఉండదు.",Cosfide means P3-. It contains only phosphorus. It does not contain oxygen.
+456,456.mp3,00:40:44.64,00:40:48.16,3.51,"Phosphorus అంటే అసలు element, ion కాదు.","Pasphorus means not an element, not an ion."
+457,457.mp3,00:40:48.72,00:40:54.26,5.55,"Phosphite లో, phosphate కంటే ఒక oxygen atom తక్కువ ఉంటుంది.","In phosphite, a single oxygen atom will be less than a phosphate."
+458,458.mp3,00:40:54.78,00:41:01.30,6.52,"N A plus లో ఒకే ఒక్క atom ఉంది, అది sodium. కాబట్టి ఇది simple ion.","Any plus, each atom has its own sodium, which is a simple ion."
+459,459.mp3,00:41:01.82,00:41:09.20,7.38,"C L minus లో ఒకే ఒక్క atom ఉంది, అది chlorine. కాబట్టి ఇది simple ion.","Cl minus 1 atom is the chlorine, therefore this is a simple ion."
+460,460.mp3,00:41:09.74,00:41:16.22,6.49,"M G, two plus లో ఒకే ఒక్క atom ఉంది, అది magnesium. కాబట్టి ఇది simple ion.","MG 2 Plus has one single atom. It is magnesium, and this is a simple ion."
+461,461.mp3,00:41:16.77,00:41:22.12,5.35,N H three అంటే ammonia. అది charge లేని neutral molecule.,"NH3 means ammonia, that is, charged-lain neutral molecule."
+462,462.mp3,00:41:22.63,00:41:28.47,5.84,"Ammonium ion కి positive charge ఉంటుంది, N H four, one plus.","Ammonium ion can be positively charged. NH4, 1 plus."
+463,463.mp3,00:41:29.01,00:41:34.00,4.99,"N, three minus అంటే nitride ion, అది ammonium కాదు.","N3 minus means nitride ion, that is ammonium, not."
+464,464.mp3,00:41:34.55,00:41:38.32,3.77,"Charge one minus మాత్రమే ఉంది, కాబట్టి valency one.",Charge 1 minus is only the valency 1.
+465,465.mp3,00:41:38.87,00:41:44.14,5.27,Three అనేది oxygen atoms ఎన్ని ఉన్నాయో చెబుతుంది. అది valency కాదు.,3 is not the valence of oxygen atoms.
+466,466.mp3,00:41:44.70,00:41:51.41,6.72,"N O three, one minus లో four ఎక్కడా లేదు. Charge ని చూడు, అది one minus.","In O3, 1 minus lo 4 ekada leydu. Charj ni chudu, adhi 1 minus."
+467,467.mp3,00:41:51.98,00:41:57.19,5.21,"O H minus కి charge one minus, కాబట్టి దాని valency one.","OH-Key Charge 1-Kabaddi, the valency 1."
+468,468.mp3,00:41:57.72,00:42:03.78,6.06,"N O three, one minus కి charge one minus, కాబట్టి దాని valency one.","NO3 1-key Charge 1-Kabati, Danie Valency 1"
+469,469.mp3,00:42:04.30,00:42:10.07,5.77,"A L, three plus కి charge three plus, కాబట్టి దాని valency three.",AL3 plus key charge 3 plus Kabatidani Valency 3.
+470,470.mp3,00:42:10.61,00:42:13.74,3.13,Law of conservation of mass ని ఎవరు చెప్పారు?,"Law of conservation of mass,"
+471,471.mp3,00:42:14.34,00:42:23.55,9.20,"Five point three grams sodium carbonate, six grams ethanoic acid తో react అవుతుంది. అప్పుడు వచ్చే products మొత్తం mass ఎంత?",5.3 grams sodium carbonate 6 grams ethanoic acid to react out of the
+472,472.mp3,00:42:24.05,00:42:35.18,11.12,"మన Digital Lab లో, mix చెయ్యక ముందు closed flask బరువు one hundred fifty-two point three six grams. Mix చేశాక దాని బరువు ఎంత ఉంటుంది?","In our digital lab, before mixing, how much will the Flask Baru, which is close to the flask, mix?"
+473,473.mp3,00:42:35.76,00:42:43.74,7.98,"Twelve grams carbon, thirty-two grams oxygen లో పూర్తిగా మండింది. అప్పుడు వచ్చే carbon dioxide mass ఎంత?",12 grams of carbon 32 grams of oxygen completely dissolved.
+474,474.mp3,00:42:44.30,00:42:48.01,3.71,Law of constant proportions ని ఎవరు చెప్పారు?,"Law of constant proportions,"
+475,475.mp3,00:42:48.55,00:42:51.99,3.44,"నీళ్ళలో hydrogen, oxygen mass ratio ఎంత?",Neal-Alo-Hydrogen-Oxygen Mass Ratio Enta
+476,476.mp3,00:42:52.55,00:43:01.45,8.90,"Hydrogen, oxygen one is to eight mass ratio లో కలుస్తాయి. మూడు grams hydrogen కి ఎన్ని grams oxygen కావాలి?","Hydrogen, Oxygen 1 is to 8 mass ratio. 3 grams Hydrogen, in any grams Oxygen"
+477,477.mp3,00:43:01.99,00:43:08.20,6.22,"ఇది నిజమా, తప్పా? ప్రతి పదార్థం atoms అనే చాలా చిన్న particles తో తయారైంది.",This is true or false? Every ingredient and atoms are made with very small particles.
+478,478.mp3,00:43:08.79,00:43:16.53,7.74,"ఇది నిజమా, తప్పా? Chemical reaction లో atoms ని కొత్తగా పుట్టించవచ్చు, లేదా నాశనం చెయ్యవచ్చు.","Is this really the wrong? In the chemical reaction, can atoms be reborn or destroyed?"
+479,479.mp3,00:43:17.09,00:43:24.57,7.48,"ఇది నిజమా, తప్పా? ఒక element లోని atoms అన్నీ mass లో, chemical properties లో ఒకేలా ఉంటాయి.","This is true or false, all the elements and atoms in a mass are okay in chemical properties."
+480,480.mp3,00:43:25.11,00:43:32.02,6.91,"ఇది నిజమా, తప్పా? Atoms చిన్న whole number ratio లో కలిసి compounds ని తయారు చేస్తాయి.",This is true or false? Atoms will form compounds in small number ratio.
+481,481.mp3,00:43:32.55,00:43:36.90,4.36,"Argon, symbol A R. దీని atomicity ఎంత?","Argon symbol AR, Dini Atomicity, Entha"
+482,482.mp3,00:43:37.51,00:43:41.45,3.94,"Chlorine, C L two. దీని atomicity ఎంత?",Chlorine Cl2.
+483,483.mp3,00:43:41.99,00:43:45.57,3.58,"Ozone, O three. దీని atomicity ఎంత?","Ozone O3, Dini, Atomicity, ENTA"
+484,484.mp3,00:43:46.17,00:43:49.90,3.73,"Phosphorus, P four. దీని atomicity ఎంత?",POSPHORUS P4
+485,485.mp3,00:43:50.47,00:43:57.75,7.28,"H two O కి molecular mass ఎంత? Hydrogen mass one, oxygen mass sixteen.","H2O-key, molecular mass entha, hydrogen mass 1, oxygen mass 16."
+486,486.mp3,00:43:58.30,00:44:04.72,6.43,"C O two కి molecular mass ఎంత? Carbon mass twelve, oxygen mass sixteen.",CO2's molecular mass entha carbon mass 12 oxygen mass 16
+487,487.mp3,00:44:05.26,00:44:11.70,6.44,"N H three కి molecular mass ఎంత? Nitrogen mass fourteen, hydrogen mass one.","NH3 key molecular mass ENTA, nitrogen mass 14, hydrogen mass 1."
+488,488.mp3,00:44:12.22,00:44:20.78,8.56,"H two S O four కి molecular mass ఎంత? Hydrogen mass one, sulphur mass thirty-two, oxygen mass sixteen.","H2SO4-molecular mass entha hydrogen mass 1, sulphur mass 32, oxygen mass 16."
+489,489.mp3,00:44:21.34,00:44:28.61,7.27,"N A C L కి formula unit mass ఎంత? Sodium mass twenty-three, chlorine mass thirty-five point five.","NaCl is the formula unit mass. Sodium mass is 23, chlorine mass is 35.5."
+490,490.mp3,00:44:29.20,00:44:35.43,6.23,"Chemical reaction లో mass కొత్తగా పుట్టదు, నాశనం అవ్వదు అని Lavoisier నిరూపించారు.","In the chemical reaction, mass was created new and destroyed."
+491,491.mp3,00:44:36.01,00:44:41.82,5.81,"Five point three plus six, మొత్తం eleven point three grams. Mass ఏమీ మారలేదు.","5.3 plus 6, 11.3 grams."
+492,492.mp3,00:44:42.38,00:44:52.74,10.36,"Mass కొత్తగా పుట్టదు, నాశనం అవ్వదు. కాబట్టి closed flask బరువు మారదు, one hundred fifty-two point three six grams గానే ఉంటుంది.","The mass is new, the loss is not good, thus the closed flask bar does not change. It is only 152.36 grams."
+493,493.mp3,00:44:53.27,00:44:58.82,5.55,"Twelve plus thirty-two, మొత్తం forty-four grams carbon dioxide వస్తుంది.","12 plus 32, 44 grams carbon dioxide is added."
+494,494.mp3,00:44:59.36,00:45:06.66,7.30,"Proust చెప్పింది ఏంటంటే, ఒక compound లో elements ఎప్పుడూ ఒకే fixed mass ratio లో ఉంటాయి.",Proofs Chappan is a compound where elements are always fixed in mass ratio.
+495,495.mp3,00:45:07.19,00:45:16.14,8.95,"Two is to one అనేది atoms ratio. Mass పరంగా చూస్తే, two is to sixteen, అంటే one is to eight.","2 is to 1, the atoms ratio. Mass per runga chuste, 2 is to 16, andte 1 is to 8."
+496,496.mp3,00:45:16.70,00:45:22.76,6.07,మూడు ఎనిమిదులు ఇరవై నాలుగు. కాబట్టి twenty-four grams oxygen కావాలి.,3.24 gms oxygen
+497,497.mp3,00:45:23.34,00:45:27.14,3.80,ఇది Dalton atomic theory లో మొట్టమొదటి point.,This is Dalton Atomic Theory's full majority point.
+498,498.mp3,00:45:27.66,00:45:33.51,5.85,"Atoms కొత్తగా పుట్టవు, నాశనం అవ్వవు. అందుకే reaction లో mass మారదు.","Atoms are newly born, and the destruction is not happening. That is why the mass is not changing."
+499,499.mp3,00:45:34.07,00:45:37.97,3.91,ఇది Dalton atomic theory లో చెప్పిన ఒక point.,This is Dalton Atomic theory. or a point.
+500,500.mp3,00:45:38.55,00:45:43.78,5.24,"Argon లాంటి noble gases ఒక్కొక్క atom గా, విడివిడిగా ఉంటాయి.","Organ lanty noble gases, okoka atom ga vidi vidi ga untai."
+501,501.mp3,00:45:44.30,00:45:48.07,3.77,"C L two లో, ప్రతి molecule కి రెండు atoms ఉంటాయి.","In Cl2, each molecule has two atoms."
+502,502.mp3,00:45:48.62,00:45:52.80,4.17,ఒక ozone molecule లో మూడు oxygen atoms ఉంటాయి.,A ozone molecule contains 3 oxygen atoms.
+503,503.mp3,00:45:53.34,00:45:57.61,4.27,"P four లో, ప్రతి molecule కి నాలుగు atoms ఉంటాయి.",P4 contains 4 atoms for each molecule.
+504,504.mp3,00:45:58.14,00:46:03.95,5.80,"రెండు hydrogens కి two, ఒక oxygen కి sixteen. మొత్తం eighteen U.","Rendo Hydrogen's key to O-Oxygen's 16, Mutton 18U."
+505,505.mp3,00:46:04.47,00:46:10.72,6.25,"ఒక carbon కి twelve, రెండు oxygens కి thirty-two. మొత్తం forty-four U.","Oca carbon key 12, Rendo oxygens key 32, muttam 44 U."
+506,506.mp3,00:46:11.26,00:46:17.41,6.15,"ఒక nitrogen కి fourteen, మూడు hydrogens కి three. మొత్తం seventeen U.","1 Nitrogen key 14 moodu Hydrogens key 3,Mutton 17U"
+507,507.mp3,00:46:17.98,00:46:26.46,8.48,"రెండు hydrogens కి two, ఒక sulphur కి thirty-two, నాలుగు oxygens కి sixty-four. మొత్తం ninety-eight U.","Rindu Hydrogens, K2, Okasulphur K32, N4Oxygen K64, Muttam 98U"
+508,508.mp3,00:46:27.02,00:46:34.11,7.09,"Sodium కి twenty-three, chlorine కి thirty-five point five. మొత్తం fifty-eight point five U.","Sodium Key 23, Chlorine Key 35.5, Muthum 58.5 U."
+509,509.mp3,00:46:34.64,00:46:38.26,3.63,Proust చెప్పింది law of constant proportions.,"Proust chapindi, law of constant proportions."
+510,510.mp3,00:46:38.78,00:46:41.21,2.43,Dalton చెప్పింది atomic theory.,Dalton said atomic theory.
+511,511.mp3,00:46:41.34,00:46:46.38,5.04,"Elements ని అక్షరాలతో, symbols గా రాయాలని చెప్పింది Berzelius.",Elements were told to write symbols with letters.
+512,512.mp3,00:46:46.96,00:46:52.16,5.20,"Closed flask లోకి కొత్తగా ఏదీ వెళ్ళదు, కాబట్టి mass పెరగదు.",Closed flask loke kothaga yedi velladhu kabatti mass peragadhu.
+513,513.mp3,00:46:52.70,00:46:57.63,4.93,"Closed flask నుంచి ఏదీ బయటికి పోదు, కాబట్టి mass తగ్గదు.","Closed flask no more than the outside, thus the mass will not decrease."
+514,514.mp3,00:46:58.23,00:47:04.99,6.76,"పదార్థం ఎప్పుడూ మాయం అవ్వదు. Flask కి, దానిలో ఉన్న వాటికి ఇంకా mass ఉంటుంది.",Padartham is always a magic. It has more than a glass of flask and a pot of water.
+515,515.mp3,00:47:05.49,00:47:10.43,4.94,Lavoisier చెప్పింది law of conservation of mass.,"Love is here, Chappindi, law of conservation of mass."
+516,516.mp3,00:47:11.01,00:47:17.15,6.14,"Avogadro number, ఇంకా gases గురించి చెప్పిన law వల్ల Avogadro famous అయ్యారు.",Avogadro number. Avogadro is famous for the laws of gas.
+517,517.mp3,00:47:17.75,00:47:24.36,6.61,Two is to one అనేది H two O లో ఉన్న atoms ratio. అది mass ratio కాదు.,"2 is 2 1, and it is the H2O's Atoms ratio. That is not the mass ratio."
+518,518.mp3,00:47:24.94,00:47:35.82,10.88,"ఒక oxygen atom mass sixteen, కానీ నీళ్ళలో రెండు hydrogen atoms ఉంటాయి. కాబట్టి two is to sixteen, అంటే one is to eight.",1 oxygen atom mass 16.
+519,519.mp3,00:47:36.39,00:47:43.33,6.94,"ఇది తిరగబడింది. Oxygen బరువైనది, కాబట్టి hydrogen, oxygen ratio one is to eight.",This is the third step. Oxygen content is 1 to 8.
+520,520.mp3,00:47:43.91,00:47:51.84,7.93,"ప్రతి పదార్థం atoms అనే చిన్న particles తో తయారైందని Dalton చెప్పారు, కాబట్టి ఈ statement నిజం.","Prathipadardham, Daltan, said that atoms are made up of small particles."
+521,521.mp3,00:47:52.39,00:48:00.09,7.69,"Chemical reaction లో atoms ఎప్పుడూ కొత్తగా పుట్టవు, నాశనం అవ్వవు. కాబట్టి ఈ statement తప్పు.","Chemical reactions will always be new, and will never be destroyed. Therefore, this statement is wrong."
+522,522.mp3,00:48:00.62,00:48:09.88,9.26,"ఒకే element లోని atoms అన్నీ mass లో, properties లో ఒకేలా ఉంటాయని Dalton చెప్పారు, కాబట్టి ఈ statement నిజం.",The statement is true.
+523,523.mp3,00:48:10.38,00:48:16.82,6.45,"Atoms నిజంగానే చిన్న whole number ratio లో కలుస్తాయి, కాబట్టి ఈ statement నిజం.","Atoms, nizangaane chinna whole number ratio lo kalusthai. Kabatti, iss statement nizam."
+524,524.mp3,00:48:17.41,00:48:22.39,4.99,"Monoatomic అంటే, ప్రతి molecule లో ఒకే ఒక్క atom ఉండాలి.",Monoatomic means that there should be one atom in each molecule.
+525,525.mp3,00:48:22.93,00:48:27.53,4.61,"Diatomic అంటే, ప్రతి molecule లో రెండు atoms ఉండాలి.",Diatomic means there should be two atoms in each molecule.
+526,526.mp3,00:48:28.07,00:48:33.01,4.95,"Triatomic అంటే, ప్రతి molecule లో మూడు atoms ఉండాలి.",Triatomic means 3 atoms should be in each molecule.
+527,527.mp3,00:48:33.60,00:48:38.66,5.06,"Tetra-atomic అంటే, ప్రతి molecule లో నాలుగు atoms ఉండాలి.",Tetraatomic means 4 atoms in each molecule.
+528,528.mp3,00:48:39.20,00:48:42.51,3.32,కానీ argon లో ఒకే ఒక్క atom ఉంటుంది.,But there is one element in the organ.
+529,529.mp3,00:48:43.12,00:48:45.78,2.66,కానీ chlorine లో రెండు atoms ఉంటాయి.,But there are two atoms in chlorine.
+530,530.mp3,00:48:46.31,00:48:49.41,3.11,కానీ ozone లో మూడు atoms ఉంటాయి.,But there are 3 atoms in the ozone.
+531,531.mp3,00:48:50.00,00:48:53.11,3.11,కానీ phosphorus లో నాలుగు atoms ఉంటాయి.,But there are four atoms in phosphorus.
+532,532.mp3,00:48:53.64,00:49:04.61,10.96,"Board A. ప్రతి Latin పేరుని దాని element దగ్గరికి drag చెయ్యి. ఈ board లో ఉన్నవి, Gold, Silver, Iron, Sodium, Potassium.",Board A.
+533,533.mp3,00:49:05.09,00:49:15.27,10.18,"Board B. ప్రతి Latin పేరుని దాని element దగ్గరికి drag చెయ్యి. ఈ board లో ఉన్నవి, Copper, Mercury, Lead, Tin, Tungsten.",Board B.
+534,534.mp3,00:49:15.82,00:49:21.03,5.21,Aurum. ఇప్పుడు Aurum కి సరిపోయే element box ని tap చెయ్యి.,Now tap the element box that will go to the R.
+535,535.mp3,00:49:21.58,00:49:27.70,6.12,Argentum. ఇప్పుడు Argentum కి సరిపోయే element box ని tap చెయ్యి.,Now tap the element box that has been set to Argentum.
+536,536.mp3,00:49:28.24,00:49:33.09,4.86,Ferrum. ఇప్పుడు Ferrum కి సరిపోయే element box ని tap చెయ్యి.,Now tap the element box that has been set to Ferrum.
+537,537.mp3,00:49:33.66,00:49:38.98,5.32,Natrium. ఇప్పుడు Natrium కి సరిపోయే element box ని tap చెయ్యి.,Now tap the element box which is suitable for the NATRIUM.
+538,538.mp3,00:49:39.51,00:49:44.50,4.99,Kalium. ఇప్పుడు Kalium కి సరిపోయే element box ని tap చెయ్యి.,Now tap the element box that is suitable for Kalim.
+539,539.mp3,00:49:45.02,00:49:51.19,6.17,Cuprum. ఇప్పుడు Cuprum కి సరిపోయే element box ని tap చెయ్యి.,Now tap the element box that has been set to the cup rum.
+540,540.mp3,00:49:51.74,00:49:57.99,6.24,Hydrargyrum. ఇప్పుడు Hydrargyrum కి సరిపోయే element box ని tap చెయ్యి.,Now tap the element box that is suitable for HydraGear.
+541,541.mp3,00:49:58.57,00:50:03.56,4.99,Plumbum. ఇప్పుడు Plumbum కి సరిపోయే element box ని tap చెయ్యి.,Plumbum. Now tap the element box that is suitable for plumbum.
+542,542.mp3,00:50:04.06,00:50:09.22,5.16,Stannum. ఇప్పుడు Stannum కి సరిపోయే element box ని tap చెయ్యి.,Now tap the Element Box that is suitable for Stanum.
+543,543.mp3,00:50:09.74,00:50:14.89,5.15,Wolfram. ఇప్పుడు Wolfram కి సరిపోయే element box ని tap చెయ్యి.,"Wolfram, now tap the box to adjust the Wolfram element."
+544,544.mp3,00:50:15.41,00:50:23.18,7.78,"Gold, అంటే బంగారం. దీన్ని Latin లో Aurum అంటారు. అందుకే దీని symbol capital A, small U.","Gold means gold, it is called gold in Latin. That's why it is called symbol capital A, small U."
+545,545.mp3,00:50:23.76,00:50:31.66,7.90,"Silver, అంటే వెండి. దీన్ని Latin లో Argentum అంటారు. అందుకే దీని symbol capital A, small G.",Silver means Vendi. This is called Argentum in Latin. That's why it's symbol is capital A small g.
+546,546.mp3,00:50:32.22,00:50:40.14,7.93,"Iron, అంటే ఇనుము. దీన్ని Latin లో Ferrum అంటారు. అందుకే దీని symbol capital F, small E.","Iron means Inumu. They are called Ferrum in Latin. That's why it is called symbol capital F, small E."
+547,547.mp3,00:50:40.69,00:50:47.80,7.11,"Sodium. దీన్ని Latin లో Natrium అంటారు. అందుకే దీని symbol capital N, small A.",Sodium.
+548,548.mp3,00:50:48.30,00:50:54.70,6.40,Potassium. దీన్ని Latin లో Kalium అంటారు. అందుకే దీని symbol capital K.,Potassium is called Calium in Latin. That's why it's a symbol for capital K.
+549,549.mp3,00:50:55.28,00:51:02.86,7.59,"Copper, అంటే రాగి. దీన్ని Latin లో Cuprum అంటారు. అందుకే దీని symbol capital C, small U.",Copper means Ragi. It is called Kupram in Latin. That's why it is symbol capital C small U.
+550,550.mp3,00:51:03.41,00:51:12.32,8.91,"Mercury, అంటే పాదరసం. దీన్ని Latin లో Hydrargyrum అంటారు. అందుకే దీని symbol capital H, small G.",Mercury means the earth. It is called Hydro-RG. That is why it is called as symbol capital H small g.
+551,551.mp3,00:51:12.86,00:51:20.83,7.97,"Lead, అంటే సీసం. దీన్ని Latin లో Plumbum అంటారు. అందుకే దీని symbol capital P, small B.",Lead means season. These are called plumbum in Latin. That's why it is symbol capital P small b.
+552,552.mp3,00:51:21.35,00:51:29.22,7.87,"Tin, అంటే తగరం. దీన్ని Latin లో Stannum అంటారు. అందుకే దీని symbol capital S, small N.","Tin means the origin, it is called the stanum in Latin. That is why it is symbol capital S small n."
+553,553.mp3,00:51:29.76,00:51:35.93,6.16,Tungsten. దీన్ని Latin లో Wolfram అంటారు. అందుకే దీని symbol capital W.,Tungsten is called the Wolfram in Latin. That's why it's symbol is capital W.
+554,554.mp3,00:51:36.46,00:51:43.47,7.01,అది కాదు. Aurum అంటే Gold. మెరుస్తున్న box కనిపిస్తుందా? దాన్ని అక్కడికి drag చెయ్యి.,"No, it's gold. If you see the box that is being moved, drag it there."
+555,555.mp3,00:51:43.98,00:51:51.49,7.51,అది కాదు. Argentum అంటే Silver. మెరుస్తున్న box కనిపిస్తుందా? దాన్ని అక్కడికి drag చెయ్యి.,"Not that, the Argentum is silver. Can you see the box that is moving? Drag it there."
+556,556.mp3,00:51:52.07,00:51:58.86,6.80,అది కాదు. Ferrum అంటే Iron. మెరుస్తున్న box కనిపిస్తుందా? దాన్ని అక్కడికి drag చెయ్యి.,That's not it. It's called Ferrum. It's an iron. It's a box that's being placed on top of it. Drag it there and...
+557,557.mp3,00:51:59.45,00:52:07.03,7.58,అది కాదు. Natrium అంటే Sodium. మెరుస్తున్న box కనిపిస్తుందా? దాన్ని అక్కడికి drag చెయ్యి.,"Not that, it is called Natrium, sodium. Can you see the burning box? Drag it there."
+558,558.mp3,00:52:07.59,00:52:14.81,7.22,అది కాదు. Kalium అంటే Potassium. మెరుస్తున్న box కనిపిస్తుందా? దాన్ని అక్కడికి drag చెయ్యి.,"That is not it. If it is called Kaliyam, it is called Potashyam. Can you see the burning box? Drag it there."
+559,559.mp3,00:52:15.34,00:52:22.57,7.22,అది కాదు. Cuprum అంటే Copper. మెరుస్తున్న box కనిపిస్తుందా? దాన్ని అక్కడికి drag చెయ్యి.,"Not that, but the box that looks like a cube is a copper. Drag it there."
+560,560.mp3,00:52:23.10,00:52:31.49,8.39,అది కాదు. Hydrargyrum అంటే Mercury. మెరుస్తున్న box కనిపిస్తుందా? దాన్ని అక్కడికి drag చెయ్యి.,Hydra RG-Rum is Mercury. Can you see the box that is moving? Drag it there.
+561,561.mp3,00:52:32.07,00:52:39.34,7.27,అది కాదు. Plumbum అంటే Lead. మెరుస్తున్న box కనిపిస్తుందా? దాన్ని అక్కడికి drag చెయ్యి.,"No, it is called plumbum. It looks like a box with a lid. Drag it there."
+562,562.mp3,00:52:39.91,00:52:47.58,7.67,అది కాదు. Stannum అంటే Tin. మెరుస్తున్న box కనిపిస్తుందా? దాన్ని అక్కడికి drag చెయ్యి.,It's not that. It's called a stannum. It's a tin. Can you see the moving box? Drag it over there.
+563,563.mp3,00:52:47.74,00:52:55.59,7.85,అది కాదు. Wolfram అంటే Tungsten. మెరుస్తున్న box కనిపిస్తుందా? దాన్ని అక్కడికి drag చెయ్యి.,That's not it. Wolfram means Thungtenstern. Can you see the box that is moving? Drag it there.
+564,564.mp3,00:52:56.14,00:52:58.64,2.50,దీనికి సరిపోయే Latin పేరు ఏది?,What is the Latin name of this?
+565,565.mp3,00:52:59.17,00:53:05.20,6.03,"Board పూర్తయింది! ఐదూ సరిగ్గా match చేశావు. ఇదిగో, నీకోసం glitter stars!",Board is complete. You have matched it correctly. Here are some glitter stars for you.
+566,566.mp3,00:53:05.74,00:53:14.22,8.48,"ముందు ఒక Latin పేరుని ఎంచుకో. దాన్ని drag చెయ్యి, లేదా tap చేసి, తర్వాత box ని tap చెయ్యి.","First, drag a Latin name and tap it or tap the box."
+567,567.mp3,00:53:14.78,00:53:23.18,8.41,Sodium chloride కి formula తయారు చెయ్యి. N A plus కి valency one. C L minus కి valency one.,"Sodium chloride key formula,"
+568,568.mp3,00:53:23.76,00:53:32.47,8.70,Potassium hydroxide కి formula తయారు చెయ్యి. K plus కి valency one. O H minus కి valency one.,Potassium hydroxide's formula is K plus valency 1 OH minus valency 1.
+569,569.mp3,00:53:33.03,00:53:42.99,9.96,"Ammonium chloride కి formula తయారు చెయ్యి. N H four, one plus కి valency one. C L minus కి valency one.","Ammonium chloride key formula,"
+570,570.mp3,00:53:43.57,00:53:51.71,8.14,"Magnesium chloride కి formula తయారు చెయ్యి. M G, two plus కి valency two. C L minus కి valency one.",Magnesium chloride's formula is ready.
+571,571.mp3,00:53:52.22,00:54:00.53,8.31,"Calcium hydroxide కి formula తయారు చెయ్యి. C A, two plus కి valency two. O H minus కి valency one.",Calcium hydroxide formula is ready. Ca2 plus valence 2 OH minus valence 1.
+572,572.mp3,00:54:01.01,00:54:10.82,9.81,"Zinc nitrate కి formula తయారు చెయ్యి. Z N, two plus కి valency two. N O three, one minus కి valency one.",Zn2 plus key valency 2 NO3 1 minus key valency 1.
+573,573.mp3,00:54:11.34,00:54:19.99,8.65,"Aluminium chloride కి formula తయారు చెయ్యి. A L, three plus కి valency three. C L minus కి valency one.","Aluminium chloride key formula, A L 3 plus key valency 3, C L minus key valency 1."
+574,574.mp3,00:54:20.53,00:54:30.07,9.54,"Aluminium hydroxide కి formula తయారు చెయ్యి. A L, three plus కి valency three. O H minus కి valency one.",Aluminium hydroxide key formula
+575,575.mp3,00:54:30.61,00:54:38.69,8.08,"Sodium oxide కి formula తయారు చెయ్యి. N A plus కి valency one. O, two minus కి valency two.",Sodium oxide key formula.
+576,576.mp3,00:54:39.18,00:54:48.11,8.93,"Potassium sulphate కి formula తయారు చెయ్యి. K plus కి valency one. S O four, two minus కి valency two.","Potassium sulphate's formula is ready. K plus key valence E1, SO4, 2 minus key valence E2."
+577,577.mp3,00:54:48.61,00:54:59.14,10.53,"Ammonium sulphate కి formula తయారు చెయ్యి. N H four, one plus కి valency one. S O four, two minus కి valency two.",Ammonium sulphate key formula thayaruchayi n H4 1 plus key valency 1 SO4 2 minus key valency 2
+578,578.mp3,00:54:59.65,00:55:08.76,9.11,"Sodium carbonate కి formula తయారు చెయ్యి. N A plus కి valency one. C O three, two minus కి valency two.",Sodium carbonate key formula
+579,579.mp3,00:55:09.34,00:55:18.67,9.33,"Calcium oxide కి formula తయారు చెయ్యి. C A, two plus కి valency two. O, two minus కి valency two.",Calcium oxide's formula is C A2 plus valency 2 O2 minus valency 2.
+580,580.mp3,00:55:19.18,00:55:29.47,10.29,"Magnesium sulphate కి formula తయారు చెయ్యి. M G, two plus కి valency two. S O four, two minus కి valency two.","Magnesium sulphate key formula,"
+581,581.mp3,00:55:30.05,00:55:39.14,9.09,"Zinc carbonate కి formula తయారు చెయ్యి. Z N, two plus కి valency two. C O three, two minus కి valency two.","Zinc carbonate formula is ready. Zn 2 plus key valency 2, Co3 2 minus key valency 2."
+582,582.mp3,00:55:39.74,00:55:48.74,9.00,"Aluminium oxide కి formula తయారు చెయ్యి. A L, three plus కి valency three. O, two minus కి valency two.","Aluminium oxide key formula,"
+583,583.mp3,00:55:49.26,00:55:58.63,9.37,"Aluminium sulphate కి formula తయారు చెయ్యి. A L, three plus కి valency three. S O four, two minus కి valency two.",Aluminium sulphate's formula is ready. AL 3 plus key valency 3 SO4 2 minus key valency 2.
+584,584.mp3,00:55:59.19,00:56:09.59,10.39,"Calcium phosphate కి formula తయారు చెయ్యి. C A, two plus కి valency two. P O four, three minus కి valency three.","Calcium phosphate ki formula tayaru chahi. Ca2 plus ki valency 2, Po4 3 minus ki valency 3."
+585,585.mp3,00:56:10.13,00:56:20.24,10.11,"Sodium phosphate కి formula తయారు చెయ్యి. N A plus కి valency one. P O four, three minus కి valency three.",Sodium phosphate key formula.
+586,586.mp3,00:56:20.78,00:56:30.49,9.70,"Aluminium phosphate కి formula తయారు చెయ్యి. A L, three plus కి valency three. P O four, three minus కి valency three.",Aluminium phosphate key formula
+587,587.mp3,00:56:31.02,00:56:42.82,11.80,"మెరుస్తున్న బాణం గుర్తు వెంట, ప్రతి valency number ని అవతలి ion దగ్గరికి drag చెయ్యి. లేదా ముందు number ని tap చేసి, తర్వాత box ని tap చెయ్యి.",Remember the correct answer. Drag the valency number to the other side of the iron. Tap the number before and then tap the box.
+588,588.mp3,00:56:43.34,00:56:48.90,5.56,ప్రతి valency ని అవతలి ion దగ్గరికి drag చెయ్యి. ఇదే criss-cross.,Prathivalanthini avatali ayan daggari ki drag chahi. Idee crisscross.
+589,589.mp3,00:56:49.44,00:56:54.39,4.95,కరెక్ట్! ఈ number sodium కిందకి వెళ్తుంది. ఇప్పుడు రెండో number ని పెట్టు!,"Correct. This number goes down to sodium. Now, put the second number."
+590,590.mp3,00:56:54.95,00:57:00.07,5.12,కరెక్ట్! ఈ number potassium కిందకి వెళ్తుంది. ఇప్పుడు రెండో number ని పెట్టు!,"Correct. This number goes down to the bottom. Now, put the second number."
+591,591.mp3,00:57:00.64,00:57:05.82,5.19,కరెక్ట్! ఈ number ammonium కిందకి వెళ్తుంది. ఇప్పుడు రెండో number ని పెట్టు!,"Correct. This number goes down to the lower part. Now, put the second number."
+592,592.mp3,00:57:06.39,00:57:11.11,4.73,కరెక్ట్! ఈ number calcium కిందకి వెళ్తుంది. ఇప్పుడు రెండో number ని పెట్టు!,Correct. This number goes down to calcium. Now put the second number.
+593,593.mp3,00:57:11.68,00:57:16.86,5.19,కరెక్ట్! ఈ number magnesium కిందకి వెళ్తుంది. ఇప్పుడు రెండో number ని పెట్టు!,"Correct. This number goes down to magnesium. Now, put the second number."
+594,594.mp3,00:57:17.43,00:57:22.28,4.85,కరెక్ట్! ఈ number zinc కిందకి వెళ్తుంది. ఇప్పుడు రెండో number ని పెట్టు!,"Correct. This number goes down. Now, put the second number."
+595,595.mp3,00:57:22.78,00:57:28.11,5.32,కరెక్ట్! ఈ number aluminium కిందకి వెళ్తుంది. ఇప్పుడు రెండో number ని పెట్టు!,"Correct. This number goes down to aluminium. Now, put the second number."
+596,596.mp3,00:57:28.62,00:57:33.57,4.95,కరెక్ట్! ఈ number chloride కిందకి వెళ్తుంది. ఇప్పుడు రెండో number ని పెట్టు!,Correct. This number goes down to chloride. Now put the second number.
+597,597.mp3,00:57:34.16,00:57:39.78,5.62,కరెక్ట్! ఈ number hydroxide కిందకి వెళ్తుంది. ఇప్పుడు రెండో number ని పెట్టు!,"Correct. This number goes to the hydroxide. Now, put the second number."
+598,598.mp3,00:57:40.31,00:57:45.38,5.07,కరెక్ట్! ఈ number nitrate కిందకి వెళ్తుంది. ఇప్పుడు రెండో number ని పెట్టు!,"Correct. This number goes down to the nitrate. Now, put the second number."
+599,599.mp3,00:57:45.92,00:57:51.27,5.35,కరెక్ట్! ఈ number oxide కిందకి వెళ్తుంది. ఇప్పుడు రెండో number ని పెట్టు!,Correct. This number goes down to the oxide. Now put the second number.
+600,600.mp3,00:57:51.84,00:57:57.18,5.34,కరెక్ట్! ఈ number sulphate కిందకి వెళ్తుంది. ఇప్పుడు రెండో number ని పెట్టు!,"Correct. This number goes down to the sulphate. Now, put the second number."
+601,601.mp3,00:57:57.75,00:58:03.19,5.44,కరెక్ట్! ఈ number carbonate కిందకి వెళ్తుంది. ఇప్పుడు రెండో number ని పెట్టు!,"Correct. This number goes down to carbonate. Now, put the second number."
+602,602.mp3,00:58:03.75,00:58:08.70,4.95,కరెక్ట్! ఈ number phosphate కిందకి వెళ్తుంది. ఇప్పుడు రెండో number ని పెట్టు!,"Correct. This number goes down to the phosphate. Now, put the second number."
+603,603.mp3,00:58:09.26,00:58:14.72,5.45,"Cross చెయ్యాలి! Sodium valency, అవతల మెరుస్తున్న box లోకి వెళ్ళాలి.",Cross your way to the box where you are crossing your way through the valency of Sodium.
+604,604.mp3,00:58:15.27,00:58:21.02,5.75,"Cross చెయ్యాలి! Potassium valency, అవతల మెరుస్తున్న box లోకి వెళ్ళాలి.",Cross the potash and balance and go into the box where the bubbles are.
+605,605.mp3,00:58:21.59,00:58:26.88,5.29,"Cross చెయ్యాలి! Ammonium valency, అవతల మెరుస్తున్న box లోకి వెళ్ళాలి.","Cross Chayyali, Ammonium Valency, Avatala Merusthuna Box Lokhi Velayali."
+606,606.mp3,00:58:27.44,00:58:33.11,5.67,"Cross చెయ్యాలి! Calcium valency, అవతల మెరుస్తున్న box లోకి వెళ్ళాలి.","Cross Chayyali, Calcium Valency, Avatala Merusthuna box loki Velayali."
+607,607.mp3,00:58:33.26,00:58:39.03,5.77,"Cross చెయ్యాలి! Magnesium valency, అవతల మెరుస్తున్న box లోకి వెళ్ళాలి.",Cross your legs and go to the box where you are crossing your arms.
+608,608.mp3,00:58:39.59,00:58:44.85,5.26,"Cross చెయ్యాలి! Zinc valency, అవతల మెరుస్తున్న box లోకి వెళ్ళాలి.","Cross Chaiyaali, Zink Valency Avatala Merusthanna Box Lokey Velayali"
+609,609.mp3,00:58:45.43,00:58:50.82,5.39,"Cross చెయ్యాలి! Aluminium valency, అవతల మెరుస్తున్న box లోకి వెళ్ళాలి.",Cross the box to go to the aluminum valency box.
+610,610.mp3,00:58:51.36,00:58:56.89,5.53,"Cross చెయ్యాలి! Chloride valency, అవతల మెరుస్తున్న box లోకి వెళ్ళాలి.","Cross Chayyali, Chloride Valency, Avatala Merusthuna Box Loki Velayali."
+611,611.mp3,00:58:57.43,00:59:03.24,5.81,"Cross చెయ్యాలి! Hydroxide valency, అవతల మెరుస్తున్న box లోకి వెళ్ళాలి.","Cross the cross, go to the box where the hydroxide valency is being mixed."
+612,612.mp3,00:59:03.76,00:59:09.49,5.73,"Cross చెయ్యాలి! Nitrate valency, అవతల మెరుస్తున్న box లోకి వెళ్ళాలి.","Cross your legs, go into the box where you are crossing your legs."
+613,613.mp3,00:59:10.07,00:59:15.57,5.50,"Cross చెయ్యాలి! Oxide valency, అవతల మెరుస్తున్న box లోకి వెళ్ళాలి.",Cross the balance of Oxide and go into the box where the bubbles are melting.
+614,614.mp3,00:59:16.14,00:59:21.62,5.49,"Cross చెయ్యాలి! Sulphate valency, అవతల మెరుస్తున్న box లోకి వెళ్ళాలి.",Cross the line. You have to cross the line in the box with the sulphate valency.
+615,615.mp3,00:59:22.16,00:59:27.66,5.51,"Cross చెయ్యాలి! Carbonate valency, అవతల మెరుస్తున్న box లోకి వెళ్ళాలి.",Cross your hands and go into the box where you are crossing your body.
+616,616.mp3,00:59:28.24,00:59:34.10,5.86,"Cross చెయ్యాలి! Phosphate valency, అవతల మెరుస్తున్న box లోకి వెళ్ళాలి.",Cross your way to the box where you are crossing your path.
+617,617.mp3,00:59:34.63,00:59:42.59,7.96,"చాలా బాగా cross చేశావు! ఇప్పుడు ఏం చెయ్యాలి? Brackets పెట్టాలా, cut down చెయ్యాలా, లేక formula ready అయిపోయిందా?",Crossed the line very well. Now what to do? Should I put the brackets? Should I cut down? Or did the formula get ready?
+618,618.mp3,00:59:43.11,00:59:47.28,4.18,"ఇప్పుడు ఈ number ఎక్కడికి వెళ్ళాలో, ఆ box ని tap చెయ్యి.","Now, tap the box where you want to go."
+619,619.mp3,00:59:47.82,00:59:52.72,4.89,"ముందు ఒక valency number ని ఎంచుకో, తర్వాత ఈ box ని tap చెయ్యి.","First, press the valency number, then tap this box."
+620,620.mp3,00:59:53.26,00:59:57.32,4.05,Group చుట్టూ brackets పెట్టేశాం. ఇంకా ఏమైనా చెయ్యాలా?,"Group Chuttu, brackets Petesam, you still have to do anything?"
+621,621.mp3,00:59:57.84,01:00:03.85,6.01,"Two is to two, cut down చేస్తే one is to one అయింది. ఇంకా ఏమైనా చెయ్యాలా?",2 is to 2. Cut down to 1 is to 1.
+622,622.mp3,01:00:04.38,01:00:10.16,5.78,"Three is to three, cut down చేస్తే one is to one అయింది. ఇంకా ఏమైనా చెయ్యాలా?","3 is 2, 3 cut down, 1 is 2, 1 is 9. Do whatever you want."
+623,623.mp3,01:00:10.69,01:00:14.39,3.70,"ముందు cut down చెయ్యి, ఎందుకంటే రెండు సంఖ్యలు ఒకటే.",First cut down the two pieces together.
+624,624.mp3,01:00:14.93,01:00:17.03,2.10,Brackets ఇప్పటికే పెట్టేశాం.,We have kept the brackets for now.
+625,625.mp3,01:00:17.59,01:00:25.14,7.56,ఇక్కడ brackets అవసరం లేదు. Atoms group రెండు లేదా మూడు సార్లు వచ్చినప్పుడు మాత్రమే brackets పెట్టాలి.,"Here, there is no need for brackets. Atoms, Group, Friend, or Mode should be kept only when the SARs arrive."
+626,626.mp3,01:00:25.66,01:00:27.40,1.74,ఇప్పటికే cut down చేసేశాం.,Now we have cut down the hair.
+627,627.mp3,01:00:27.90,01:00:35.07,7.16,"ఇక్కడ cut down చెయ్యలేం. రెండు సంఖ్యలు ఒకటే అయినప్పుడు మాత్రమే cut down చెయ్యాలి, two, two లాగా.",Here we can cut down. We have to cut down only when two pieces are done together.
+628,628.mp3,01:00:35.62,01:00:41.68,6.05,"Formula ఇంకా ready కాలేదు. రెండు సంఖ్యలు ఒకటే ఉన్నాయి, కాబట్టి ముందు cut down చెయ్యి.","The formula is not ready yet. There are two things. First, cut down the formula."
+629,629.mp3,01:00:42.25,01:00:49.59,7.34,"Formula ఇంకా ready కాలేదు. ఒక atoms group ఒకటి కంటే ఎక్కువ సార్లు వచ్చింది, కాబట్టి brackets పెట్టాలి.","Formula is not ready yet. An Atoms group has come many times in an hour. So, they have to keep the brackets."
+630,630.mp3,01:00:50.14,01:00:51.95,1.82,"భలే, నువ్వే సరిచేశావు!","Okay, you did it right."
+631,631.mp3,01:00:52.53,01:00:55.78,3.24,"Number one ని మనం ఎప్పుడూ రాయము, గుర్తుపెట్టుకో.",Number 1.
+632,632.mp3,01:00:56.30,01:01:04.11,7.82,"Sodium chloride కి formula, N A C L. ఇక్కడ గుర్తుపెట్టుకోవాల్సింది ఏంటంటే, one ని రాయనవసరం లేదు.",Sodium chloride key formula NaCl.
+633,633.mp3,01:01:04.64,01:01:13.68,9.04,"Potassium hydroxide కి formula, K O H. ఇక్కడ గుర్తుపెట్టుకోవాల్సింది ఏంటంటే, one ని రాయనవసరం లేదు.",Potassium hydroxide key formula KOH.
+634,634.mp3,01:01:14.22,01:01:26.11,11.89,"Ammonium chloride కి formula, N H four C L. ఇక్కడ గుర్తుపెట్టుకోవాల్సింది ఏంటంటే, group ఒక్కసారే వస్తే bracket అవసరం లేదు.","Ammonium chloride key formula NH4Cl, if you remember it here, then you don't need a bracket if you come to a group at once."
+635,635.mp3,01:01:26.70,01:01:35.78,9.09,"Magnesium chloride కి formula, M G C L two. ఇక్కడ గుర్తుపెట్టుకోవాల్సింది ఏంటంటే, సంఖ్యలని నేరుగా రాస్తే చాలు.","Magnesium chloride key formula MGCl2, if you remember here, it is enough to write the signs correctly."
+636,636.mp3,01:01:36.31,01:01:47.18,10.88,"Calcium hydroxide కి formula, C A, bracket లో O H, two. ఇక్కడ గుర్తుపెట్టుకోవాల్సింది ఏంటంటే, group కి brackets పెట్టాలి.",Calcium hydroxide key formula CA bracket low OH2.
+637,637.mp3,01:01:47.73,01:01:57.05,9.32,"Zinc nitrate కి formula, Z N, bracket లో N O three, two. ఇక్కడ గుర్తుపెట్టుకోవాల్సింది ఏంటంటే, group కి brackets పెట్టాలి.","Zinc, nitrate, C-formula, Zn, N-O3-2."
+638,638.mp3,01:01:57.57,01:02:07.62,10.05,"Aluminium chloride కి formula, A L C L three. ఇక్కడ గుర్తుపెట్టుకోవాల్సింది ఏంటంటే, సంఖ్యలని నేరుగా రాస్తే చాలు.",Aluminium chloride is the formula ALCl3.
+639,639.mp3,01:02:08.14,01:02:18.00,9.86,"Aluminium hydroxide కి formula, A L, bracket లో O H, three. ఇక్కడ గుర్తుపెట్టుకోవాల్సింది ఏంటంటే, group కి brackets పెట్టాలి.",Aluminium Hydroxide Key Formula AL Bracket OH3
+640,640.mp3,01:02:18.53,01:02:27.48,8.95,"Sodium oxide కి formula, N A two O. ఇక్కడ గుర్తుపెట్టుకోవాల్సింది ఏంటంటే, సంఖ్యలని నేరుగా రాస్తే చాలు.","Sodium oxide key formula Na2O, if you remember here, it is enough to write the signs directly."
+641,641.mp3,01:02:27.99,01:02:37.30,9.31,"Potassium sulphate కి formula, K two S O four. ఇక్కడ గుర్తుపెట్టుకోవాల్సింది ఏంటంటే, group ఒక్కసారే వస్తే bracket అవసరం లేదు.",Potassium sulphate key formula K2SO4.
+642,642.mp3,01:02:37.82,01:02:48.98,11.16,"Ammonium sulphate కి formula, bracket లో N H four, two, S O four. ఇక్కడ గుర్తుపెట్టుకోవాల్సింది ఏంటంటే, cation కి bracket పెట్టాలి.","Ammonium sulphate key formula. In the bracket, NH4 2SO4. What is the thing to remember here? You have to put a bracket for cation."
+643,643.mp3,01:02:49.49,01:02:58.66,9.17,"Sodium carbonate కి formula, N A two C O three. ఇక్కడ గుర్తుపెట్టుకోవాల్సింది ఏంటంటే, సంఖ్యలని నేరుగా రాస్తే చాలు.",Sodium carbonate key formula NA2CO3.
+644,644.mp3,01:02:59.20,01:03:08.07,8.88,"Calcium oxide కి formula, C A O. ఇక్కడ గుర్తుపెట్టుకోవాల్సింది ఏంటంటే, two, two ని cut down చెయ్యాలి.",Calcium Oxide C.AO.
+645,645.mp3,01:03:08.61,01:03:17.43,8.82,"Magnesium sulphate కి formula, M G S O four. ఇక్కడ గుర్తుపెట్టుకోవాల్సింది ఏంటంటే, two, two ని cut down చెయ్యాలి.",Magnesium Sulfate Formula MGSO4.
+646,646.mp3,01:03:17.97,01:03:26.80,8.83,"Zinc carbonate కి formula, Z N C O three. ఇక్కడ గుర్తుపెట్టుకోవాల్సింది ఏంటంటే, two, two ని cut down చెయ్యాలి.",Zinc carbonate key formula ZnCO3.
+647,647.mp3,01:03:27.34,01:03:36.80,9.45,"Aluminium oxide కి formula, A L two O three. ఇక్కడ గుర్తుపెట్టుకోవాల్సింది ఏంటంటే, సంఖ్యలని నేరుగా రాస్తే చాలు.",Aluminium Oxide G formula AL2O3.
+648,648.mp3,01:03:37.34,01:03:47.28,9.93,"Aluminium sulphate కి formula, A L two, bracket లో S O four, three. ఇక్కడ గుర్తుపెట్టుకోవాల్సింది ఏంటంటే, group కి brackets పెట్టాలి.",Aluminium Self-Aid formula AL2 Bracket Lo SO4-3
+649,649.mp3,01:03:47.83,01:03:58.76,10.93,"Calcium phosphate కి formula, C A three, bracket లో P O four, two. ఇక్కడ గుర్తుపెట్టుకోవాల్సింది ఏంటంటే, group కి brackets పెట్టాలి.",Calcium Phosphate Key Formula CA3 Bracket PO4-2 Group Key Brackets
+650,650.mp3,01:03:59.34,01:04:10.39,11.05,"Sodium phosphate కి formula, N A three P O four. ఇక్కడ గుర్తుపెట్టుకోవాల్సింది ఏంటంటే, group ఒక్కసారే వస్తే bracket అవసరం లేదు.",Sodium phosphate is formula Na3PO4.
+651,651.mp3,01:04:10.95,01:04:20.41,9.46,"Aluminium phosphate కి formula, A L P O four. ఇక్కడ గుర్తుపెట్టుకోవాల్సింది ఏంటంటే, three, three ని cut down చెయ్యాలి.",Aluminium phosphate key formula ALPO4.
+652,652.mp3,01:04:20.95,01:04:38.02,17.07,"Hydrogen. దీని symbol capital H. Atomic number one, atomic mass one. ఇది ఒక non-metal, gas రూపంలో ఉంటుంది. ఇది అన్నిటికంటే తేలికైన element. మన సూర్యుడి లాంటి నక్షత్రాలు ఎక్కువగా hydrogen తోనే తయారయ్యాయి!","Hydrogen, this symbol is H, atomic number one, atomic mass one. This is a non-metal gas form. This is an unknown element. Our Sun-like stars are made with more hydrogen."
+653,653.mp3,01:04:38.57,01:04:54.26,15.69,"Helium. దీని symbol capital H, small E. Atomic number two, atomic mass four. ఇది ఒక noble gas, gas రూపంలో ఉంటుంది. ఇది గాలి కంటే తేలిక, అందుకే helium balloons పైకి ఎగురుతాయి.","Helium, the symbol capital H, smally, atomic number 2, atomic mass 4. This is a noble gas, it is in the form of gas. This is known as the air, that is why helium balloons are above it."
+654,654.mp3,01:04:54.78,01:05:10.07,15.29,"Lithium. దీని symbol capital L, small I. Atomic number three, atomic mass seven. ఇది ఒక alkali metal, solid రూపంలో ఉంటుంది. ఇది అన్నిటికంటే తేలికైన metal. నీ phone battery లో ఉండేది ఇదే.","Lithium, this is symbol capital L, small i, atomic number 3, atomic mass 7. This is a alkyd metal, in solid form. This is a metal that is known as the unlit metal, in your phone battery."
+655,655.mp3,01:05:10.62,01:05:26.82,16.20,"Beryllium. దీని symbol capital B, small E. Atomic number four, atomic mass nine. ఇది ఒక alkaline earth metal, solid రూపంలో ఉంటుంది. ఇది తేలికైన, గట్టి metal. Space telescopes లో వాడతారు.","Beryllium, Dini symbol capital B, Small E, A, Atomic number 4, Atomic mass 9. This is an alkaline earth metal in solid form. This is used in the famous metal space telescopes."
+656,656.mp3,01:05:27.33,01:05:41.45,14.12,"Boron. దీని symbol capital B. Atomic number five, atomic mass eleven. ఇది ఒక metalloid, solid రూపంలో ఉంటుంది. Lab లో వాడే, వేడిని తట్టుకునే glass తయారీలో దీన్ని వాడతారు.","Boron, the symbol capital B, atomic number 5, atomic mass 11. This is a metalloid in solid form. In the lab, it is used to heat up the glass."
+657,657.mp3,01:05:41.99,01:05:57.14,15.15,"Carbon. దీని symbol capital C. Atomic number six, atomic mass twelve. ఇది ఒక non-metal, solid రూపంలో ఉంటుంది. Pencil లో ఉండే graphite, ఇంకా diamond, ఈ రెండూ pure carbon తోనే తయారవుతాయి!","Carbon, these are symbols capital C, atomic number 6, atomic mass 12, this is a non-metal solid form. Graphite and diamond are in the pencil, these two are made with pure carbon."
+658,658.mp3,01:05:57.66,01:06:12.23,14.57,"Nitrogen. దీని symbol capital N. Atomic number seven, atomic mass fourteen. ఇది ఒక non-metal, gas రూపంలో ఉంటుంది. మనం పీల్చే గాలిలో దాదాపు seventy-eight percent ఇదే ఉంటుంది.","Nitrogen, Dini symbol capital N, Atomic number 7, Atomic mass 14. This is a non-metal gas rupee. We have 78% of the air in the air."
+659,659.mp3,01:06:12.78,01:06:28.43,15.65,"Oxygen. దీని symbol capital O. Atomic number eight, atomic mass sixteen. ఇది ఒక non-metal, gas రూపంలో ఉంటుంది. మనం ఊపిరి పీల్చడానికి oxygen కావాలి. మంట మండడానికి కూడా oxygen కావాలి.","Oxygen, this symbol is capital O, atomic number 8. Atomic mass 16. This is a non-metal gas form. We need oxygen to drink our water. We also need oxygen to drink water."
+660,660.mp3,01:06:28.98,01:06:42.54,13.56,"Fluorine. దీని symbol capital F. Atomic number nine, atomic mass nineteen. ఇది ఒక halogen, gas రూపంలో ఉంటుంది. Toothpaste లో ఉండే fluoride, నీ పళ్ళని గట్టిగా ఉంచుతుంది.","Fluorine, the symbol capital F, atomic number 9, atomic mass 19. This is a halogen in the form of gas. Fluoride in the toothpaste. It keeps your teeth firm."
+661,661.mp3,01:06:43.09,01:06:59.57,16.47,"Neon. దీని symbol capital N, small E. Atomic number ten, atomic mass twenty. ఇది ఒక noble gas, gas రూపంలో ఉంటుంది. Neon signs లో కనిపించే ఎరుపు, orange కాంతి దీని వల్లే వస్తుంది.","Neon, this is symbol capital N, small e, atomic number 10, atomic mass 20. This is a noble gas, gas form. Neon, the sign shows the origin, orange, and kanti. This is the reason."
+662,662.mp3,01:07:00.14,01:07:17.78,17.65,"Sodium. దీని symbol capital N, small A. Atomic number eleven, atomic mass twenty-three. ఇది ఒక alkali metal, solid రూపంలో ఉంటుంది. ఇది ఎంత మెత్తగా ఉంటుందంటే, దీన్ని కత్తితో కోయవచ్చు. దీన్ని ఎప్పుడూ oil లో ఉంచుతారు!","Sodium. This is symbol capital N small a atomic number 11 atomic mass 23. This is a alkali metal solid form. If it is so thin, it can be used to make a knife. It is always in oil."
+663,663.mp3,01:07:18.30,01:07:34.79,16.49,"Magnesium. దీని symbol capital M, small G. Atomic number twelve, atomic mass twenty-four. ఇది ఒక alkaline earth metal, solid రూపంలో ఉంటుంది. ఇది కళ్ళు మిరుమిట్లు గొలిపే తెల్లని మంటతో మండుతుంది. Fireworks లో వాడతారు.",Magnesium. This is symbol capital M small g. Atomic number 12. Atomic mass 24. This is an alkaline earth metal. It is in solid form. It is made of clay and clay that are made of clay. It is used in fireworks.
+664,664.mp3,01:07:35.34,01:07:52.70,17.36,"Aluminium. దీని symbol capital A, small L. Atomic number thirteen, atomic mass twenty-seven. ఇది ఒక metal, solid రూపంలో ఉంటుంది. ఇది తేలికగా, మెరుస్తూ ఉంటుంది. Foil, cans, aeroplanes తయారీలో వాడతారు.",Aluminium.
+665,665.mp3,01:07:53.26,01:08:07.30,14.04,"Silicon. దీని symbol capital S, small I. Atomic number fourteen, atomic mass twenty-eight. ఇది ఒక metalloid, solid రూపంలో ఉంటుంది. Computer chips ని దీనితోనే తయారు చేస్తారు.","Silicon. This is symbol capital S, small i. Atomic number 14, Atomic mass 28. This is a metaloid, solid form. Computer chips are made with this."
+666,666.mp3,01:08:07.84,01:08:22.78,14.94,"Phosphorus. దీని symbol capital P. Atomic number fifteen, atomic mass thirty-one. ఇది ఒక non-metal, solid రూపంలో ఉంటుంది. ప్రతి అగ్గిపెట్టె పక్కన ఉండే ఎర్రటి పట్టీలో red phosphorus ఉంటుంది.","Phosphorus, the symbol capital P, atomic number 15, atomic mass 31, this is a non-metal solid form. Red phosphorus is present in the erratipatti, which is located next to each other."
+667,667.mp3,01:08:23.34,01:08:37.34,14.01,"Sulphur. దీని symbol capital S. Atomic number sixteen, atomic mass thirty-two. ఇది ఒక non-metal, solid రూపంలో ఉంటుంది. ఇది volcanoes దగ్గర దొరికే, మెరిసే పసుపు రంగు పదార్థం.","Sulfur, Dini symbol capital S, Atomic number 16, Atomic mass 32, This is a non-metal solid form. This is a substance of a volcanic rock, which is known as the Paspurang."
+668,668.mp3,01:08:37.90,01:08:56.11,18.21,"Chlorine. దీని symbol capital C, small L. Atomic number seventeen, atomic mass thirty-five point five. ఇది ఒక halogen, gas రూపంలో ఉంటుంది. దీని రంగు పసుపు, ఆకుపచ్చ కలిసినట్టు ఉంటుంది. తాగే నీళ్ళని safe గా చెయ్యడానికి వాడతారు.","Chlorine, this is symbol capital C, small L, Atomic number 17, Atomic mass 35.5. This is a halogen in the form of gas. It is of color, acid, and green color. They use it to make drinking water safe."
+669,669.mp3,01:08:56.62,01:09:11.95,15.34,"Argon. దీని symbol capital A, small R. Atomic number eighteen, atomic mass forty. ఇది ఒక noble gas, gas రూపంలో ఉంటుంది. Filament కాలిపోకుండా ఉండటానికి, light bulbs లో దీన్ని నింపుతారు.","Argon, this is symbol capital A small r atomic number 18 atomic mass 40. This is a noble gas, gas-rupe. To keep the filament free, it is used to fill the light bulbs."
+670,670.mp3,01:09:12.47,01:09:27.10,14.63,"Potassium. దీని symbol capital K. Atomic number nineteen, atomic mass thirty-nine. ఇది ఒక alkali metal, solid రూపంలో ఉంటుంది. అరటిపళ్ళలో ఇది ఎక్కువగా ఉంటుంది. నీ muscles కి చాలా మంచిది.","Potassium, the symbol capital K, atomic number 19, atomic mass 39. This is a alkali metal in a solid form. It is more than half a glass. Your muscles are very good."
+671,671.mp3,01:09:27.68,01:09:43.73,16.05,"Calcium. దీని symbol capital C, small A. Atomic number twenty, atomic mass forty. ఇది ఒక alkaline earth metal, solid రూపంలో ఉంటుంది. నీ ఎముకల్లో, పళ్ళలో calcium నిండుగా ఉంటుంది.","Calcium, the symbol capital C, small a, atomic number 20, atomic mass 40, this is an alkaline earth metal, in solid form. Calcium is a thin layer of iron and dust."
+672,672.mp3,01:09:44.31,01:10:00.55,16.24,"Scandium. దీని symbol capital S, small C. Atomic number twenty-one, atomic mass forty-five. ఇది ఒక transition metal, solid రూపంలో ఉంటుంది. దీన్ని aluminium తో కలిపి, గట్టి bicycle frames తయారు చేస్తారు.",Scandium. This symbol capital S small c. Atomic number 21. Atomic mass 45. This is a transition metal in a solid form. It is combined with aluminium and makes thick bicycle frames.
+673,673.mp3,01:10:01.11,01:10:18.57,17.46,"Titanium. దీని symbol capital T, small I. Atomic number twenty-two, atomic mass forty-eight. ఇది ఒక transition metal, solid రూపంలో ఉంటుంది. ఇది గట్టిగా, తేలికగా ఉంటుంది. Jets లో, bone implants లో వాడతారు.","Titanium, Dini symbol, capital T, small i, Atomic number 22, Atomic mass, 48. This is a transition metal, in a solid form. This is solidly thin. It is used in jets, in bone implants."
+674,674.mp3,01:10:19.10,01:10:34.23,15.13,"Vanadium. దీని symbol capital V. Atomic number twenty-three, atomic mass fifty-one. ఇది ఒక transition metal, solid రూపంలో ఉంటుంది. చాలా గట్టి tools తయారు చెయ్యడానికి, దీన్ని steel లో కలుపుతారు.","Vanadium, the symbol V, atomic number 23, atomic mass 51. This is a transition metal, it is solid. To make very heavy tools, you mix it in steel."
+675,675.mp3,01:10:34.80,01:10:50.15,15.35,"Chromium. దీని symbol capital C, small R. Atomic number twenty-four, atomic mass fifty-two. ఇది ఒక transition metal, solid రూపంలో ఉంటుంది. Chrome plating చేసిన వస్తువులు అద్దంలా మెరిసేది దీని వల్లే.","Chromium, this symbol capital C, small r, atomic number 24, atomic mass 52, this is a transition metal, it is in solid form. The things made by chrome plating are because of this."
+676,676.mp3,01:10:50.69,01:11:07.36,16.66,"Manganese. దీని symbol capital M, small N. Atomic number twenty-five, atomic mass fifty-five. ఇది ఒక transition metal, solid రూపంలో ఉంటుంది. Steel ని గట్టిగా చెయ్యడానికి దీన్ని వాడతారు, railway tracks లో లాగా.",Manganese. This is symbol M small n atomic number 25 atomic mass 55. This is a transition metal in a solid form.
+677,677.mp3,01:11:07.90,01:11:25.84,17.94,"Iron, అంటే ఇనుము. దీని symbol capital F, small E. Atomic number twenty-six, atomic mass fifty-six. ఇది ఒక transition metal, solid రూపంలో ఉంటుంది. నీ రక్తంలో ఉండే iron, oxygen ని శరీరం మొత్తానికి మోసుకెళ్తుంది.","Iron means Inumu. This symbol capital F, small e, atomic number 26. Atomic mass 56. This is a transition metal in a solid form. Iron in your blood, which is in your body, will go to the end of oxygen."
+678,678.mp3,01:11:26.39,01:11:42.56,16.17,"Cobalt. దీని symbol capital C, small O. Atomic number twenty-seven, atomic mass fifty-nine. ఇది ఒక transition metal, solid రూపంలో ఉంటుంది. ఇది glass కి, మట్టి పాత్రలకి ముదురు నీలం రంగు ఇస్తుంది.","Cobalt, the symbol capital C small o, atomic number 27, atomic mass 59. This is a transition metal, solid form. This gives water to the glass and the other vessels."
+679,679.mp3,01:11:43.09,01:11:58.14,15.05,"Nickel. దీని symbol capital N, small I. Atomic number twenty-eight, atomic mass fifty-nine. ఇది ఒక transition metal, solid రూపంలో ఉంటుంది. దీన్ని coins లో, stainless steel లో వాడతారు.","Nickel, this symbol capital N small i, Atomic number 28, Atomic mass 59. This is a transition metal in a solid form. They are used in stainless steel coins."
+680,680.mp3,01:11:58.71,01:12:15.30,16.59,"Copper, అంటే రాగి. దీని symbol capital C, small U. Atomic number twenty-nine, atomic mass sixty-three point five. ఇది ఒక transition metal, solid రూపంలో ఉంటుంది. మన ఇంట్లో దాదాపు ప్రతి wire లో current ని మోసుకెళ్ళేది ఇదే.","Copper means Ragi. This symbol is capital C, small U. Atomic number 29. Atomic mass 63.5. This is a transition metal in a solid form. We don't have current in every wire in our house."
+681,681.mp3,01:12:15.81,01:12:29.85,14.04,"Zinc. దీని symbol capital Z, small N. Atomic number thirty, atomic mass sixty-five. ఇది ఒక transition metal, solid రూపంలో ఉంటుంది. దీని పూత వేస్తే, iron కి తుప్పు పట్టదు.","Zinc. This is symbol capital Z, small n, atomic number 30, atomic mass 65. This is a transition metal, it is in solid form. If you put this flower, iron will not get burnt."
+682,682.mp3,01:12:30.39,01:12:39.27,8.88,"Hydrogen atom లో ఒక proton, ఒక electron ఉంటాయి. Neutrons అసలు ఉండవు. ఒకే shell లో ఉండే electrons, ఒకటి.","Hydrogen atom loo, oka proton, oka electron unti, neutrons asalu undau, oke shell loo unda electrons oka t."
+683,683.mp3,01:12:39.85,01:12:47.41,7.56,"Helium atom లో రెండు protons, రెండు neutrons, రెండు electrons ఉంటాయి. ఒకే shell లో ఉండే electrons, రెండు.","Calium atoms have two protons, two neutrons, two electrons. Okay, Shells have two electrons."
+684,684.mp3,01:12:47.98,01:12:58.02,10.04,"Lithium atom లో మూడు protons, నాలుగు neutrons, మూడు electrons ఉంటాయి. వరుసగా ఒక్కో shell లో ఉండే electrons, రెండు, ఒకటి.","Lithium atom has 3 protons, 4 neutrons and 3 electrons."
+685,685.mp3,01:12:58.61,01:13:08.62,10.01,"Beryllium atom లో నాలుగు protons, ఐదు neutrons, నాలుగు electrons ఉంటాయి. వరుసగా ఒక్కో shell లో ఉండే electrons, రెండు, రెండు.","Beryllium atoms have 4 protons, 5 neutrons and 4 electrons."
+686,686.mp3,01:13:09.18,01:13:18.58,9.40,"Boron atom లో ఐదు protons, ఆరు neutrons, ఐదు electrons ఉంటాయి. వరుసగా ఒక్కో shell లో ఉండే electrons, రెండు, మూడు.","In the boron atom, there are 5 protons, 6 neutrons, 5 electrons. In a single shell, there are 2-3 electrons."
+687,687.mp3,01:13:19.11,01:13:28.45,9.34,"Carbon atom లో ఆరు protons, ఆరు neutrons, ఆరు electrons ఉంటాయి. వరుసగా ఒక్కో shell లో ఉండే electrons, రెండు, నాలుగు.","Carbon atoms have 6 protons, 6 neutrons, 6 electrons."
+688,688.mp3,01:13:29.02,01:13:39.36,10.35,"Nitrogen atom లో ఏడు protons, ఏడు neutrons, ఏడు electrons ఉంటాయి. వరుసగా ఒక్కో shell లో ఉండే electrons, రెండు, ఐదు.","Nitrogen atom has 7 protons, 7 neutrons, 7 electrons."
+689,689.mp3,01:13:39.90,01:13:50.78,10.88,"Oxygen atom లో ఎనిమిది protons, ఎనిమిది neutrons, ఎనిమిది electrons ఉంటాయి. వరుసగా ఒక్కో shell లో ఉండే electrons, రెండు, ఆరు.","Oxygen atom, any of the protons, any of the neutrons, any of the electrons, are present."
+690,690.mp3,01:13:51.40,01:14:01.10,9.70,"Fluorine atom లో తొమ్మిది protons, పది neutrons, తొమ్మిది electrons ఉంటాయి. వరుసగా ఒక్కో shell లో ఉండే electrons, రెండు, ఏడు.","Flour in atom, 90 protons, 10 neutrons, 90 electrons, are present."
+691,691.mp3,01:14:01.65,01:14:12.26,10.61,"Neon atom లో పది protons, పది neutrons, పది electrons ఉంటాయి. వరుసగా ఒక్కో shell లో ఉండే electrons, రెండు, ఎనిమిది.","Neon atoms have 10 protons, 10 neutrons, 10 electrons."
+692,692.mp3,01:14:12.77,01:14:23.90,11.13,"Sodium atom లో పదకొండు protons, పన్నెండు neutrons, పదకొండు electrons ఉంటాయి. వరుసగా ఒక్కో shell లో ఉండే electrons, రెండు, ఎనిమిది, ఒకటి.","Sodium atoms contain 12 protons, 12 neutrons and 12 electrons."
+693,693.mp3,01:14:24.45,01:14:35.55,11.09,"Magnesium atom లో పన్నెండు protons, పన్నెండు neutrons, పన్నెండు electrons ఉంటాయి. వరుసగా ఒక్కో shell లో ఉండే electrons, రెండు, ఎనిమిది, రెండు.","Magnesium atoms have 12 protons, 12 neutrons, 12 electrons. They are 2 electrons in one shell."
+694,694.mp3,01:14:36.07,01:14:47.02,10.95,"Aluminium atom లో పదమూడు protons, పద్నాలుగు neutrons, పదమూడు electrons ఉంటాయి. వరుసగా ఒక్కో shell లో ఉండే electrons, రెండు, ఎనిమిది, మూడు.","Aluminium atoms have 13 protons, 14 neutrons and 13 electrons."
+695,695.mp3,01:14:47.57,01:14:58.78,11.21,"Silicon atom లో పద్నాలుగు protons, పద్నాలుగు neutrons, పద్నాలుగు electrons ఉంటాయి. వరుసగా ఒక్కో shell లో ఉండే electrons, రెండు, ఎనిమిది, నాలుగు.","Silicon atoms contain 14 protons, 14 neutrons, 14 electrons. And each cell contains 2 electrons."
+696,696.mp3,01:14:59.36,01:15:10.74,11.38,"Phosphorus atom లో పదిహేను protons, పదహారు neutrons, పదిహేను electrons ఉంటాయి. వరుసగా ఒక్కో shell లో ఉండే electrons, రెండు, ఎనిమిది, ఐదు.","There are 15 protons, 16 neutrons and 15 electrons in a phosphorus atom. There are 2 electrons in a single shell."
+697,697.mp3,01:15:10.87,01:15:22.02,11.15,"Sulphur atom లో పదహారు protons, పదహారు neutrons, పదహారు electrons ఉంటాయి. వరుసగా ఒక్కో shell లో ఉండే electrons, రెండు, ఎనిమిది, ఆరు.","Sulfur atoms have 16 protons, 16 neutrons, 16 electrons. And the electrons in one shell are 2 Nm6."
+698,698.mp3,01:15:22.56,01:15:34.35,11.80,"Chlorine atom లో పదిహేడు protons, పందొమ్మిది neutrons, పదిహేడు electrons ఉంటాయి. వరుసగా ఒక్కో shell లో ఉండే electrons, రెండు, ఎనిమిది, ఏడు.","Chlorine atom, 17 protons, 19 neutrons, 17 electrons, 2, anymedy, 7."
+699,699.mp3,01:15:34.86,01:15:46.87,12.01,"Argon atom లో పద్దెనిమిది protons, ఇరవై రెండు neutrons, పద్దెనిమిది electrons ఉంటాయి. వరుసగా ఒక్కో shell లో ఉండే electrons, రెండు, ఎనిమిది, ఎనిమిది.","Argon atom lo 15 midi protons, 22 neutrons, 15 midi electrons, varusaga okko shell lo unde electrons, 2, any midi, any midi."
+700,700.mp3,01:15:47.42,01:15:59.74,12.32,"Potassium atom లో పందొమ్మిది protons, ఇరవై neutrons, పందొమ్మిది electrons ఉంటాయి. వరుసగా ఒక్కో shell లో ఉండే electrons, రెండు, ఎనిమిది, ఎనిమిది, ఒకటి.","Potassium atoms contain 19 protons, 20 neutrons and 19 electrons."
+701,701.mp3,01:16:00.31,01:16:12.04,11.73,"Calcium atom లో ఇరవై protons, ఇరవై neutrons, ఇరవై electrons ఉంటాయి. వరుసగా ఒక్కో shell లో ఉండే electrons, రెండు, ఎనిమిది, ఎనిమిది, రెండు.","Calcium atom contains 20 protons, 20 neutrons, 20 electrons."
+702,702.mp3,01:16:12.54,01:16:24.96,12.42,"Scandium atom లో ఇరవై ఒక్క protons, ఇరవై నాలుగు neutrons, ఇరవై ఒక్క electrons ఉంటాయి. వరుసగా ఒక్కో shell లో ఉండే electrons, రెండు, ఎనిమిది, తొమ్మిది, రెండు.","Scandium atoms have 21 protons, 24 neutrons, and 21 electrons."
+703,703.mp3,01:16:25.51,01:16:38.26,12.75,"Titanium atom లో ఇరవై రెండు protons, ఇరవై ఆరు neutrons, ఇరవై రెండు electrons ఉంటాయి. వరుసగా ఒక్కో shell లో ఉండే electrons, రెండు, ఎనిమిది, పది, రెండు.","Titanium atom has 22 protons, 26 neutrons and 22 electrons."
+704,704.mp3,01:16:38.77,01:16:52.05,13.28,"Vanadium atom లో ఇరవై మూడు protons, ఇరవై ఎనిమిది neutrons, ఇరవై మూడు electrons ఉంటాయి. వరుసగా ఒక్కో shell లో ఉండే electrons, రెండు, ఎనిమిది, పదకొండు, రెండు.","Vanadium atom has 23 protons, 20 N, 23 electrons."
+705,705.mp3,01:16:52.63,01:17:05.92,13.29,"Chromium atom లో ఇరవై నాలుగు protons, ఇరవై ఎనిమిది neutrons, ఇరవై నాలుగు electrons ఉంటాయి. వరుసగా ఒక్కో shell లో ఉండే electrons, రెండు, ఎనిమిది, పదమూడు, ఒకటి.","Chromium atom has 24 protons, 28 neutrons, 24 electrons."
+706,706.mp3,01:17:06.45,01:17:18.70,12.24,"Manganese atom లో ఇరవై ఐదు protons, ముప్పై neutrons, ఇరవై ఐదు electrons ఉంటాయి. వరుసగా ఒక్కో shell లో ఉండే electrons, రెండు, ఎనిమిది, పదమూడు, రెండు.","Manganese atoms have 25 protons, 30 neutrons, 25 electrons."
+707,707.mp3,01:17:19.26,01:17:31.51,12.24,"Iron atom లో ఇరవై ఆరు protons, ముప్పై neutrons, ఇరవై ఆరు electrons ఉంటాయి. వరుసగా ఒక్కో shell లో ఉండే electrons, రెండు, ఎనిమిది, పద్నాలుగు, రెండు.","In the Ayeran Atom, there are 26 protons, 30 neutrons and 26 electrons. The electrons in one shell are 2, on which they are 14 and 2."
+708,708.mp3,01:17:32.07,01:17:45.19,13.11,"Cobalt atom లో ఇరవై ఏడు protons, ముప్పై రెండు neutrons, ఇరవై ఏడు electrons ఉంటాయి. వరుసగా ఒక్కో shell లో ఉండే electrons, రెండు, ఎనిమిది, పదిహేను, రెండు.","Cobalt atom has 27 protons, 32 neutrons, and 27 electrons."
+709,709.mp3,01:17:45.75,01:17:59.14,13.39,"Nickel atom లో ఇరవై ఎనిమిది protons, ముప్పై ఒక్క neutrons, ఇరవై ఎనిమిది electrons ఉంటాయి. వరుసగా ఒక్కో shell లో ఉండే electrons, రెండు, ఎనిమిది, పదహారు, రెండు.","In the nickel atom, there are 28 protons, 31 neutrons and 28 electrons. The electrons in one shell are 2, 8, 16, and 2."
+710,710.mp3,01:17:59.26,01:18:12.31,13.05,"Copper atom లో ఇరవై తొమ్మిది protons, ముప్పై ఐదు neutrons, ఇరవై తొమ్మిది electrons ఉంటాయి. వరుసగా ఒక్కో shell లో ఉండే electrons, రెండు, ఎనిమిది, పద్దెనిమిది, ఒకటి.","In copper atoms, there are 29 protons, 35 neutrons and 29 electrons. The electrons in one shell are 2, 8, 10, and 1."
+711,711.mp3,01:18:12.85,01:18:24.34,11.48,"Zinc atom లో ముప్పై protons, ముప్పై ఐదు neutrons, ముప్పై electrons ఉంటాయి. వరుసగా ఒక్కో shell లో ఉండే electrons, రెండు, ఎనిమిది, పద్దెనిమిది, రెండు.","Zinc atom has 30 protons, 35 neutrons and 30 electrons."
+712,712.mp3,01:18:24.89,01:18:28.31,3.43,Fantastic! నువ్వు మూడు stars గెలిచావు!,Fantastic! You won three stars.
+713,713.mp3,01:18:28.85,01:18:32.02,3.16,Great work! నీకు రెండు stars వచ్చాయి!,Great work! You got two stars.
+714,714.mp3,01:18:32.55,01:18:38.91,6.36,మంచి ప్రయత్నం! నీకు ఒక star వచ్చింది. మళ్ళీ ఆడి ఇంకా ఎక్కువ stars గెలుచుకో!,"Manchiprayatnam, neku oka star ochindi. Malli aadi inka ekwa stars kellichko."
+715,715.mp3,01:18:39.44,01:18:43.56,4.12,"Practice చేస్తూ ఉండు, నువ్వు తప్పకుండా ఇంకా బాగా చేస్తావు!",Practice and you will do well.
+716,716.mp3,01:18:44.06,01:18:45.23,1.16,"మొత్తం ప్రశ్నలు,",Mottam Prashnelu
+717,717.mp3,01:18:45.75,01:18:48.43,2.68,"మొదటిసారే నువ్వు correct గా చెప్పినవి,",First time you said correctly
+718,718.mp3,01:18:49.02,01:18:51.50,2.48,"వాటిలో నువ్వు correct గా చెప్పినవి,",What you have said correctly
+719,719.mp3,01:18:52.06,01:18:54.23,2.16,నువ్వు superstar scientist వి!,You are Superstar Scientist V.
+720,720.mp3,01:18:54.77,01:18:57.18,2.41,"Great work, చాలా బాగా చేశావు!",Great work!
+721,721.mp3,01:18:57.75,01:19:00.53,2.78,"మంచి ప్రయత్నం, ఇంకొంచెం practice చెయ్యి!","Manchi prayatnam, inkoncham praktis chahi."
+722,722.mp3,01:19:01.12,01:19:04.41,3.30,"Practice చేస్తూనే ఉండు, తప్పకుండా వస్తుంది!",Practice is the only way. It will come without any mistake.
+723,723.mp3,01:19:04.95,01:19:12.19,7.24,"ప్రతి జవాబు ఎందుకు correct, ఎందుకు wrong అని వినాలంటే, అన్ని వివరణలు విను అనే button ని tap చెయ్యి.",Tap the button to hear all the answers and why they are correct and why they are wrong.
+724,724.mp3,01:19:12.78,01:19:14.47,1.69,"నువ్వు ఎంచుకున్న జవాబు,",You and the answer you have
+725,725.mp3,01:19:15.03,01:19:15.56,0.53,అది correct!,Adi correct.
+726,726.mp3,01:19:16.16,01:19:18.92,2.76,"అది correct కాదు. సరైన జవాబు,",That's not correct. I'll answer you in a minute.

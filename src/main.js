@@ -11,10 +11,10 @@ import { initTheme } from './theme.js';
 import { t, getLang } from './i18n.js';
 import { checkServerKeys } from './settings.js';
 import { openSettings } from './settingsPanel.js';
-import { narrate, narrateAll, hush, sayOption } from './narrate.js';
+import { narrate, narrateAll, hush, sayOption, isSpeaking } from './narrate.js';
 import { GAMES, LAB, GAME1, GAME3, GAME4, GAME5, LATIN_BOARDS } from './data/questions.js';
 import { LESSONS, HOW, MODES } from './data/lessons.js';
-import { explainAll, questionText, optionNote } from './data/notes.js';
+import { explainAll, questionText, optionNote, noteClip } from './data/notes.js';
 import { progress, saveResult, totalXp, totalStars, starsFor } from './state.js';
 import { Session } from './games/session.js';
 import { mountQuiz } from './games/quiz.js';
@@ -105,7 +105,7 @@ function homeScreen() {
     if (!alive) return;
     const host = el.querySelector('.home-belt');
     host.innerHTML = '';
-    unmount = mod.mountHome(host, { games, images, strings, onPlay: id => { audio.start(); openGame(id); }, onPeek: g => narrate(`${g.name}. ${g.description}`) });
+    unmount = mod.mountHome(host, { games, images, strings, onPlay: id => { audio.start(); openGame(id); }, onPeek: g => narrate(`${g.name}. ${g.description}`, { clips: [`peek:${g.id}`] }) });
     if (!tourDone() && !location.hash) setTimeout(() => { if (alive) startTour(HOME_TOUR); }, 900);
   });
   return { el, destroy() { alive = false; unmount?.(); } };
@@ -149,21 +149,22 @@ function intro(g, startMode = 'learn') {
   document.body.appendChild(m);
   m.querySelector('.mbtn.primary').focus({ preventScroll: true });
   const howLine = () => `${t(g.title)}. ${t(g.sub)} ${t('How to play.')} ${HOW[g.id].map(x => t(x)).join(' ')} ${isQuiz ? t('Choose Play while you learn, or Test your knowledge.') : ''}`;
-  narrate(howLine());
+  const sayHow = () => narrate(howLine(), { clips: [`peek:${g.id}`, `how:${g.id}`, ...(isQuiz ? ['how:mode'] : [])] });
+  sayHow();
   const close = () => { hush(); m.classList.add('out'); setTimeout(() => m.remove(), 220); removeEventListener('keydown', esc); };
   const esc = e => { if (e.key === 'Escape') close(); };
   addEventListener('keydown', esc);
   m.addEventListener('click', e => {
     if (e.target === m || e.target.closest('.m-close')) { audio.tap(); close(); return; }
     const a = e.target.closest('[data-a]')?.dataset.a;
-    if (a === 'listen') { audio.start(); narrate(howLine()); return; }
+    if (a === 'listen') { audio.start(); sayHow(); return; }
     if (a === 'lesson') { audio.start(); hush(); lesson(g, () => intro(g, mode)); m.remove(); return; }
     const mc = e.target.closest('.mode-card');
     if (mc) {
       mode = mc.dataset.mode; audio.tap();
       m.querySelectorAll('.mode-card').forEach(x => x.classList.toggle('on', x === mc));
       rule();
-      narrate(`${t(MODES[mode].title)}. ${t(MODES[mode].text)}`);
+      narrate(`${t(MODES[mode].title)}. ${t(MODES[mode].text)}`, { clips: [`mode:${mode}`] });
       return;
     }
     const b = e.target.closest('.mbtn[data-n]'); if (!b) return;
@@ -198,7 +199,7 @@ function lesson(g, back) {
     m.querySelectorAll('.ls-dots i').forEach((d, j) => d.classList.toggle('on', j === k));
     $('[data-a=next]').innerHTML = k === slides.length - 1 ? `${icon('play')} ${t('Start playing')}` : `${t('Next')} ${icon('next')}`;
     $('[data-a=play]').innerHTML = playing ? `${icon('pause')} ${t('Pause')}` : `${icon('listen')} ${t('Listen')}`;
-    if (playing) narrate(`${t(sl.title)}. ${t(sl.text)}`).then(done => { if (done && playing && m.isConnected && k < slides.length - 1) { k++; show(); } });
+    if (playing) narrate(`${t(sl.title)}. ${t(sl.text)}`, { clips: [`lesson:${g.id}:${k}`] }).then(done => { if (done && playing && m.isConnected && k < slides.length - 1) { k++; show(); } });
   };
   const close = () => { hush(); m.remove(); back?.(); };
   m.addEventListener('click', e => {
@@ -297,7 +298,8 @@ function resultsScreen(g, s, st, quick) {
     fireworks(st + 3);
     rain(st >= 2 ? 200 : 90);
     banner(t('{n} / 3 stars', { n: st }), msg);
-    narrate(`${t(SAY(st))} ${t('You got {a} out of {b} right the first time.', { a: s.firstTry, b: s.total })}`);
+    narrate(`${t(SAY(st))} ${t('You got {a} out of {b} right the first time.', { a: s.firstTry, b: s.total })}`,
+      { clips: [`say:${st}`, 'score:total', `n:${s.total}`, 'score:first', `n:${s.firstTry}`] });
   }, 350);
   el.querySelector('.res-btns').addEventListener('click', e => {
     const b = e.target.closest('button'); if (!b) return;
@@ -319,12 +321,17 @@ function reviewScreen(g, answers, st, quick) {
   const cardLines = (a, n) => {
     const q = questionText(a.item);
     const chose = a.item.key != null ? a.choice : sayOption(t(a.choice));
-    const lines = [`${t('Question {n}', { n })}. ${q}`, t('You chose {x}.', { x: chose })];
-    if (a.correct) lines.push(`${t('That is correct.')} ${t(a.item.w)}`);
+    const pad = a.item.key != null, why = `why:${a.item.id}`;
+    const lines = [
+      { text: `${t('Question {n}', { n })}. ${q}`, clips: ['q', `n:${n}`, `ask:${a.item.id}`] },
+      // a wrong number typed on the keypad has no recording, so Telugu leaves this line out (it is on the card)
+      { text: t('You chose {x}.', { x: chose }), clips: pad && !a.correct ? [] : ['review:chose', pad ? `ans:${ansText(a)}` : `opt:${a.choice}`] },
+    ];
+    if (a.correct) lines.push({ text: `${t('That is correct.')} ${t(a.item.w)}`, clips: ['review:yes', why] });
     else {
-      lines.push(t('That is not correct. The right answer is {a}.', { a: a.item.key != null ? ansText(a) : sayOption(t(a.item.a)) }));
-      if (a.item.key == null) lines.push(optionNote(a.item, a.choice));
-      lines.push(t(a.item.w));
+      lines.push({ text: t('That is not correct. The right answer is {a}.', { a: pad ? ansText(a) : sayOption(t(a.item.a)) }), clips: ['review:no', pad ? `ans:${ansText(a)}` : `opt:${a.item.a}`] });
+      if (!pad) lines.push({ text: optionNote(a.item, a.choice), clips: [noteClip(a.item, a.choice)] });
+      lines.push({ text: t(a.item.w), clips: [why] });
     }
     return lines;
   };
@@ -361,12 +368,13 @@ function reviewScreen(g, answers, st, quick) {
   const cards = [...el.querySelectorAll('.rev-card')];
   let listening = false;
   const mark = k => cards.forEach((c, j) => { c.classList.toggle('reading', j === k); if (j === k) c.scrollIntoView({ block: 'center', behavior: 'smooth' }); });
+  const scoreClips = ['score:total', `n:${answers.length}`, 'score:right', `n:${right}`, `msg:${st}`];
   async function listenAll() {
     listening = true;
     const btn = el.querySelector('[data-a=listen]');
     btn.innerHTML = `${icon('stop')} ${t('Stop')}`;
     const lines = [], owner = [];
-    lines.push(`${t('You got {a} out of {b} correct.', { a: right, b: answers.length })} ${msg}.`); owner.push(-1);
+    lines.push({ text: `${t('You got {a} out of {b} correct.', { a: right, b: answers.length })} ${msg}.`, clips: scoreClips }); owner.push(-1);
     answers.forEach((a, k) => cardLines(a, k + 1).forEach(l => { lines.push(l); owner.push(k); }));
     await narrateAll(lines, { onitem: n => { if (owner[n] >= 0) mark(owner[n]); } });
     listening = false; mark(-1);
@@ -385,7 +393,7 @@ function reviewScreen(g, answers, st, quick) {
   el.querySelector('.back').onclick = () => { audio.tap(); go(homeScreen); };
   setTimeout(() => {
     if (st >= 2) { audio.win(); fireworks(st + 2); }
-    narrate(`${t('You got {a} out of {b} correct.', { a: right, b: answers.length })} ${msg}. ${t('Tap Listen to all explanations to hear why each answer is right or wrong.')}`);
+    narrate(`${t('You got {a} out of {b} correct.', { a: right, b: answers.length })} ${msg}. ${t('Tap Listen to all explanations to hear why each answer is right or wrong.')}`, { clips: [...scoreClips, 'review:listen'] });
   }, 400);
   return { el, destroy() { hush(); } };
 }
@@ -411,7 +419,7 @@ function labScreen() {
 let greeted = false;
 const unlock = () => {
   audio.start();
-  if (!greeted) { greeted = true; setTimeout(() => { if (!tourRunning() && tourDone()) narrate(t('Welcome to Smart Science Lab! Pick a game from the belt.')); }, 300); }
+  if (!greeted) { greeted = true; setTimeout(() => { if (!tourRunning() && tourDone() && !isSpeaking()) narrate(t('Welcome to Smart Science Lab! Pick a game from the belt.'), { clips: ['welcome'] }); }, 300); }
 };
 document.addEventListener('pointerdown', unlock, { once: true, capture: true });
 document.addEventListener('keydown', unlock, { once: true, capture: true });

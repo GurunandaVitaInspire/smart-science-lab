@@ -1,0 +1,105 @@
+మొదటి అక్షరం మాత్రమే capital లో ఉండాలి, రెండో అక్షరం ఎప్పుడూ small లోనే ఉండాలి. సరైన symbol,
+
+Symbol ఎప్పుడూ capital అక్షరంతోనే మొదలవ్వాలి. సరైన symbol,
+
+ఒకే అక్షరం ఉన్న symbol ని ఎప్పుడూ capital లోనే రాయాలి. సరైన symbol,
+
+Capital, small అక్షరాలు తారుమారు అయ్యాయి. మొదటిది capital, రెండోది small ఉండాలి. సరైన symbol,
+
+ఈ symbol ఏ element కీ లేదు. సరైన symbol,
+
+Helium కి atomic number two. మనం అడిగింది అది కాదు.
+
+Lithium కి atomic number three. మనం అడిగింది అది కాదు.
+
+Oxygen కి atomic number eight. మనం అడిగింది అది కాదు.
+
+Capital H అనేది Hydrogen symbol. అది వేరే element.
+
+Beryllium కి atomic number four. మనం అడిగింది అది కాదు.
+
+Boron కి atomic number five. మనం అడిగింది అది కాదు.
+
+Carbon కి atomic number six. మనం అడిగింది అది కాదు.
+
+Capital B, small R అనేది Bromine symbol. అది వేరే element.
+
+Nitrogen కి atomic number seven. మనం అడిగింది అది కాదు.
+
+Twelve అనేది Carbon కి atomic mass, atomic number కాదు.
+
+Capital N, small I అనేది Nickel symbol. అది వేరే element.
+
+Capital N, small E అనేది Neon symbol. అది వేరే element.
+
+Fluorine కి atomic number nine. మనం అడిగింది అది కాదు.
+
+Capital F, small L అనేది Flerovium symbol. అది వేరే element.
+
+Capital F, small E అనేది Iron symbol. అది వేరే element.
+
+Sodium కి atomic number eleven. మనం అడిగింది అది కాదు.
+
+Capital M, small N అనేది Manganese symbol. అది వేరే element.
+
+Magnesium కి atomic number twelve. మనం అడిగింది అది కాదు.
+
+Silicon కి atomic number fourteen. మనం అడిగింది అది కాదు.
+
+Twenty-seven అనేది Aluminium కి atomic mass, atomic number కాదు.
+
+Silver కి symbol ఇది కాదు. దాని symbol, capital A, small G.
+
+Sulphur కి symbol ఇది కాదు. దాని symbol, capital S.
+
+Sodium కి symbol ఇది కాదు. దాని symbol, capital N, small A.
+
+Sulphur కి atomic number sixteen. మనం అడిగింది అది కాదు.
+
+Thirty-one అనేది Phosphorus కి atomic mass, atomic number కాదు.
+
+Phosphorus కి atomic number fifteen. మనం అడిగింది అది కాదు.
+
+Chlorine కి atomic number seventeen. మనం అడిగింది అది కాదు.
+
+Capital C అనేది Carbon symbol. అది వేరే element.
+
+Potassium కి atomic number nineteen. మనం అడిగింది అది కాదు.
+
+Calcium కి atomic number twenty. మనం అడిగింది అది కాదు.
+
+Capital P అనేది Phosphorus symbol. అది వేరే element.
+
+Capital P, small O అనేది Polonium symbol. అది వేరే element.
+
+Titanium కి atomic number twenty-two. మనం అడిగింది అది కాదు.
+
+Tungsten కి symbol ఇది కాదు. దాని symbol, capital W.
+
+Titanium కి symbol ఇది కాదు. దాని symbol, capital T, small I.
+
+Chromium కి symbol ఇది కాదు. దాని symbol, capital C, small R.
+
+Vanadium కి atomic number twenty-three. మనం అడిగింది అది కాదు.
+
+Manganese కి atomic number twenty-five. మనం అడిగింది అది కాదు.
+
+Iron కి atomic number twenty-six. మనం అడిగింది అది కాదు.
+
+Capital M, small G అనేది Magnesium symbol. అది వేరే element.
+
+Fluorine కి symbol ఇది కాదు. దాని symbol, capital F.
+
+Lead కి symbol ఇది కాదు. దాని symbol, capital P, small B.
+
+Copper కి symbol ఇది కాదు. దాని symbol, capital C, small U.
+
+Cobalt కి atomic number twenty-seven. మనం అడిగింది అది కాదు.
+
+Copper కి atomic number twenty-nine. మనం అడిగింది అది కాదు.
+
+Zinc కి atomic number thirty. మనం అడిగింది అది కాదు.
+
+Calcium కి symbol ఇది కాదు. దాని symbol, capital C, small A.
+
+Cobalt కి symbol ఇది కాదు. దాని symbol, capital C, small O.

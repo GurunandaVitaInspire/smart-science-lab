@@ -1,6 +1,6 @@
 // Score, streak and all the "reactions" (sound, voice, particles, banners)
 // shared by every game.
-import { audio, cheer, streakCheer, wrongLine, learnLine } from '../audio.js';
+import { audio, line } from '../audio.js';
 import { t } from '../i18n.js';
 import { burst, floatText, banner, flash, rain, centerOf, shake } from '../fx.js';
 import { pulse, setWarp } from '../three/engine.js';
@@ -15,6 +15,7 @@ export class Session {
     this.streak = 0;
     this.bestStreak = 0;
     this.firstTry = 0;
+    this.misses = 0; // wrong answers in a row
     this.render();
   }
 
@@ -30,9 +31,10 @@ export class Session {
 
   bump(el) { el.classList.remove('bump'); void el.offsetWidth; el.classList.add('bump'); }
 
-  /** First-try correct answer: points + celebration. */
+  /** First-try correct answer: points + celebration. Returns { pts, lead }: the points and a cheer to say. */
   correct(fromEl, opts = {}) {
     this.streak++;
+    this.misses = 0;
     this.bestStreak = Math.max(this.bestStreak, this.streak);
     this.firstTry++;
     const bonus = this.streak >= 5 ? 10 : this.streak >= 3 ? 5 : 0;
@@ -49,34 +51,31 @@ export class Session {
       banner(t('{n} in a row', { n: this.streak }), this.streak >= 5 ? t('Unstoppable · +10 bonus each') : t('On fire · +5 bonus each'));
       rain(120);
       setWarp(1.5);
-      if (!opts.quiet) audio.say(streakCheer());
-    } else {
-      audio.correct();
-      if (!opts.quiet) audio.say(cheer());
-    }
+    } else audio.correct();
     audio.setIntensity(this.streak >= 3 ? 1 : 0);
     if (this.hud) { this.bump(this.hud.scoreBox); if (this.streak >= 3) this.bump(this.hud.streakBox); }
     this.render();
-    return pts;
+    return { pts, lead: line(milestone ? 'streak' : 'cheer') };
   }
 
-  /** Wrong answer: no points, streak lost, show the right answer. */
-  wrong(el, opts = {}) {
+  /** Wrong answer: no points, streak lost, show the right answer. Returns an opener to say. */
+  wrong(el) {
     if (this.streak >= 3) banner(t('Streak lost'), t('Keep going, you can do it!'), 'soft');
     this.streak = 0;
+    this.misses++;
     audio.setIntensity(0);
     audio.wrong();
     if (el) shake(el);
     flash('bad');
-    if (!opts.quiet) audio.say(opts.line || wrongLine());
     this.render();
+    return line('wrong');
   }
 
-  /** The child fixed the answer after seeing it: encourage, no points. */
-  learned(el, opts = {}) {
+  /** The child fixed the answer after seeing it: encourage, no points. Returns a line to say. */
+  learned(el) {
     audio.learn();
     if (el) { const [x, y] = centerOf(el); burst(x, y, { count: 16, speed: 5, colors: ['#93c5fd', '#c4b5fd', '#ffffff'] }); }
-    if (!opts.quiet) audio.say(learnLine());
+    return line('known');
   }
 
   step() { this.done++; this.render(); }

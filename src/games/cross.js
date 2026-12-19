@@ -1,14 +1,14 @@
 // Game 4: Criss-Cross. Drag each valency across to the other ion, add brackets,
 // cut down, then build the formula. The 3D stage shows the ions joining.
 import { icon } from '../icons.js';
-import { audio } from '../audio.js';
+import { audio, progressLine } from '../audio.js';
 import { F, h, autoNext } from '../ui.js';
 import { banner } from '../fx.js';
 import { Stage } from '../three/engine.js';
 import { compoundModel } from '../three/models.js';
 import { IONS } from '../data/questions.js';
 import { t } from '../i18n.js';
-import { narrate, hush, sayFormula, readAloud } from '../narrate.js';
+import { narrate, narrateAll, hush, sayFormula, readAloud } from '../narrate.js';
 
 const plain = html => String(html).replace(/<[^>]+>/g, '');
 const compound = (c, a) => `${t(c.n)} ${t(a.n.toLowerCase())}`;
@@ -62,7 +62,7 @@ export function mountCross(body, { items, session, onDone }) {
   // every message is shown and read aloud (formulas are spelt out); clips: its recorded Telugu
   const say = (kind, html, clips, spoken) => { UI.fb.hidden = false; UI.fb.className = 'feedback ' + kind; UI.fb.innerHTML = `<div class="fb-text"><div class="fb-head">${html}</div></div>`; narrate(spoken ?? plain(html), { clips }); };
   function wrong(html, hintEl, clip, spoken) {
-    if (!S.wrong) session.wrong(null, { quiet: true });
+    if (!S.wrong) session.wrong(null);
     else audio.wrong();
     S.wrong = true;
     say('bad', icon('x') + ' ' + html, [clip], spoken);
@@ -100,7 +100,8 @@ export function mountCross(body, { items, session, onDone }) {
     const intro = t('Make the formula of {name}', { name: compound(cur.cat, cur.an) }) + '. ' +
       t('{ion} has valency {v}.', { ion: sayFormula(cur.cat.s + '^' + cur.cat.c), v: cur.cat.v }) + ' ' + t('{ion} has valency {v}.', { ion: sayFormula(cur.an.s + '^' + cur.an.c), v: cur.an.v }) + ' ';
     const tip = cur.guide ? t('Drag each valency number along its glowing arrow to the other ion. (Or tap a number, then tap a box.)') : t('Drag each valency across to the other ion (criss-cross).');
-    say('', tip, [`make:${cur.catKey}+${cur.anKey}`, cur.guide ? 'tip:guide' : 'tip'], intro + tip);
+    const p = progressLine(idx, items.length);
+    say('', tip, [...(p ? p.clips : []), `make:${cur.catKey}+${cur.anKey}`, cur.guide ? 'tip:guide' : 'tip'], (p ? p.text + ' ' : '') + intro + tip);
     showStage(1, 1, false);
     requestAnimationFrame(arrows); setTimeout(arrows, 150);
   }
@@ -229,11 +230,11 @@ export function mountCross(body, { items, session, onDone }) {
       const fm = formulaOf(cur.cat, cur.an);
       showStage(fm.nc, fm.na, true);
       const name = compound(cur.cat, cur.an);
-      let head;
-      if (!S.wrong) { const pts = session.correct(qs('.xform'), { quiet: true }); head = `${icon('check')} ${t('Correct.')} ${t('{f} is {name}.', { f: `<b class="big-f">${F(fm.text)}</b>`, name })} <span class="pts">+${pts}</span>`; banner(F(fm.text), name, 'formula'); }
-      else { session.learned(qs('.xform'), { quiet: true }); head = `${icon('sparkles')} ${t('You fixed it.')} ${t('{f} is {name}.', { f: `<b class="big-f">${F(fm.text)}</b>`, name })} ${t('No points this time.')}`; }
-      const told = narrate(`${S.wrong ? t('You fixed it.') : t('Correct.')} ${t('{f} is {name}.', { f: sayFormula(fm.text), name })} ${t('Rule')}: ${t(cur.rule)}. ${t('The number 1 is not written.')}`,
-        { clips: [S.wrong ? 'x:fixed' : 'ok', `made:${cur.catKey}+${cur.anKey}`, 'x:one'] });
+      let head, lead;
+      if (!S.wrong) { const r = session.correct(qs('.xform')); lead = r.lead; const pts = r.pts; head = `${icon('check')} ${t('Correct.')} ${t('{f} is {name}.', { f: `<b class="big-f">${F(fm.text)}</b>`, name })} <span class="pts">+${pts}</span>`; banner(F(fm.text), name, 'formula'); }
+      else { lead = session.learned(qs('.xform')); head = `${icon('sparkles')} ${t('You fixed it.')} ${t('{f} is {name}.', { f: `<b class="big-f">${F(fm.text)}</b>`, name })} ${t('No points this time.')}`; }
+      const told = narrateAll([lead, { text: `${t('{f} is {name}.', { f: sayFormula(fm.text), name })} ${t('Rule')}: ${t(cur.rule)}. ${t('The number 1 is not written.')}`,
+        clips: [`made:${cur.catKey}+${cur.anKey}`, 'x:one'] }]);
       UI.fb.hidden = false; UI.fb.className = 'feedback ' + (S.wrong ? 'learn' : 'good');
       UI.fb.innerHTML = `<div class="fb-text"><div class="fb-head">${head}</div><div class="fb-why">${t('Rule')}: ${t(cur.rule)}. ${t('The number 1 is not written.')}</div></div><button class="next-btn">${idx + 1 >= items.length ? t('Finish') : t('Next')} ${icon('next')}</button>`;
       nextCtl = autoNext(UI.fb.querySelector('.next-btn'), readAloud() ? 2600 : S.wrong ? 9000 : 8000, () => { hush(); session.step(); next(); }, told);

@@ -1,7 +1,6 @@
 // Languages: English and Telugu.
 // Text is translated by its English wording: t('Next') → 'తదుపరి'. Built-in Telugu lives in
 // i18n/te.json (reviewed). Optionally Bhashini machine translation fills/overrides it.
-import TE from './i18n/te.json';
 import { settings, keyHeaders } from './settings.js';
 
 export const LANGS = { en: 'English', te: 'తెలుగు' };
@@ -9,8 +8,19 @@ let lang = (() => { try { return localStorage.getItem('ssl.lang') || 'en'; } cat
 const MT_KEY = 'ssl.mt.te.v1';
 let mt = (() => { try { return JSON.parse(localStorage.getItem(MT_KEY)) || {}; } catch { return {}; } })();
 
+// The Telugu text and its recorded-clip map load only when Telugu is used, so English visitors skip them.
+let TE = {}, TE_CLIPS = null;
+export async function loadLang(l) {
+  if (l !== 'te' || TE_CLIPS) return;
+  const [te, clips] = await Promise.all([import('./i18n/te.json'), import('./i18n/te-voice.json')]);
+  TE = te.default; TE_CLIPS = clips.default;
+}
+/** What each Telugu line plays: clip key → recorded clip numbers (null until Telugu is loaded). */
+export const teClips = () => TE_CLIPS;
+
 export const getLang = () => lang;
-export function setLang(l) {
+export async function setLang(l) {
+  await loadLang(l);
   lang = l;
   try { localStorage.setItem('ssl.lang', l); } catch { /* private mode */ }
   document.documentElement.lang = l;
@@ -34,6 +44,7 @@ export const catalog = () => Object.keys(TE);
 
 /** Fill the machine-translation cache from Bhashini for every known string. */
 export async function warmBhashini(onProgress) {
+  await loadLang('te');
   const todo = catalog().filter(s => !mt[s]);
   const size = 25;
   for (let k = 0; k < todo.length; k += size) {

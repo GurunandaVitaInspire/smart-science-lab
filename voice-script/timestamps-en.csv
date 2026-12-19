@@ -1,0 +1,743 @@
+﻿line,clip,start,end,seconds,match %,check,script,heard (automatic transcript)
+001,001.mp3,00:00:00.000,00:00:03.386,3.39,100,,Welcome to Smart Science Lab! Pick a game from the belt.,Welcome to Smart Science Lab. Pick a game from the belt.
+002,002.mp3,00:00:03.858,00:00:12.106,8.25,99,,"Hi, I'm Ravi! I'm your lab buddy. Today we will learn Atoms and Molecules by playing games. Let me show you around!","Hi, I am Ravi. I am your lab buddy. Today we will learn atoms and molecules by playing games. Let me show you around."
+003,003.mp3,00:00:12.576,00:00:20.983,8.41,100,,"The game belt. Every plate on this belt is a game. Hover to stop it, flick it to spin, and tap a plate to open it.","The game belt. Every plate on this belt is a game. Hover to stop it, flick it to spin and tap a plate to open it."
+004,004.mp3,00:00:21.460,00:00:28.358,6.90,100,,"Ring colours. The colour of a plate's ring tells you how hard the game is, from Explore to Challenge.",Ring colors. The color of a plate's ring tells you how hard the game is from explore to challenge.
+005,005.mp3,00:00:28.922,00:00:38.773,9.85,99,,"Five games. Element Quiz, Latin Names, Ions, Criss-Cross, and Laws and Masses. The stars you win in each game show here.","5 games, element quiz, Latin names, irons, crisscross, and laws and masses. The stars you win in each game show here."
+006,006.mp3,00:00:39.300,00:00:48.797,9.50,100,,"Element Lab. Open the Element Lab to spin all thirty elements in 3D: how they really look, and how their atoms are built.","Element Lab, open the Element Lab to spin all 30 elements in 3D how they really look and how their atoms are built."
+007,007.mp3,00:00:49.310,00:01:01.885,12.57,100,,"Two ways to play. Play while you learn explains every answer choice as you go. Test your knowledge lets you answer on your own, then explains every answer at the end.","Two ways to play, play while you learn, explains every answer choice as you go. Test your knowledge, lets you answer on your own, then explains every answer at the end."
+008,008.mp3,00:01:02.416,00:01:14.409,11.99,100,,"Your controls. Switch between English and Telugu, light and dark, and turn the music, sounds or my voice on and off. The gear opens Settings for voices.","Your controls switch between English and Telugu, light and dark and turn the music, sounds, Leda my voice on and off. The gear opens settings for voices."
+009,009.mp3,00:01:14.898,00:01:23.242,8.34,100,,"Let's play! Tap Start with elements, or pick any plate on the belt. You can call me again with the Guide button.","Let's play Tap Start with Elements, Leda pick any plate on the belt. You can call me again with the guide button."
+010,010.mp3,00:01:23.778,00:01:25.234,1.46,100,,"Have fun, scientist!","Have fun, scientist!"
+011,011.mp3,00:01:25.791,00:01:30.817,5.03,100,,"Hello! I am Ravi, your lab buddy. Let us learn chemistry together.","Hello, I am Ravi, your lab buddy. Let us learn chemistry together."
+012,012.mp3,00:01:31.302,00:01:37.664,6.36,100,,"Element Quiz. Names, symbols and atomic numbers of elements one to thirty.","element quiz, names, symbols and atomic numbers of elements 1 to 30."
+013,013.mp3,00:01:38.175,00:01:43.011,4.84,96,,Latin Names. Drag each element to its Latin name and symbol.,Letting names drag each element to its Latin name and symbol.
+014,014.mp3,00:01:43.534,00:01:48.245,4.71,97,,"Ions. Valency, name and formula of fourteen ions.","IONS, Valency, Name and Formula 14 IONS"
+015,015.mp3,00:01:48.740,00:01:55.071,6.33,100,,"Criss-Cross. Cross the valencies, add brackets, cut down and build the formula.","Criss -cross, cross the valencies, add brackets, cut down and build the formula."
+016,016.mp3,00:01:55.525,00:02:03.608,8.08,100,,"Laws and Masses. Conservation of mass, constant proportions, Dalton, atomicity and molecular mass.","Laws and masses, conservation of mass, constant proportions, Dalton, atomicity and molecular mass."
+017,017.mp3,00:02:04.103,00:02:11.689,7.59,100,,"Element Lab. Spin elements one to thirty in 3D: how the real element looks, and its atom.","Element Lab, Spin Elements 1 to 30 in 3D, how the real element looks and its atom."
+018,018.mp3,00:02:12.176,00:02:23.649,11.47,100,,How to play. Read the question about the element. Tap the right answer. Watch the capital and small letters. Answer to see the atom of the element in 3D.,How to play? Read the question about the element. Tap the right answer. Watch the capital and small letters. Answer to see the atom of the element in 3D.
+019,019.mp3,00:02:24.183,00:02:33.193,9.01,95,,"How to play. Drag a Latin name to its element. Or tap a name, then tap the box. Finish a board to win glitter stars.","How to play? Drag a Latin name to its element. Lay that tap a name, then tap the box. Finish a board to win glitter stars."
+020,020.mp3,00:02:33.695,00:02:51.159,17.46,97,,"How to play. Find the valency, name or formula of the ion. A red glow means a positive ion, called a cation. A blue glow means a negative ion, called an anion. Spin the 3D ion to see its atoms.",How to play? Find the valency. Name lay the formula of the ion. A red glow means a positive ion called a cate ion. A blue glow means a negative ion called an anion. Spin the 3D ion to see its atoms.
+021,021.mp3,00:02:51.698,00:03:04.931,13.23,98,,How to play. Drag each valency number across to the other ion. Add brackets for a group taken two or three times. Cut down if both numbers are the same. Tap Formula ready to make the compound.,How to play? Drag each valency number across to the other ion. Add brackets for a group taken 2 Leather 3 times. Cut down if both numbers are the same. Tap formula ready to make the compound.
+022,022.mp3,00:03:05.466,00:03:15.076,9.61,100,,How to play. Answer questions on the laws of chemistry. Some questions use a number keypad. Atomic masses are shown on the 3D models.,How to play? Answer questions on the laws of chemistry. Some questions use a number keypad. Atomic masses are shown on the 3D models.
+023,023.mp3,00:03:15.617,00:03:19.673,4.06,91,,"Choose Play while you learn, or Test your knowledge.","Choose play while you learn. Leatha, test your knowledge."
+024,024.mp3,00:03:20.198,00:03:29.957,9.76,98,,"Play while you learn. Get help at every question. After each answer, every choice is explained, aloud and in writing.","Play while you learn. Get help at every question. After each answer, every choice is explained, allowed and in writing."
+025,025.mp3,00:03:30.505,00:03:39.303,8.80,100,,"Test your knowledge. Choose one answer for each question with no hints. At the end, every answer is explained, right and wrong.","Test your knowledge. Choose one answer for each question with no hints. At the end, every answer is explained right and wrong."
+026,026.mp3,00:03:39.773,00:03:57.198,17.43,100,,"What is an element? An element is a pure substance made of only one kind of atom. Hydrogen, oxygen, iron and gold are elements. Scientists know one hundred and eighteen elements, and in this game you will learn the first thirty.","What is an element? An element is a pure substance made of only one kind of atom Hydrogen, oxygen, iron and gold are elements. Scientists know 118 elements and in this game you will learn the first 30"
+027,027.mp3,00:03:57.697,00:04:14.752,17.06,99,,"Atomic number. Every atom has protons in its centre, called the nucleus. The number of protons is the atomic number. Hydrogen has one proton, so its atomic number is one. Carbon has six, so its atomic number is six.","Atomic number. Every atom has protons in its center called the nucleus. The number of protons is the atomic number. Hydrogen has one proton, so its atomic number is one. Carbon has six, so its atomic number is six."
+028,028.mp3,00:04:15.214,00:04:32.074,16.86,100,,"Atomic number is not atomic mass. Do not mix up atomic number and atomic mass. Carbon has atomic number six but atomic mass twelve, because the mass also counts the neutrons. Many trick answers in this game are atomic masses.",Atomic number is not atomic mass. Do not mix up atomic number and atomic mass. Carbon has atomic number 6 but atomic mass 12 because the mass also counts the neutrons. Many trick answers in this game are atomic masses.
+029,029.mp3,00:04:32.585,00:04:51.802,19.22,98,,"Symbols. Each element has a short symbol of one or two letters. The first letter is always a capital letter. The second letter is always small. So sodium is capital N, small A. Never capital N, capital A, and never small n, small a.","symbols. Each element has a short symbol of one letter, two letters. The first letter is always a capital letter. The second letter is always small. So, sodium is capital N, small a, never capital N, capital A and never small n, small a."
+030,030.mp3,00:04:52.269,00:05:13.065,20.80,90,,"Symbols that look alike. Be careful! Capital C, small O is cobalt. But capital C, capital O is carbon monoxide, a compound of carbon and oxygen. Capital M, small G is magnesium, and capital M, small N is manganese. One small letter changes the whole element!","symbols that look alike. Be careful. C small o is cobalt. But C is carbon monoxide, a compound of carbon and oxygen. M small g is magnesium and M small n is manganese. One small letter changes the whole element."
+031,031.mp3,00:05:13.529,00:05:26.700,13.17,100,,"Let us play. Read each question, look at the real element in 3D, and pick the answer. After each answer you will see the atom of that element, with its protons, neutrons and electrons.","Let us play, read each question, look at the real element in 3D and pick the answer. After each answer you will see the atom of that element with its protons, neutrons and electrons."
+032,032.mp3,00:05:27.212,00:05:45.249,18.04,100,,"Why some symbols look strange. Most symbols come from the English name, like O for oxygen. But some come from old Latin names. That is why the symbol of sodium is capital N, small A and the symbol of iron is capital F, small E.","Why some symbols look strange? Most symbols come from the English name like O for oxygen. But some come from old Latin names. That is why the symbol of sodium is capital N, small a and the symbol of iron is capital F, small e."
+033,033.mp3,00:05:45.811,00:06:09.284,23.47,92,,"Five Latin names, part one. Gold is Aurum, so its symbol is capital A, small U. Silver is Argentum, capital A, small G. Iron is Ferrum, capital F, small E. Sodium is Natrium, capital N, small A. Potassium is Kalium, K.","5 Latin names. Part 1. Gold is Orum. So, its symbol is capital A small u. Silver is Argentum. Capital A small g. Iron is Ferrum. Capital F small e. Sodium is Natrium. Capital F, small e. Sodium is Natrium, N small a. Potassium is Calium, K."
+034,034.mp3,00:06:09.827,00:06:30.998,21.17,97,,"Five Latin names, part two. Copper is Cuprum, capital C, small U. Mercury is Hydrargyrum, capital H, small G. Lead is Plumbum, capital P, small B. Tin is Stannum, capital S, small N. Tungsten is Wolfram, W.","5 Latin names part 2. Copper is cuprum, capital C, small u. Mercury is hydrarcharium, capital H, small g. Lead is plumbum, capital P, small b. Tin is sthanum, capital S, small n. Tungsten is wolfram, w."
+035,035.mp3,00:06:31.451,00:06:43.475,12.02,96,,"A memory trick. Plumbers once worked with lead pipes, which is why lead is Plumbum. Ferrum gives us the word ferrous. Look for these links and the symbols become easy.","A memory trick. Plumbers once worked with laid pipes, which is why laid is plumbum. Pherom gives us the word ferrous. Look for these links and the symbols become easy."
+036,036.mp3,00:06:44.012,00:06:55.161,11.15,96,,"Let us play. Drag each Latin name to its element, or tap a name and then tap the box. A wrong drop jumps back and the right box glows.","Let us play. Drag each Latin name to its element. Lay the, tap a name and then tap the box. A wrong drop jumps back and the right box glows."
+037,037.mp3,00:06:55.693,00:07:07.251,11.56,94,,What is an ion? An ion is an atom or a group of atoms that carries an electric charge. Atoms become ions when they lose or gain electrons.,"What is an ion? An ion is an atom, Leather, a group of atoms that carries an electric charge. Atoms become ions when they lose Leather gain electrons."
+038,038.mp3,00:07:07.780,00:07:27.914,20.13,100,,"Cations and anions. When an atom loses electrons it becomes positive. A positive ion is a cation, like N A plus and M G two plus. When an atom gains electrons it becomes negative. A negative ion is an anion, like C L minus and O two minus.","Cations and anions, when an atom loses electrons it becomes positive. A positive ion is a cation like Na plus and mg2 plus. When an atom gains electrons it becomes negative. A negative ion is an anion like Cl minus and O2 minus."
+039,039.mp3,00:07:28.416,00:07:45.163,16.75,100,,"Valency. The valency of an ion is the size of its charge. N A plus has valency one, C A two plus has valency two and A L three plus has valency three. The sign does not matter for valency, only the number.","Valency The valency of an ion is the size of its charge. Na plus has valency 1, Ca2 plus has valency 2 and Al3 plus has valency 3. The sign does not matter for valency, only the number."
+040,040.mp3,00:07:45.715,00:08:09.080,23.37,93,,"Polyatomic ions. Some ions are groups of atoms that stay together and share one charge. These are polyatomic ions. Ammonium, N H four plus. Hydroxide, O H minus. Nitrate, N O three minus. Sulphate, S O four, two minus. Carbonate, C O three, two minus. And phosphate, P O four, three minus.","Polyatomic ions. Some ions are groups of atoms that stay together and share one charge. These are polyatomic ions, ammonium NH4 plus hydroxide OH minus, nitrate NO3 minus, sulfate SO4 2 minus and phosphate PO4 3 minus."
+041,041.mp3,00:08:09.622,00:08:24.963,15.34,98,,"A common trap. In N O three minus, the three tells you there are three oxygen atoms. It is not the charge. The charge is one minus, so the valency of nitrate is one. Always read the charge.",A common trap. In NO3 - the 3 tells you there are 3 oxygen atoms. It is not the charge. The charge is 1 minus. So the valency of nitrate is 1. Always read the charge.
+042,042.mp3,00:08:25.451,00:08:41.338,15.89,100,,"Names that end in ide. A single non-metal ion gets the ending ide. Chlorine becomes chloride, oxygen becomes oxide. Groups with oxygen often end in ate, like nitrate and sulphate.","Names that end in IDE. A single non -metal ion gets the ending IDE. Chlorine becomes chloride. Oxygen becomes oxide. Groups with oxygen often end in AT, like nitrate and sulphate."
+043,043.mp3,00:08:41.853,00:08:54.074,12.22,100,,Building a formula. A compound has no overall charge. So the positive and negative ions must balance. The criss-cross method finds how many of each ion we need.,"Building a formula, a compound has no overall charge. So the positive and negative ions must balance. The crisscross method finds how many of each ion we need."
+044,044.mp3,00:08:54.573,00:09:09.192,14.62,100,,"Step one: write the ions. Write the cation first and the anion second, with their valencies. For aluminium oxide: A L three plus has valency three and O two minus has valency two.","Step 1, write the ions. Write the cation first and the anion second with their valencies. For aluminum oxide, Al3 plus has valency 3 and O2 minus has valency 2."
+045,045.mp3,00:09:09.693,00:09:25.162,15.47,100,,"Step two: cross over. Move each valency across to the other ion and write it below. The three of aluminium goes under oxygen, and the two of oxygen goes under aluminium. We get A L two O three.","Step 2, cross over. Move each valency across to the other iron and write it below. The 3 of aluminium goes under oxygen and the 2 of oxygen goes under aluminium. We get AL2O3."
+046,046.mp3,00:09:25.613,00:09:43.364,17.75,100,,"Step three: brackets. If a group of atoms like O H or S O four is taken two or three times, put it in brackets: C A, open bracket, O H, close bracket, two. A group taken only once needs no brackets.","Step 3, brackets. If a group of atoms like OH or SO4 is taken 2 or 3 times, put it in brackets. C A, open bracket OH, close bracket 2. A group taken only once needs no brackets."
+047,047.mp3,00:09:43.861,00:09:57.592,13.73,100,,"Step four: cut down. If both numbers are the same, cut them down. Calcium oxide gives C A two O two, which becomes C A O. The number one is never written.","Step 4. Cut down. If both numbers are the same, cut them down. Calcium oxide gives Ca2O2 which becomes CaO. The number 1 is never written."
+048,048.mp3,00:09:58.099,00:10:07.100,9.00,95,,"Let us play. Drag each valency number across, add brackets or cut down when needed, then tap Formula ready.","Let us play, drag each valency number across, add brackets, lay the cut down when needed, then tap formula ready."
+049,049.mp3,00:10:07.617,00:10:21.169,13.55,100,,Law of conservation of mass. Antoine Lavoisier showed that mass is neither created nor destroyed in a chemical reaction. The total mass of the products equals the total mass of the reactants.,Law of conservation of mass. Antoine Lavoisier showed that mass is neither created nor destroyed in a chemical reaction. The total mass of the products equals the total mass of the reactants.
+050,050.mp3,00:10:21.693,00:10:38.508,16.82,100,,"Law of constant proportions. Joseph Proust showed that a compound always has its elements in the same ratio by mass. In water, hydrogen and oxygen are always in the ratio one to eight by mass, wherever the water comes from.","Law of constant proportions. Joseph Proust showed that a compound always has its elements in the same ratio by mass. In water, hydrogen and oxygen are always in the ratio 1 to 8 by mass wherever the water comes from."
+051,051.mp3,00:10:38.968,00:10:58.255,19.29,98,,Dalton's atomic theory. John Dalton said: all matter is made of tiny particles called atoms. Atoms cannot be created or destroyed in a reaction. Atoms of one element are identical. Atoms combine in small whole-number ratios to form compounds.,"Dalton's Atomic Theory. John Dalton said, All matter is made of tiny particles called atoms. Atoms cannot be created, led are destroyed in a reaction. Atoms of one element are identical. Atoms combine in small whole number ratios to form compounds."
+052,052.mp3,00:10:58.731,00:11:16.952,18.22,100,,"Atomicity. Atomicity is the number of atoms in one molecule of an element. Argon has one, so it is monoatomic. Chlorine C L two is diatomic, ozone O three is triatomic, and phosphorus P four is tetra-atomic.","Atomicity. Atomicity is the number of atoms in one molecule of an element. Argon has one, so it is monoatomic. Chlorine, Cl2 is diatomic. Ozone O3 is triatomic. And phosphorus, P4 is tetraatomic."
+053,053.mp3,00:11:17.450,00:11:35.779,18.33,100,,"Molecular mass. To find the molecular mass, add the masses of all the atoms. Water H two O is one plus one plus sixteen, which is eighteen U. Carbon dioxide C O two is twelve plus sixteen plus sixteen, which is forty-four U.","Molecular mass. To find the molecular mass, add the masses of all the atoms. Water H2O is 1 plus 1 plus 16 which is 18u. Carbon dioxide CO2 is 12 plus 16 plus 16 which is 44u."
+054,054.mp3,00:11:36.259,00:11:46.474,10.22,100,,Let us play. Answer the questions. Some use a number keypad: type the number and press Check. Atomic masses are shown with each question.,"Let us play, answer the questions. Some use a number keypad, type the number and press check. Atomic masses are shown with each question."
+055,055.mp3,00:11:46.973,00:11:47.586,0.61,100,,Awesome!,Awesome!
+056,056.mp3,00:11:48.098,00:11:49.002,0.90,100,,Brilliant!,Brilliant!
+057,057.mp3,00:11:49.539,00:11:50.015,0.48,100,,Super!,Super!
+058,058.mp3,00:11:50.497,00:11:51.309,0.81,100,,Excellent!,Excellent.
+059,059.mp3,00:11:51.776,00:11:52.580,0.80,100,,You got it!,You got it.
+060,060.mp3,00:11:53.079,00:11:54.027,0.95,100,,Fantastic!,Fantastic!
+061,061.mp3,00:11:54.489,00:11:55.491,1.00,100,,Great job!,Great job!
+062,062.mp3,00:11:56.020,00:11:57.402,1.38,100,,"Wow, correct!",Wow! Correct!
+063,063.mp3,00:11:57.957,00:11:58.677,0.72,100,,Perfect!,Perfect.
+064,064.mp3,00:11:59.212,00:11:59.993,0.78,73,listened: fine (short word the transcriber misheard),Superb!,Supub!
+065,065.mp3,00:12:00.515,00:12:01.523,1.01,100,,Question number,Question number
+066,066.mp3,00:12:02.017,00:12:02.934,0.92,100,,Option A.,Option A
+067,067.mp3,00:12:03.460,00:12:04.224,0.76,100,,Option B.,Option B
+068,068.mp3,00:12:04.741,00:12:05.636,0.89,100,,Option C.,Option C
+069,069.mp3,00:12:06.091,00:12:06.998,0.91,100,,Option D.,Option D.
+070,070.mp3,00:12:07.535,00:12:09.718,2.18,100,,Let's look at every answer.,Let's look at every answer.
+071,071.mp3,00:12:10.276,00:12:10.624,0.35,100,,Correct.,correct
+072,072.mp3,00:12:11.212,00:12:12.002,0.79,100,,Not correct.,Not correct.
+073,073.mp3,00:12:12.572,00:12:13.560,0.99,100,,"The answer is,",The answer is...
+074,074.mp3,00:12:14.105,00:12:15.295,1.19,100,,Tap it to learn it.,Tap it to learn it.
+075,075.mp3,00:12:15.780,00:12:18.770,2.99,100,,Type it on the keypad and press Check.,Type it on the keypad and press check.
+076,076.mp3,00:12:19.303,00:12:22.244,2.94,100,,Type the answer on the keypad and press Check.,Type the answer on the keypad and press check.
+077,077.mp3,00:12:22.736,00:12:24.112,1.38,100,,You are on fire!,You are on fire.
+078,078.mp3,00:12:24.660,00:12:25.704,1.04,100,,Unstoppable!,unstoppable.
+079,079.mp3,00:12:26.190,00:12:27.589,1.40,100,,Chemistry champion!,Chemistry Champion
+080,080.mp3,00:12:28.094,00:12:29.323,1.23,100,,Amazing streak!,Amazing streak.
+081,081.mp3,00:12:29.850,00:12:31.090,1.24,100,,Super scientist!,Super Scientist.
+082,082.mp3,00:12:31.614,00:12:32.454,0.84,100,,Not quite.,Not quite.
+083,083.mp3,00:12:32.979,00:12:35.029,2.05,100,,"Oops, not this one.","Oops, not this one."
+084,084.mp3,00:12:35.543,00:12:37.642,2.10,100,,"Close, but that is not it.","Close, but that is not it."
+085,085.mp3,00:12:38.168,00:12:39.215,1.05,100,,Now you know it.,Now you know it.
+086,086.mp3,00:12:39.698,00:12:41.342,1.64,100,,That's it! Remember it.,That's it. Remember it.
+087,087.mp3,00:12:41.849,00:12:43.876,2.03,100,,"Good, now you have learnt it.",Good! Now you have learnt it.
+088,088.mp3,00:12:44.414,00:12:45.444,1.03,100,,That is correct.,That is correct.
+089,089.mp3,00:12:45.932,00:12:47.557,1.62,100,,You got this one right.,You got this one right.
+090,090.mp3,00:12:48.095,00:12:49.910,1.81,100,,"Spot on, that is right.",Spot on that is right.
+091,091.mp3,00:12:50.437,00:12:54.437,4.00,100,,Take your time and read every choice before you tap.,Take your time and read every choice before you tap.
+092,092.mp3,00:12:54.976,00:12:59.555,4.58,100,,Slow down a little and think about what the question asks.,Slow down a little and think about what the question asks.
+093,093.mp3,00:13:00.090,00:13:01.046,0.96,100,,Let us begin.,Let us begin.
+094,094.mp3,00:13:01.547,00:13:03.829,2.28,100,,"Halfway there, keep going!",Halfway there. Keep going.
+095,095.mp3,00:13:04.332,00:13:06.648,2.32,100,,Last one. Make it count!,"Last one, make it count."
+096,096.mp3,00:13:07.133,00:13:07.624,0.49,100,,Zero.,Zero.
+097,097.mp3,00:13:08.099,00:13:08.565,0.47,100,,One.,1
+098,098.mp3,00:13:09.067,00:13:09.444,0.38,100,,Two.,2
+099,099.mp3,00:13:09.948,00:13:10.319,0.37,100,,Three.,3
+100,100.mp3,00:13:10.860,00:13:11.226,0.37,100,,Four.,4
+101,101.mp3,00:13:11.736,00:13:12.143,0.41,29,listened: fine (short word the transcriber misheard),Five.,Bye.
+102,102.mp3,00:13:12.663,00:13:13.280,0.62,100,,Six.,Six.
+103,103.mp3,00:13:13.782,00:13:14.314,0.53,100,,Seven.,Seven.
+104,104.mp3,00:13:14.830,00:13:15.238,0.41,50,listened: fine (short word the transcriber misheard),Eight.,Eat.
+105,105.mp3,00:13:15.773,00:13:16.211,0.44,100,,Nine.,Nine.
+106,106.mp3,00:13:16.738,00:13:17.021,0.28,0,listened: fine (short word the transcriber misheard),Ten.,
+107,107.mp3,00:13:17.540,00:13:18.124,0.58,100,,Eleven.,11.
+108,108.mp3,00:13:18.680,00:13:19.115,0.44,100,,Twelve.,12
+109,109.mp3,00:13:19.621,00:13:20.198,0.58,100,,Thirteen.,13
+110,110.mp3,00:13:20.760,00:13:21.343,0.58,100,,Fourteen.,14
+111,111.mp3,00:13:21.878,00:13:22.460,0.58,100,,Fifteen.,15
+112,112.mp3,00:13:22.981,00:13:23.734,0.75,100,,Sixteen.,16.
+113,113.mp3,00:13:24.262,00:13:25.056,0.79,100,,Seventeen.,17
+114,114.mp3,00:13:25.531,00:13:26.084,0.55,100,,Eighteen.,18.
+115,115.mp3,00:13:26.572,00:13:27.264,0.69,100,,Nineteen.,19.
+116,116.mp3,00:13:27.784,00:13:28.311,0.53,100,,Twenty.,20
+117,117.mp3,00:13:28.830,00:13:29.772,0.94,100,,Twenty-one.,21
+118,118.mp3,00:13:30.270,00:13:31.005,0.74,100,,Twenty-two.,22
+119,119.mp3,00:13:31.547,00:13:32.297,0.75,100,,Twenty-three.,23
+120,120.mp3,00:13:32.827,00:13:33.639,0.81,100,,Twenty-four.,24
+121,121.mp3,00:13:34.189,00:13:35.208,1.02,100,,Twenty-five.,"25,"
+122,122.mp3,00:13:35.707,00:13:36.728,1.02,100,,Twenty-six.,"26,"
+123,123.mp3,00:13:37.229,00:13:38.071,0.84,100,,Twenty-seven.,"27,"
+124,124.mp3,00:13:38.581,00:13:39.398,0.82,100,,Twenty-eight.,"28,"
+125,125.mp3,00:13:39.955,00:13:40.807,0.85,100,,Twenty-nine.,"29,"
+126,126.mp3,00:13:41.318,00:13:41.823,0.50,100,,Thirty.,"30,"
+127,127.mp3,00:13:42.345,00:13:43.093,0.75,100,,Thirty-one.,"31,"
+128,128.mp3,00:13:43.617,00:13:45.481,1.86,86,,Eleven point three grams.,"11 .3 grams,"
+129,129.mp3,00:13:46.048,00:13:47.483,1.43,100,,Forty-four grams.,"44 grams,"
+130,130.mp3,00:13:48.035,00:13:49.342,1.31,100,,Twenty-four grams.,"24 grams,"
+131,131.mp3,00:13:49.854,00:13:50.740,0.89,100,,Eighteen U.,"18u,"
+132,132.mp3,00:13:51.238,00:13:52.328,1.09,100,,Forty-four U.,"44u,"
+133,133.mp3,00:13:52.816,00:13:54.000,1.18,100,,Seventeen U.,"17u,"
+134,134.mp3,00:13:54.491,00:13:55.733,1.24,100,,Ninety-eight U.,"98u,"
+135,135.mp3,00:13:56.284,00:13:58.655,2.37,86,,Fifty-eight point five U.,"58 .5u,"
+136,136.mp3,00:13:59.140,00:13:59.962,0.82,100,,Hydrogen.,Hydrogen
+137,137.mp3,00:14:00.513,00:14:01.235,0.72,73,listened: fine (short word the transcriber misheard),Helium.,"Alium,"
+138,138.mp3,00:14:01.235,00:14:02.011,0.78,100,,Lithium.,lithium.
+139,139.mp3,00:14:02.514,00:14:03.129,0.62,100,,Carbon.,Carbon
+140,140.mp3,00:14:03.611,00:14:04.485,0.87,100,,Nitrogen.,Nitrogen
+141,141.mp3,00:14:04.977,00:14:05.745,0.77,100,,Oxygen.,"Oxygen,"
+142,142.mp3,00:14:06.269,00:14:06.955,0.69,100,,Fluorine.,"Fluorine,"
+143,143.mp3,00:14:07.453,00:14:08.246,0.79,100,,Sodium.,"Sodium,"
+144,144.mp3,00:14:08.732,00:14:09.424,0.69,100,,Silicon.,"Silicon,"
+145,145.mp3,00:14:09.947,00:14:10.853,0.91,100,,Phosphorus.,"Phosphorus,"
+146,146.mp3,00:14:11.379,00:14:11.986,0.61,100,,Sulphur.,Sulphur
+147,147.mp3,00:14:12.509,00:14:13.104,0.60,100,,Chlorine.,chlorine
+148,148.mp3,00:14:13.628,00:14:14.529,0.90,100,,Potassium.,Potassium
+149,149.mp3,00:14:15.067,00:14:15.827,0.76,100,,Calcium.,calcium
+150,150.mp3,00:14:16.334,00:14:17.203,0.87,100,,Scandium.,"Scandium,"
+151,151.mp3,00:14:17.707,00:14:18.631,0.92,100,,Titanium.,"Titanium,"
+152,152.mp3,00:14:19.133,00:14:19.911,0.78,100,,Vanadium.,"Vanadium,"
+153,153.mp3,00:14:20.449,00:14:21.017,0.57,100,,Chromium.,"Chromium,"
+154,154.mp3,00:14:21.533,00:14:22.207,0.67,100,,Iron.,"Iron,"
+155,155.mp3,00:14:22.745,00:14:23.483,0.74,100,,Cobalt.,Cobalt.
+156,156.mp3,00:14:24.031,00:14:24.566,0.54,100,,Copper.,"Copper,"
+157,157.mp3,00:14:25.053,00:14:25.570,0.52,100,,Silver.,"Silver,"
+158,158.mp3,00:14:26.099,00:14:26.680,0.58,100,,Gold.,"Gold,"
+159,159.mp3,00:14:27.231,00:14:28.055,0.82,100,,Mercury.,"Mercury,"
+160,160.mp3,00:14:28.576,00:14:29.081,0.50,100,,Lead.,"Lead,"
+161,161.mp3,00:14:29.625,00:14:30.007,0.38,100,,Tin.,"Tin,"
+162,162.mp3,00:14:30.515,00:14:31.434,0.92,100,,Tungsten.,"Tungsten,"
+163,163.mp3,00:14:31.956,00:14:33.977,2.02,100,,"Capital H, small E.","capital H, Small E,"
+164,164.mp3,00:14:34.513,00:14:36.681,2.17,100,,"Capital H, capital E.","capital H, capital E,"
+165,165.mp3,00:14:37.213,00:14:39.575,2.36,100,,"Small H, small E.","Small H, Small E,"
+166,166.mp3,00:14:40.112,00:14:41.148,1.04,100,,Capital H.,"capital H,"
+167,167.mp3,00:14:41.709,00:14:42.865,1.16,100,,Capital B.,"capital B,"
+168,168.mp3,00:14:43.369,00:14:44.300,0.93,100,,Small B.,"Small B,"
+169,169.mp3,00:14:44.845,00:14:46.745,1.90,100,,"Capital B, small O.","capital B, Small O,"
+170,170.mp3,00:14:47.225,00:14:49.307,2.08,100,,"Capital B, small R.","capital B small r,"
+171,171.mp3,00:14:49.796,00:14:50.813,1.02,100,,Capital N.,"capital N,"
+172,172.mp3,00:14:51.290,00:14:52.074,0.78,100,,Small N.,"small n,"
+173,173.mp3,00:14:52.589,00:14:55.369,2.78,100,,"Capital N, small I.","capital N small i,"
+174,174.mp3,00:14:55.866,00:14:58.508,2.64,100,,"Capital N, small E.","capital N small e,"
+175,175.mp3,00:14:58.988,00:15:00.122,1.13,100,,Capital F.,"capital F,"
+176,176.mp3,00:15:00.650,00:15:01.576,0.93,100,,Small F.,"small f,"
+177,177.mp3,00:15:02.116,00:15:04.564,2.45,100,,"Capital F, small L.","capital F small l,"
+178,178.mp3,00:15:05.076,00:15:07.470,2.39,100,,"Capital F, small E.",capital F small e
+179,179.mp3,00:15:07.945,00:15:10.144,2.20,100,,"Capital N, small A.",capital N small a
+180,180.mp3,00:15:10.677,00:15:13.316,2.64,100,,"Capital N, capital A.","capital N, capital A"
+181,181.mp3,00:15:13.853,00:15:16.087,2.23,100,,"Small N, capital A.",small n capital A
+182,182.mp3,00:15:16.584,00:15:18.926,2.34,100,,"Capital S, small O.",capital S small o
+183,183.mp3,00:15:19.460,00:15:21.652,2.19,100,,"Capital M, small G.",capital M small g
+184,184.mp3,00:15:22.189,00:15:24.294,2.11,100,,"Capital M, capital G.",capital M capital G
+185,185.mp3,00:15:24.830,00:15:26.944,2.11,100,,"Capital M, small N.",capital M small n
+186,186.mp3,00:15:27.452,00:15:29.820,2.37,100,,"Small M, capital G.",small m capital G
+187,187.mp3,00:15:30.357,00:15:32.556,2.20,100,,"Capital C, small L.",capital C small L
+188,188.mp3,00:15:33.070,00:15:35.422,2.35,100,,"Capital C, capital L.","Capital C, Capital L"
+189,189.mp3,00:15:35.929,00:15:38.442,2.51,100,,"Small C, small L.","small c, small l"
+190,190.mp3,00:15:38.993,00:15:40.183,1.19,100,,Capital C.,capital C
+191,191.mp3,00:15:40.676,00:15:41.745,1.07,100,,Capital K.,capital K
+192,192.mp3,00:15:42.253,00:15:43.348,1.09,100,,Small K.,small k
+193,193.mp3,00:15:43.876,00:15:44.835,0.96,100,,Capital P.,capital P
+194,194.mp3,00:15:45.389,00:15:47.676,2.29,100,,"Capital P, small O.",capital P small o
+195,195.mp3,00:15:48.198,00:15:50.193,2.00,100,,"Capital C, small A.","capital C small A,"
+196,196.mp3,00:15:50.665,00:15:53.095,2.43,100,,"Capital C, capital A.","capital C, capital A,"
+197,197.mp3,00:15:53.618,00:15:55.796,2.18,100,,"Small C, capital A.","small c, capital A,"
+198,198.mp3,00:15:56.346,00:15:58.617,2.27,100,,"Capital T, small I.","capital T, small i."
+199,199.mp3,00:15:59.154,00:16:01.980,2.83,100,,"Capital T, capital I.",capital T capital I
+200,200.mp3,00:16:02.492,00:16:05.066,2.57,100,,"Small T, small I.",small t small i
+201,201.mp3,00:16:05.547,00:16:06.717,1.17,100,,Capital T.,capital T
+202,202.mp3,00:16:07.232,00:16:09.752,2.52,100,,"Capital M, capital N.",capital M capital N
+203,203.mp3,00:16:10.266,00:16:12.584,2.32,100,,"Capital M, small A.",capital M small a
+204,204.mp3,00:16:13.065,00:16:15.289,2.22,100,,"Capital C, small O.",capital C small o
+205,205.mp3,00:16:15.803,00:16:17.909,2.11,100,,"Capital C, capital O.",capital C capital O
+206,206.mp3,00:16:18.416,00:16:20.403,1.99,100,,"Small C, small O.",small c small o
+207,207.mp3,00:16:20.915,00:16:23.093,2.18,100,,"Capital C, small B.",capital C small b
+208,208.mp3,00:16:23.625,00:16:26.298,2.67,100,,"Capital Z, small N.",capital Z small n.
+209,209.mp3,00:16:26.830,00:16:29.280,2.45,100,,"Capital Z, capital N.","capital Z, capital N"
+210,210.mp3,00:16:29.767,00:16:31.925,2.16,100,,"Small Z, small N.",small z small n
+211,211.mp3,00:16:32.426,00:16:33.541,1.12,100,,Capital Z.,Capital Z
+212,212.mp3,00:16:34.019,00:16:35.490,1.47,100,,Ammonium ion.,Ammonium ion
+213,213.mp3,00:16:36.019,00:16:36.775,0.76,100,,Ammonia.,Ammonia.
+214,214.mp3,00:16:37.308,00:16:38.615,1.31,100,,Nitrate ion.,Nitrate ion
+215,215.mp3,00:16:39.145,00:16:40.691,1.55,91,,Nitride ion.,"Night ride, I on."
+216,216.mp3,00:16:41.221,00:16:43.316,2.10,100,,C A two plus.,CA2+.
+217,217.mp3,00:16:43.869,00:16:45.038,1.17,100,,C A plus.,CA Plus
+218,218.mp3,00:16:45.539,00:16:47.388,1.85,100,,C A two minus.,CA2 minus
+219,219.mp3,00:16:47.947,00:16:49.324,1.38,100,,C two plus.,C2 plus
+220,220.mp3,00:16:49.873,00:16:51.083,1.21,96,,Chloride ion.,chloride iron
+221,221.mp3,00:16:51.626,00:16:52.867,1.24,100,,Chlorate ion.,"chlorate ion,"
+222,222.mp3,00:16:53.383,00:16:54.712,1.33,100,,Chloro ion.,chloro ion
+223,223.mp3,00:16:55.222,00:16:57.147,1.93,100,,O H minus.,OH minus
+224,224.mp3,00:16:57.621,00:16:59.627,2.01,92,,O H plus.,OH plus H
+225,225.mp3,00:17:00.183,00:17:00.955,0.77,89,,H plus.,plus
+226,226.mp3,00:17:01.458,00:17:03.711,2.25,100,,O two minus.,O2 minus
+227,227.mp3,00:17:04.276,00:17:05.560,1.28,100,,Carbonate ion.,"carbonate ion,"
+228,228.mp3,00:17:06.124,00:17:07.556,1.43,100,,Carbon dioxide.,"carbon dioxide,"
+229,229.mp3,00:17:08.105,00:17:09.355,1.25,100,,Carbide ion.,"carbide ion,"
+230,230.mp3,00:17:09.855,00:17:11.978,2.12,100,,Hydrogen carbonate ion.,hydrogen carbonate ion.
+231,231.mp3,00:17:12.496,00:17:14.633,2.14,97,,"N O three, one minus.",N O 3 1 minus N
+232,232.mp3,00:17:15.138,00:17:17.881,2.74,92,,"N O two, one minus.",O 2 1 minus N
+233,233.mp3,00:17:18.426,00:17:21.034,2.61,100,,"N O three, two minus.",NO3 2 minus.
+234,234.mp3,00:17:21.534,00:17:22.866,1.33,100,,N three minus.,N3 minus
+235,235.mp3,00:17:23.401,00:17:24.335,0.93,57,listened: fine (short word the transcriber misheard),Cation.,Kate Iain
+236,236.mp3,00:17:24.825,00:17:25.463,0.64,40,listened: fine (short word the transcriber misheard),Anion.,I'm Ian.
+237,237.mp3,00:17:25.932,00:17:27.877,1.94,100,,Z N two plus.,Z n 2 plus.
+238,238.mp3,00:17:28.409,00:17:29.855,1.45,91,,Z N plus.,N plus
+239,239.mp3,00:17:30.331,00:17:32.041,1.71,100,,Z N three plus.,Zn3 plus
+240,240.mp3,00:17:32.572,00:17:34.655,2.08,100,,Z N two minus.,Zn2 minus
+241,241.mp3,00:17:35.136,00:17:36.461,1.33,100,,Oxide ion.,oxide ion.
+242,242.mp3,00:17:36.983,00:17:37.671,0.69,100,,Ozone.,ozone
+243,243.mp3,00:17:38.178,00:17:39.649,1.47,96,,Hydroxide ion.,Hydroxide iron.
+244,244.mp3,00:17:40.171,00:17:42.682,2.51,100,,"S O four, two minus.",S o 4 2 minus
+245,245.mp3,00:17:43.214,00:17:45.586,2.37,100,,"S O three, two minus.",SO3 2 minus
+246,246.mp3,00:17:46.094,00:17:47.768,1.67,100,,S two minus.,S2 minus.
+247,247.mp3,00:17:48.255,00:17:50.004,1.75,100,,"S O four, one minus.",SO4 1 minus
+248,248.mp3,00:17:50.529,00:17:51.836,1.31,96,,Phosphate ion.,phosphate iron
+249,249.mp3,00:17:52.336,00:17:54.015,1.68,88,,Phosphide ion.,phosphoid iron
+250,250.mp3,00:17:54.512,00:17:56.031,1.52,88,,Phosphite ion.,Phosphate iron.
+251,251.mp3,00:17:56.494,00:17:59.050,2.56,100,,"N H four, one plus.",NH4 1 plus.
+252,252.mp3,00:17:59.535,00:18:00.918,1.38,100,,N A plus.,N a plus.
+253,253.mp3,00:18:01.468,00:18:02.808,1.34,93,,C L minus.,C L minus M
+254,254.mp3,00:18:03.295,00:18:04.839,1.54,94,,M G two plus.,G 2 plus
+255,255.mp3,00:18:05.377,00:18:06.330,0.95,100,,N H three.,NH 3
+256,256.mp3,00:18:06.816,00:18:09.139,2.32,100,,"N H four, one minus.",NH4 1 minus
+257,257.mp3,00:18:09.612,00:18:12.197,2.58,100,,"C O three, two minus.",CO3 2 minus
+258,258.mp3,00:18:12.738,00:18:14.871,2.13,100,,A L three plus.,a l 3 plus.
+259,259.mp3,00:18:15.368,00:18:17.031,1.66,69,listened: fine (short word the transcriber misheard),Antoine Lavoisier.,Antoin Love is here.
+260,260.mp3,00:18:17.526,00:18:18.835,1.31,100,,Joseph Proust.,Joseph Proust
+261,261.mp3,00:18:19.368,00:18:21.031,1.66,100,,John Dalton.,John? Dalton
+262,262.mp3,00:18:21.534,00:18:22.628,1.09,74,listened: fine (short word the transcriber misheard),Berzelius.,Beir zelyas
+263,263.mp3,00:18:23.144,00:18:26.334,3.19,83,listened: fine (short word the transcriber misheard),One hundred and fifty-two point three six grams.,152 .36 gms.
+264,264.mp3,00:18:26.334,00:18:30.387,4.05,86,,More than one hundred and fifty-two point three six grams.,More than 152 .36 gms.
+265,265.mp3,00:18:30.893,00:18:35.000,4.11,89,,Less than one hundred and fifty-two point three six grams.,less than 152 .36 grams.
+266,266.mp3,00:18:35.528,00:18:36.675,1.15,100,,Zero grams.,0 grams
+267,267.mp3,00:18:37.219,00:18:38.147,0.93,100,,Avogadro.,Avogadro
+268,268.mp3,00:18:38.661,00:18:39.697,1.04,100,,One to eight.,1 to 8
+269,269.mp3,00:18:40.185,00:18:40.999,0.81,47,listened: fine (short word the transcriber misheard),Two to one.,221
+270,270.mp3,00:18:41.530,00:18:42.778,1.25,100,,One to sixteen.,1 to 16
+271,271.mp3,00:18:43.294,00:18:44.222,0.93,53,listened: fine (short word the transcriber misheard),Eight to one.,821
+272,272.mp3,00:18:44.761,00:18:45.124,0.36,100,,True.,True.
+273,273.mp3,00:18:45.635,00:18:46.365,0.73,100,,False.,False
+274,274.mp3,00:18:46.898,00:18:47.923,1.03,100,,Monoatomic.,Monoatomic
+275,275.mp3,00:18:48.406,00:18:49.479,1.07,100,,Diatomic.,"diatomic,"
+276,276.mp3,00:18:50.022,00:18:50.995,0.97,100,,Triatomic.,"triatomic,"
+277,277.mp3,00:18:51.544,00:18:52.796,1.25,100,,Tetra-atomic.,"tetraatomic,"
+278,278.mp3,00:18:53.295,00:18:56.035,2.74,100,,Which element has atomic number one?,which element has atomic number one?
+279,279.mp3,00:18:56.576,00:18:58.243,1.67,100,,What is the symbol of Helium?,What is the symbol of helium?
+280,280.mp3,00:18:58.730,00:19:02.619,3.89,100,,"What is the atomic number of capital L, small I?",What is the atomic number of capital L small i?
+281,281.mp3,00:19:03.132,00:19:05.748,2.62,100,,What is the atomic number of Beryllium?,What is the atomic number of beryllium?
+282,282.mp3,00:19:06.253,00:19:08.122,1.87,100,,What is the symbol of Boron?,What is the symbol of boron?
+283,283.mp3,00:19:08.657,00:19:10.867,2.21,100,,What is the atomic number of C?,What is the atomic number of C?
+284,284.mp3,00:19:11.372,00:19:13.582,2.21,100,,What is the symbol of Nitrogen?,What is the symbol of nitrogen?
+285,285.mp3,00:19:14.095,00:19:17.109,3.01,100,,Which element has atomic number eight?,Which element has atomic number 8?
+286,286.mp3,00:19:17.614,00:19:19.672,2.06,100,,What is the symbol of Fluorine?,What is the symbol of fluorine?
+287,287.mp3,00:19:20.177,00:19:24.320,4.14,90,,"What is the atomic number of capital N, small E?",What is the atomic number of N? Small e.
+288,288.mp3,00:19:24.816,00:19:26.605,1.79,100,,What is the symbol of Sodium?,What is the symbol of sodium?
+289,289.mp3,00:19:27.131,00:19:29.175,2.04,100,,What is the symbol of Magnesium?,What is the symbol of magnesium?
+290,290.mp3,00:19:29.691,00:19:32.393,2.70,100,,What is the atomic number of Aluminium?,What is the atomic number of aluminium?
+291,291.mp3,00:19:32.902,00:19:36.924,4.02,90,,"Capital S, small I is the symbol of which element?","S, small i is the symbol of which element?"
+292,292.mp3,00:19:37.461,00:19:40.257,2.80,100,,What is the atomic number of Phosphorus?,What is the atomic number of phosphorus?
+293,293.mp3,00:19:40.735,00:19:43.891,3.16,100,,Which element has atomic number sixteen?,Which element has atomic number 16?
+294,294.mp3,00:19:44.416,00:19:46.393,1.98,100,,What is the symbol of Chlorine?,What is the symbol of chlorine?
+295,295.mp3,00:19:46.899,00:19:50.678,3.78,100,,"What is the atomic number of capital A, small R?","What is the atomic number of capital A small r,"
+296,296.mp3,00:19:51.217,00:19:53.168,1.95,100,,What is the symbol of Potassium?,what is the symbol of potassium?
+297,297.mp3,00:19:53.694,00:19:55.652,1.96,100,,What is the symbol of Calcium?,What is the symbol of calcium?
+298,298.mp3,00:19:56.181,00:19:59.703,3.52,100,,Which element has atomic number twenty-one?,Which element has atomic number 21?
+299,299.mp3,00:20:00.174,00:20:02.277,2.10,100,,What is the symbol of Titanium?,What is the symbol of titanium?
+300,300.mp3,00:20:02.816,00:20:05.111,2.30,100,,V is the symbol of which element?,V is the symbol of which element?
+301,301.mp3,00:20:05.612,00:20:08.323,2.71,100,,What is the atomic number of Chromium?,What is the atomic number of chromium?
+302,302.mp3,00:20:08.814,00:20:10.909,2.10,100,,What is the symbol of Manganese?,What is the symbol of manganese?
+303,303.mp3,00:20:11.382,00:20:15.902,4.52,90,,"Capital F, small E is the symbol of which element?","F, small e is the symbol of which element?"
+304,304.mp3,00:20:16.410,00:20:18.287,1.88,98,,What is the symbol of Cobalt?,What is the symbol of COBAL?
+305,305.mp3,00:20:18.818,00:20:22.585,3.77,100,,"What is the atomic number of capital N, small I?",What is the atomic number of capital N small i?
+306,306.mp3,00:20:23.067,00:20:27.421,4.35,100,,"Capital C, small U is the symbol of which element?",Capital C small u is the symbol of which element?
+307,307.mp3,00:20:27.939,00:20:29.639,1.70,100,,What is the symbol of Zinc?,What is the symbol of zinc?
+308,308.mp3,00:20:30.187,00:20:34.324,4.14,100,,"Hydrogen, H, is the first and lightest element.",Hydrogen H is the first and lightest element.
+309,309.mp3,00:20:34.827,00:20:43.426,8.60,100,,"Helium is capital H, small E. First letter capital, second letter small. Capital H alone is hydrogen.","Helium is capital H, small e, first letter capital, second letter small. Capital H alone is hydrogen."
+310,310.mp3,00:20:43.936,00:20:51.655,7.72,100,,"Lithium, capital L, small I, is element three. It has three protons and three electrons.",Lithium capital L small i is element 3. It has 3 protons and 3 electrons.
+311,311.mp3,00:20:52.167,00:20:56.650,4.48,100,,"Beryllium, capital B, small E, is element four.",Beryllium capital B small e is element 4.
+312,312.mp3,00:20:57.132,00:21:06.014,8.88,100,,"Boron is capital B. A one-letter symbol is always a capital. Capital B, small R is bromine.",Boron is capital B. A1 letter symbol is always a capital. capital B small r is bromine.
+313,313.mp3,00:21:06.508,00:21:13.724,7.22,100,,"Carbon, C, is element six. Twelve is its atomic mass, not its atomic number.","Carbon C is element 6. 12 is its atomic mass, not its atomic number."
+314,314.mp3,00:21:14.252,00:21:22.605,8.35,100,,"Nitrogen is N. Capital N, small I is nickel and capital N, small E is neon.","Nitrogen is N, capital N small i is nickel and capital N small e is neon."
+315,315.mp3,00:21:22.605,00:21:25.720,3.12,100,,"Oxygen, O, is element eight.",Oxygen O is element 8.
+316,316.mp3,00:21:26.279,00:21:31.176,4.90,98,,"Fluorine is F. Capital F, small E is iron.","Florine is F, capital F, small e is iron."
+317,317.mp3,00:21:31.688,00:21:37.267,5.58,100,,"Neon, capital N, small E, is element ten.",Neon capital N small e is element 10.
+318,318.mp3,00:21:37.773,00:21:45.901,8.13,100,,"Sodium is capital N, small A, from the Latin natrium. First letter capital, second letter small.",Sodium is capital N small a from the Latin Natrium first letter capital second letter small
+319,319.mp3,00:21:46.414,00:21:55.313,8.90,94,,"Magnesium is capital M, small G. Capital M, small N is manganese, a different element.",Magnesium is capital M small g. Capital M small n is magnesium is a different element.
+320,320.mp3,00:21:55.860,00:22:03.688,7.83,94,,"Aluminium, capital A, small L, is element thirteen. Twenty-seven is its atomic mass.",Aluminium A small L is element 13. 27 is its atomic mass.
+321,321.mp3,00:22:04.197,00:22:15.564,11.37,100,,"Capital S, small I is silicon. Silver is capital A, small G, sulphur is S and sodium is capital N, small A.","capital S small i is silicon, silver is capital A small g, sulphur is S and sodium is capital N small a."
+322,322.mp3,00:22:16.122,00:22:22.175,6.05,98,,"Phosphorus, P, is element fifteen. Thirty-one is its atomic mass.",Posporus P is element 15. 31 is its atomic mass.
+323,323.mp3,00:22:22.733,00:22:26.248,3.52,83,listened: fine (short word the transcriber misheard),"Sulphur, S, is element sixteen.",S is element 16.
+324,324.mp3,00:22:26.747,00:22:32.524,5.78,100,,"Chlorine is capital C, small L. Capital C alone is carbon.",Chlorine is capital C small l. Capital C alone is carbon.
+325,325.mp3,00:22:33.053,00:22:38.314,5.26,97,,"Argon, capital A, small R, is element eighteen.",Argonne capital A small r is element 18.
+326,326.mp3,00:22:38.823,00:22:44.398,5.57,84,listened: fine (short word the transcriber misheard),"Potassium is K, from the Latin kalium. P is phosphorus.",What is K? From the Latin Calium. P is Phosphorus.
+327,327.mp3,00:22:44.903,00:22:48.459,3.56,100,,"Calcium is capital C, small A.",Calcium is capital C small a.
+328,328.mp3,00:22:48.975,00:22:56.055,7.08,89,,"Scandium, capital S, small C, is element twenty-one, just after calcium, twenty.",Scandium S C is element 21 just after calcium 20.
+329,329.mp3,00:22:56.579,00:22:59.753,3.17,100,,"Titanium is capital T, small I.",Titanium is capital T small i.
+330,330.mp3,00:23:00.247,00:23:05.290,5.04,100,,"V is vanadium, element twenty-three. Tungsten is W.","V is vanadium, element 23. tungsten is W,"
+331,331.mp3,00:23:05.784,00:23:10.839,5.05,100,,"Chromium, capital C, small R, is element twenty-four.","chromium, capital C, small r is element 24."
+332,332.mp3,00:23:11.376,00:23:18.086,6.71,100,,"Manganese is capital M, small N. Capital M, small G is magnesium.","manganese is capital M, small n, capital M, small g is magnesium."
+333,333.mp3,00:23:18.597,00:23:25.359,6.76,86,,"Capital F, small E is iron, from the Latin ferrum. Fluorine is F.","F, small e is iron. From the Latin pharum, fluorine is F."
+334,334.mp3,00:23:25.859,00:23:36.765,10.91,88,,"Capital C, small O is cobalt. Capital C, capital O, with two capitals, is carbon monoxide, a compound of carbon and oxygen!","C, small O is cobalt. C, O with two capitals is carbon monoxide, a compound of carbon and oxygen."
+335,335.mp3,00:23:37.292,00:23:42.024,4.73,100,,"Nickel, capital N, small I, is element twenty-eight.",Nickel capital N small i is element 28.
+336,336.mp3,00:23:42.501,00:23:47.179,4.68,100,,"Capital C, small U is copper, from the Latin cuprum.","Capital C, small u is copper from the Latin cuprum."
+337,337.mp3,00:23:47.692,00:23:52.049,4.36,100,,"Zinc is capital Z, small N, element thirty.",Zinc is capital Z small n element 30.
+338,338.mp3,00:23:52.578,00:23:59.699,7.12,99,,"Only the first letter is a capital. The second letter is always small. The right symbol is,",Only the first letter is a capital. The second letter is always small. The right symbol is a
+339,339.mp3,00:24:00.182,00:24:05.233,5.05,99,,"A symbol always starts with a capital letter. The right symbol is,",symbol always starts with a capital letter. The right symbol is
+340,340.mp3,00:24:05.772,00:24:10.476,4.70,100,,"A one-letter symbol is always a capital letter. The right symbol is,",A1 letter symbol is always a capital letter. The right symbol is
+341,341.mp3,00:24:10.971,00:24:19.769,8.80,100,,"The capital and small letters are the wrong way round. The first letter is capital, the second is small. The right symbol is,","The capital and small letters are the wrong way round. The first letter is capital, the second is small. The right symbol is"
+342,342.mp3,00:24:20.248,00:24:24.166,3.92,100,,"That is not the symbol of any element. The right symbol is,",That is not the symbol of any element. The right symbol is
+343,343.mp3,00:24:24.671,00:24:26.824,2.15,96,,Helium is element number two.,Halium is element number 2.
+344,344.mp3,00:24:27.296,00:24:29.316,2.02,100,,Lithium is element number three.,Lithium is element number 3.
+345,345.mp3,00:24:29.777,00:24:32.059,2.28,100,,Oxygen is element number eight.,Oxygen is element number 8.
+346,346.mp3,00:24:32.582,00:24:36.365,3.78,100,,"H is the symbol of Hydrogen, a different element.","H is the symbol of hydrogen, a different element."
+347,347.mp3,00:24:36.365,00:24:38.836,2.47,100,,Beryllium is element number four.,Beryllium is element number 4.
+348,348.mp3,00:24:39.367,00:24:41.806,2.44,100,,Boron is element number five.,Boron is element number 5.
+349,349.mp3,00:24:42.353,00:24:44.856,2.50,100,,Carbon is element number six.,Carbon is element number 6.
+350,350.mp3,00:24:45.391,00:24:50.263,4.87,100,,"Capital B, small R is the symbol of Bromine, a different element.",Capital B small r is the symbol of bromine. A different element.
+351,351.mp3,00:24:50.737,00:24:53.961,3.22,100,,Nitrogen is element number seven.,Nitrogen is element number 7.
+352,352.mp3,00:24:54.508,00:24:59.156,4.65,100,,"Twelve is the atomic mass of Carbon, not its atomic number.","12 is the atomic mass of carbon, not its atomic number."
+353,353.mp3,00:24:59.702,00:25:05.064,5.36,86,,"Capital N, small I is the symbol of Nickel, a different element.","N i is the symbol of nickel, a different element."
+354,354.mp3,00:25:05.541,00:25:11.487,5.95,86,,"Capital N, small E is the symbol of Neon, a different element.","N e is the symbol of neon, a different element."
+355,355.mp3,00:25:12.041,00:25:14.559,2.52,100,,Fluorine is element number nine.,Fluorine is element number 9.
+356,356.mp3,00:25:15.068,00:25:21.411,6.34,97,,"Capital F, small L is the symbol of Flerovium, a different element.","Capital F small L is the symbol of phlerovium, a different element."
+357,357.mp3,00:25:21.944,00:25:27.695,5.75,100,,"Capital F, small E is the symbol of Iron, a different element.","Capital F small E is the symbol of iron, a different element."
+358,358.mp3,00:25:28.168,00:25:30.932,2.76,100,,Sodium is element number eleven.,Sodium is element number 11.
+359,359.mp3,00:25:31.457,00:25:37.335,5.88,100,,"Capital M, small N is the symbol of Manganese, a different element.","Capital M small N is the symbol of manganese, a different element."
+360,360.mp3,00:25:37.849,00:25:40.582,2.73,100,,Magnesium is element number twelve.,Magnesium is element number 12.
+361,361.mp3,00:25:41.058,00:25:43.834,2.78,100,,Silicon is element number fourteen.,Silicon is element number 14.
+362,362.mp3,00:25:44.346,00:25:49.400,5.05,100,,"Twenty-seven is the atomic mass of Aluminium, not its atomic number.","27 is the atomic mass of aluminium, not its atomic number."
+363,363.mp3,00:25:49.936,00:25:53.576,3.64,100,,"The symbol of Silver is capital A, small G.",The symbol of silver is capital A small g.
+364,364.mp3,00:25:54.096,00:25:56.555,2.46,100,,The symbol of Sulphur is S.,The symbol of sulphur is S.
+365,365.mp3,00:25:57.049,00:26:01.024,3.97,100,,"The symbol of Sodium is capital N, small A.",The symbol of sodium is capital N small a.
+366,366.mp3,00:26:01.544,00:26:04.335,2.79,100,,Sulphur is element number sixteen.,Sulphur is element number 16.
+367,367.mp3,00:26:04.822,00:26:09.987,5.17,100,,"Thirty-one is the atomic mass of Phosphorus, not its atomic number.","31 is the atomic mass of phosphorus, not its atomic number."
+368,368.mp3,00:26:10.540,00:26:13.598,3.06,100,,Phosphorus is element number fifteen.,Phosphorus is element number 15.
+369,369.mp3,00:26:14.114,00:26:16.938,2.82,100,,Chlorine is element number seventeen.,Chlorine is element number 17.
+370,370.mp3,00:26:17.459,00:26:20.976,3.52,100,,"C is the symbol of Carbon, a different element.","C is the symbol of carbon, a different element."
+371,371.mp3,00:26:21.479,00:26:24.299,2.82,100,,Potassium is element number nineteen.,Potassium is element number 19.
+372,372.mp3,00:26:24.832,00:26:27.637,2.80,100,,Calcium is element number twenty.,Calcium is element number 20.
+373,373.mp3,00:26:28.193,00:26:32.359,4.17,100,,"P is the symbol of Phosphorus, a different element.","P is the symbol of phosphorus, a different element."
+374,374.mp3,00:26:32.899,00:26:38.668,5.77,93,,"Capital P, small O is the symbol of Polonium, a different element.","P, small o is the symbol of polonium. a different element."
+375,375.mp3,00:26:39.143,00:26:41.968,2.83,100,,Titanium is element number twenty-two.,Titanium is element number 22.
+376,376.mp3,00:26:42.494,00:26:44.872,2.38,100,,The symbol of Tungsten is W.,The symbol of tungsten is W.
+377,377.mp3,00:26:45.384,00:26:49.710,4.33,100,,"The symbol of Titanium is capital T, small I.",The symbol of titanium is capital T small i.
+378,378.mp3,00:26:50.252,00:26:54.073,3.82,100,,"The symbol of Chromium is capital C, small R.",The symbol of chromium is capital C small r.
+379,379.mp3,00:26:54.574,00:26:58.227,3.65,100,,Vanadium is element number twenty-three.,Vanadium is element number 23.
+380,380.mp3,00:26:58.738,00:27:01.933,3.19,100,,Manganese is element number twenty-five.,Manganese is element number 25.
+381,381.mp3,00:27:02.414,00:27:05.509,3.10,100,,Iron is element number twenty-six.,Iron is element number 26.
+382,382.mp3,00:27:06.029,00:27:11.556,5.53,100,,"Capital M, small G is the symbol of Magnesium, a different element.","Capital M small g is the symbol of magnesium, a different element."
+383,383.mp3,00:27:12.094,00:27:14.530,2.44,100,,The symbol of Fluorine is F.,The symbol of fluorine is F.
+384,384.mp3,00:27:15.046,00:27:19.014,3.97,97,,"The symbol of Lead is capital P, small B.",The symbol of Laid is capital P small b.
+385,385.mp3,00:27:19.531,00:27:22.918,3.39,100,,"The symbol of Copper is capital C, small U.",The symbol of Copper is capital C small u.
+386,386.mp3,00:27:23.472,00:27:26.604,3.13,100,,Cobalt is element number twenty-seven.,Cobalt is element number 27.
+387,387.mp3,00:27:27.069,00:27:29.477,2.41,100,,Copper is element number twenty-nine.,Copper is element number 29.
+388,388.mp3,00:27:30.014,00:27:32.465,2.45,100,,Zinc is element number thirty.,Zinc is element number 30.
+389,389.mp3,00:27:32.975,00:27:36.985,4.01,100,,"The symbol of Calcium is capital C, small A.",The symbol of calcium is capital C small a.
+390,390.mp3,00:27:36.985,00:27:40.752,3.77,100,,"The symbol of Cobalt is capital C, small O.",The symbol of cobalt is capital C small o.
+391,391.mp3,00:27:41.293,00:27:43.776,2.48,100,,What is the valency of N A plus?,"What is the valency of Na +,?"
+392,392.mp3,00:27:44.258,00:27:47.081,2.82,100,,"What is N H four, one plus called?",What is NH4 1 plus called?
+393,393.mp3,00:27:47.613,00:27:50.366,2.75,100,,What is the formula of the calcium ion?,What is the formula of the calcium ion?
+394,394.mp3,00:27:50.899,00:27:54.213,3.31,100,,"What is the valency of S O four, two minus?","What is the valency of SO4, 2 minus?"
+395,395.mp3,00:27:54.736,00:27:56.790,2.05,100,,What is C L minus called?,What is Cl minus called?
+396,396.mp3,00:27:57.291,00:28:00.774,3.48,99,,What is the formula of the hydroxide ion?,What is the formula of the hydroxide iron?
+397,397.mp3,00:28:01.290,00:28:04.222,2.93,100,,What is the valency of A L three plus?,What is the valency of Al3 plus?
+398,398.mp3,00:28:04.733,00:28:07.985,3.25,100,,"What is C O three, two minus called?",What is CO3 2 minus called?
+399,399.mp3,00:28:08.499,00:28:11.286,2.79,98,,What is the formula of the nitrate ion?,What is the formula of the nitrate iron?
+400,400.mp3,00:28:11.772,00:28:15.078,3.31,98,,What kind of ion is M G two plus?,What kind of iron is Mg2 plus?
+401,401.mp3,00:28:15.615,00:28:18.807,3.19,100,,"What is the valency of P O four, three minus?",What is the valency of Po4 3 minus?
+402,402.mp3,00:28:19.291,00:28:21.943,2.65,98,,What is the formula of the zinc ion?,What is the formula of the zinc iron?
+403,403.mp3,00:28:22.421,00:28:24.278,1.86,86,,What is O two minus called?,What is O2 - called?
+404,404.mp3,00:28:24.818,00:28:27.845,3.03,100,,What is the formula of the sulphate ion?,What is the formula of the sulphate ion?
+405,405.mp3,00:28:28.337,00:28:31.315,2.98,100,,What is the valency of K plus?,What is the valency of K plus?
+406,406.mp3,00:28:31.856,00:28:34.631,2.78,96,,"What is P O four, three minus called?",What is PO4? 3 minus call.
+407,407.mp3,00:28:35.142,00:28:37.509,2.37,100,,Which one is a polyatomic ion?,Which one is a polyatomic ion?
+408,408.mp3,00:28:38.020,00:28:40.619,2.60,100,,What is the formula of the ammonium ion?,What is the formula of the ammonium ion?
+409,409.mp3,00:28:41.132,00:28:47.449,6.32,100,,"What is the valency of N O three, one minus? Careful, it has three oxygens!","What is the valency of NO3? 1 minus. Careful, it has 3 oxygens."
+410,410.mp3,00:28:47.938,00:28:50.450,2.51,100,,Which ion has valency two?,Which ion has valency 2?
+411,411.mp3,00:28:50.994,00:28:55.984,4.99,100,,Charge one plus means valency one. Sodium gives away one electron.,Charge 1 plus means valency 1. Sodium gives away 1 electron.
+412,412.mp3,00:28:56.496,00:29:04.053,7.56,100,,"N H four, one plus is the ammonium ion. Ammonia is N H three, a neutral molecule.","NH4, 1 plus is the ammonium ion. Ammonia is NH3, a neutral molecule."
+413,413.mp3,00:29:04.584,00:29:11.170,6.59,100,,"Calcium gives away two electrons, so its ion is C A two plus.",Calcium gives away two electrons so its ion is Ca2+.
+414,414.mp3,00:29:11.694,00:29:19.835,8.14,96,,"The whole group has charge two minus, so the valency is two. The four is only the number of O atoms.",The whole group has charged 2 - so the valency is 2. The 4 is only the number of O atoms.
+415,415.mp3,00:29:20.340,00:29:25.498,5.16,100,,A chlorine atom gains one electron and becomes the chloride ion.,A chlorine atom gains one electron and becomes the chloride ion.
+416,416.mp3,00:29:26.009,00:29:32.485,6.48,95,,"The hydroxide ion is O H minus, a group of two atoms with valency one.",The hydroxide ion is OH - a group of two atoms with valency 1.
+417,417.mp3,00:29:32.978,00:29:35.809,2.83,100,,Charge three plus means valency three.,Charge 3 plus means valency 3.
+418,418.mp3,00:29:36.349,00:29:44.736,8.39,100,,"C O three, two minus is the carbonate ion. Hydrogen carbonate is H C O three, one minus.",CO3 2 minus is the carbonate ion. Hydrogen carbonate is HCO3 1 minus.
+419,419.mp3,00:29:45.211,00:29:54.355,9.14,92,,"The nitrate ion is N O three, one minus with valency one. N O two, one minus is nitrite.",The nitrate ion is NO3 1 - with valency 1. NO2 1 - is nitrite.
+420,420.mp3,00:29:54.899,00:30:00.452,5.55,100,,A positive ion is a cation. A negative ion is an anion.,A positive ion is a cation. A negative ion is an anion.
+421,421.mp3,00:30:01.014,00:30:05.504,4.49,99,,"Phosphate has charge three minus, so its valency is three.",phosphate has charged 3 minus so its valency is 3.
+422,422.mp3,00:30:06.016,00:30:10.569,4.55,100,,"The zinc ion is Z N two plus, with valency two.",The zinc ion is Zn2 plus with valency 2
+423,423.mp3,00:30:11.067,00:30:16.970,5.90,99,,An oxygen atom gains two electrons and becomes the oxide ion.,and oxygen atom gains 2 electrons and becomes the oxide ion.
+424,424.mp3,00:30:17.459,00:30:27.087,9.63,96,,"Sulphate is S O four, two minus. S O three, two minus is sulphite and S two minus is sulphide.",Sulfate is SO4 2 minus SO3 2 minus is sulphide and S2 minus is sulphide.
+425,425.mp3,00:30:27.629,00:30:30.469,2.84,100,,Charge one plus means valency one.,Charge 1 plus means valency 1.
+426,426.mp3,00:30:30.979,00:30:34.615,3.64,100,,"P O four, three minus is the phosphate ion.","PO4, 3 minus is the phosphate ion."
+427,427.mp3,00:30:34.615,00:30:42.358,7.74,100,,"N H four plus is a group of atoms, one nitrogen and four hydrogens, carrying one charge.","NH4 plus is a group of atoms, 1 nitrogen and 4 hydrogens, carrying 1 charge."
+428,428.mp3,00:30:42.886,00:30:50.322,7.44,100,,"The ammonium ion is N H four, one plus. N H three is ammonia gas.","The ammonium ion is NH4 -1 plus, NH3 is ammonia gas."
+429,429.mp3,00:30:50.814,00:30:58.771,7.96,93,,"Look at the charge, not the three oxygens. N O three, one minus has charge one minus, so valency one.",Look at the charge not the three oxygens. NO3 1 - has charge 1 - so valency 1.
+430,430.mp3,00:30:59.314,00:31:07.343,8.03,91,,"Carbonate C O three, two minus has charge two minus, so its valency is two.",carbonate CO3 2 - has charge 2 - so its valency is 2.
+431,431.mp3,00:31:07.851,00:31:12.961,5.11,100,,"Valency two would need a charge of two plus, like M G two plus.","Valency 2 would need a charge of 2 +, like Mg2 +,"
+432,432.mp3,00:31:13.454,00:31:19.269,5.82,100,,"Valency three would need a charge of three plus, like A L three plus.","Valency 3 would need a charge of 3 +, like Al3+."
+433,433.mp3,00:31:19.768,00:31:30.917,11.15,100,,"Valency zero is for atoms that do not form ions, like the noble gases. N A plus has a charge, so its valency is not zero.","Valency 0 is for atoms that do not form ions like the noble gases. Na +, has a charge, so its valency is not 0."
+434,434.mp3,00:31:31.458,00:31:36.723,5.26,100,,"Ammonia is N H three, a neutral gas with no charge.","Ammonia is NH3, a neutral gas with no charge."
+435,435.mp3,00:31:37.212,00:31:42.924,5.71,100,,"Nitrate is N O three, one minus, made of nitrogen and oxygen.","Nitrate is NO3, 1 minus made of nitrogen and oxygen."
+436,436.mp3,00:31:43.451,00:31:50.890,7.44,100,,"Nitride is N three minus, a single nitrogen atom that has gained three electrons.","Nitride is N3 minus, a single nitrogen atom that has gained 3 electrons."
+437,437.mp3,00:31:51.390,00:31:57.027,5.64,100,,"Calcium loses two electrons, not one, so its charge is two plus.","Calcium loses 2 electrons, not 1, so its charge is 2 plus."
+438,438.mp3,00:31:57.534,00:32:04.412,6.88,100,,A minus sign means electrons were gained. Metals like calcium lose electrons and become positive.,A minus sign means electrons were gained. Metals like calcium lose electrons and become positive.
+439,439.mp3,00:32:04.893,00:32:10.672,5.78,100,,"C is carbon. The symbol of calcium is capital C, small A.",C is carbon. The symbol of calcium is capital C small a.
+440,440.mp3,00:32:11.217,00:32:15.725,4.51,100,,"The charge is two minus, so the valency is two, not one.",The charge is 2 minus so the valency is 2 not 1.
+441,441.mp3,00:32:16.257,00:32:20.844,4.59,100,,Nothing in sulphate gives three. Read the charge: two minus.,Nothing in sulphate gives 3. Read the charge 2 minus.
+442,442.mp3,00:32:21.431,00:32:25.511,4.08,100,,"Four is the number of oxygen atoms, not the valency.",4 is the number of oxygen atoms not the valency.
+443,443.mp3,00:32:26.032,00:32:33.635,7.60,100,,"Chlorine is the element itself, C L two gas. Its ion gets the ending, ide.","Chlorine is the element itself, Cl2 gas, its ion gets the ending IDE."
+444,444.mp3,00:32:34.187,00:32:40.863,6.68,100,,"Chlorate is C L O three, one minus, which also contains oxygen.",Chlorate is ClO3 1 minus which also contains oxygen.
+445,445.mp3,00:32:41.370,00:32:48.786,7.42,100,,There is no ion called chloro ion. A single non-metal ion ends in ide.,There is no ion called chloroion. A single non -metal ion ends in IDE.
+446,446.mp3,00:32:49.303,00:32:53.334,4.03,100,,"Hydroxide has a negative charge, not a positive one.","Hydroxide has a negative charge, not a positive one."
+447,447.mp3,00:32:53.859,00:32:59.751,5.89,100,,H plus is the hydrogen ion. Hydroxide has oxygen too.,H plus is the hydrogen ion. Hydroxide has oxygen too.
+448,448.mp3,00:33:00.261,00:33:09.737,9.48,100,,O two minus is the oxide ion. Hydroxide is oxygen and hydrogen together: O H minus.,O2 minus is the oxide ion. Hydroxide is oxygen and hydrogen together OH minus.
+449,449.mp3,00:33:10.250,00:33:17.108,6.86,100,,"A L three plus has a charge of three plus, so its valency is three, not one.","Al3 plus has a charge of 3 plus, so its valency is 3, not 1."
+450,450.mp3,00:33:17.621,00:33:24.127,6.51,100,,"A L three plus has a charge of three plus, so its valency is three, not two.","Al3 plus has a charge of 3 plus, so its valency is 3, not 2."
+451,451.mp3,00:33:24.660,00:33:29.935,5.27,99,,Aluminium does not form a four plus ion. Its charge is three plus.,"Aluminium does not form a 4 plus iron, its charge is 3 plus."
+452,452.mp3,00:33:30.427,00:33:35.675,5.25,99,,"Carbon dioxide is C O two, a neutral gas, not an ion.","Carbon dioxide is CO2, a neutral gas, not an iron."
+453,453.mp3,00:33:36.183,00:33:40.330,4.15,100,,"A carbide ion is carbon alone, with no oxygen.",A carbide ion is carbon alone with no oxygen.
+454,454.mp3,00:33:40.822,00:33:49.286,8.46,100,,"Hydrogen carbonate is H C O three, one minus. It has hydrogen and a charge of one minus.",Hydrogen carbonate is HCO3 1 minus. It has hydrogen and a charge of 1 minus.
+455,455.mp3,00:33:49.779,00:33:56.041,6.26,95,,"N O two, one minus is the nitrite ion, with only two oxygen atoms.","NO2, 1 - is the nitrite ion with only two oxygen atoms."
+456,456.mp3,00:33:56.574,00:34:00.856,4.28,100,,"Nitrate has a charge of one minus, not two minus.","Nitrate has a charge of 1 minus, not 2 minus."
+457,457.mp3,00:34:01.379,00:34:06.091,4.71,100,,"N three minus is the nitride ion, with no oxygen.",N3 minus is the nitride ion with no oxygen.
+458,458.mp3,00:34:06.575,00:34:13.209,6.63,98,,"Anions are negative ions. M G two plus has a plus sign, so it is a cation.","Onions are negative ions. Mg2 plus has a plus sign, so it is a cation."
+459,459.mp3,00:34:13.709,00:34:19.162,5.45,93,,"Phosphate has a charge of three minus, so its valency is three, not one.","Postfit has a charge of 3 minus, so its valency is 3, not 1."
+460,460.mp3,00:34:19.730,00:34:26.162,6.43,93,,"Phosphate has a charge of three minus, so its valency is three, not two.","Postfit has a charge of 3 minus, so its valency is 3, not 2."
+461,461.mp3,00:34:26.727,00:34:32.283,5.56,100,,"Zinc loses two electrons, so its charge is two plus, not one plus.","Zinc loses two electrons, so its charge is 2 plus, not 1 plus."
+462,462.mp3,00:34:32.810,00:34:37.850,5.04,100,,Zinc does not form a three plus ion. Its valency is two.,"Zinc does not form a 3 plus ion, its valency is 2."
+463,463.mp3,00:34:38.336,00:34:44.700,6.36,100,,"Zinc is a metal. Metals lose electrons and become positive, so the sign is plus.",Zinc is a metal. Metals lose electrons and become positive. So the sign is plus.
+464,464.mp3,00:34:45.216,00:34:50.087,4.87,99,,"Oxygen is the element itself, O two gas, not the ion.","Oxygen is the element itself. O2 gas, not the iron."
+465,465.mp3,00:34:50.578,00:34:56.722,6.14,100,,"Ozone is O three, a molecule of three oxygen atoms with no charge.","Ozone is O3, a molecule of 3 oxygen atoms with no charge."
+466,466.mp3,00:34:57.217,00:35:04.343,7.13,88,,Hydroxide is O H minus. It has hydrogen too and a charge of one minus.,Hydroxide is OH -. It has hydrogen 2 and a charge of 1 -.
+467,467.mp3,00:35:04.816,00:35:10.917,6.10,93,,"S O three, two minus is the sulphite ion, with three oxygen atoms.","SO3, 2 - is the sulphide ion with 3 oxygen atoms."
+468,468.mp3,00:35:11.459,00:35:15.838,4.38,100,,"S two minus is the sulphide ion, with no oxygen.",S2 minus is the sulphide ion with no oxygen.
+469,469.mp3,00:35:16.336,00:35:20.888,4.55,96,,"Sulphate has a charge of two minus, not one minus.",Sulfate has a charge of 2 minus not 1 minus.
+470,470.mp3,00:35:21.374,00:35:26.536,5.16,100,,Valency two would need a charge of two plus. K plus has one plus.,Valency 2 would need a charge of 2 plus. K plus has 1 plus.
+471,471.mp3,00:35:27.055,00:35:33.084,6.03,100,,Valency three would need a charge of three plus. K plus has one plus.,Valency 3 would need a charge of 3 plus. K plus has 1 plus.
+472,472.mp3,00:35:33.624,00:35:37.993,4.37,100,,"K plus has a charge, so its valency is not zero.","K plus has a charge. So, its valency is not 0."
+473,473.mp3,00:35:38.508,00:35:43.502,4.99,100,,"Phosphide is P three minus, phosphorus alone with no oxygen.",Phosphide is P3 minus. Phosphorus alone with no oxygen.
+474,474.mp3,00:35:44.065,00:35:48.097,4.03,100,,"Phosphorus is the element itself, not an ion.","phosphorus is the element itself, not an ion."
+475,475.mp3,00:35:48.592,00:35:52.527,3.93,100,,Phosphite has one oxygen atom less than phosphate.,Phosphite has one oxygen atom less than phosphate.
+476,476.mp3,00:35:53.056,00:35:58.651,5.59,100,,"N A plus is made of only one atom, sodium, so it is a simple ion.","Na plus is made of only one atom, sodium, so it is a simple ion."
+477,477.mp3,00:35:59.133,00:36:05.357,6.22,100,,"C L minus is made of only one atom, chlorine, so it is a simple ion.","Cl minus is made of only one atom, chlorine, so it is a simple ion."
+478,478.mp3,00:36:05.849,00:36:11.814,5.96,100,,"M G two plus is made of only one atom, magnesium, so it is a simple ion.","Mg2 plus is made of only one atom magnesium. So, it is a simple ion."
+479,479.mp3,00:36:12.335,00:36:17.419,5.08,100,,"N H three is ammonia, a neutral molecule with no charge.","NH3 is ammonia, a neutral molecule with no charge."
+480,480.mp3,00:36:17.938,00:36:22.755,4.82,100,,"The ammonium ion is positive: N H four, one plus.",The ammonium ion is positive NH4 1 plus.
+481,481.mp3,00:36:23.295,00:36:26.199,2.90,100,,N three minus is the nitride ion.,N3 minus is the nitride ion.
+482,482.mp3,00:36:26.740,00:36:30.793,4.05,100,,"The charge is only one minus, so the valency is one.","The charge is only 1 minus, so the valency is 1."
+483,483.mp3,00:36:31.298,00:36:35.840,4.54,100,,The three counts the oxygen atoms. It is not the valency.,The three counts the oxygen atoms. It is not the valency.
+484,484.mp3,00:36:36.332,00:36:42.602,6.27,100,,"Nothing in N O three, one minus gives four. Read the charge: one minus.","Nothing in NO3, 1 minus gives 4. Read the charge 1 minus."
+485,485.mp3,00:36:43.135,00:36:49.315,6.18,94,,"O H minus has a charge of one minus, so its valency is one.","OH - has a charge of 1 minus, so its valency is 1."
+486,486.mp3,00:36:49.315,00:36:56.095,6.78,100,,"N O three, one minus has a charge of one minus, so its valency is one.","NO3 1 minus has a charge of 1 minus, so its valency is 1."
+487,487.mp3,00:36:56.570,00:37:02.746,6.18,100,,"A L three plus has a charge of three plus, so its valency is three.",AL3 plus has a charge of 3 plus. So its valency is 3.
+488,488.mp3,00:37:03.317,00:37:06.197,2.88,100,,Who gave the law of conservation of mass?,who gave the law of conservation of mass.
+489,489.mp3,00:37:06.744,00:37:16.556,9.81,95,,Five point three grams of sodium carbonate reacts with six point zero grams of ethanoic acid. What is the total mass of the products?,5 .3 grams of sodium carbonate reacts with 6 .0 grams of ethanoic acid. What is the total mass of the products?
+490,490.mp3,00:37:17.060,00:37:27.569,10.51,96,,In our Digital Lab the closed flask weighs one hundred and fifty-two point three six grams before mixing. How much does it weigh after mixing?,"In our digital lab, the closed flask weighs 152 .36 grams before mixing. How much does it weigh after mixing?"
+491,491.mp3,00:37:28.109,00:37:35.803,7.69,100,,Twelve grams of carbon burns fully in thirty-two grams of oxygen. What mass of C O two is formed?,12 grams of carbon burns fully in 32 grams of oxygen. What mass of CO2 is formed?
+492,492.mp3,00:37:36.362,00:37:39.166,2.80,100,,Who gave the law of constant proportions?,Who gave the law of constant proportions?
+493,493.mp3,00:37:39.697,00:37:43.957,4.26,100,,What is the ratio of hydrogen to oxygen by mass in water?,What is the ratio of hydrogen to oxygen by mass in water?
+494,494.mp3,00:37:44.504,00:37:52.954,8.45,100,,Hydrogen and oxygen combine in one to eight by mass. How much oxygen is needed for three grams of hydrogen?,Hydrogen and oxygen combine in 1 to 8 by mass. How much oxygen is needed for 3 grams of hydrogen?
+495,495.mp3,00:37:53.466,00:38:00.009,6.54,100,,True or false? All matter is made of very tiny particles called atoms.,True or false? All matter is made of very tiny particles called atoms.
+496,496.mp3,00:38:00.506,00:38:06.330,5.82,87,,True or false? Atoms can be created or destroyed in a chemical reaction.,True Leather Falls Atoms can be created leather destroyed in a chemical reaction.
+497,497.mp3,00:38:06.824,00:38:13.600,6.78,94,,True or false? Atoms of a given element are identical in mass and chemical properties.,True Leather Falls Atoms of a given element are identical in mass and chemical properties.
+498,498.mp3,00:38:14.114,00:38:20.608,6.49,94,,True or false? Atoms combine in the ratio of small whole numbers to form compounds.,True Leather Falls Atoms combine in the ratio of small whole numbers to form compounds.
+499,499.mp3,00:38:21.140,00:38:25.877,4.74,100,,"What is the atomicity of argon, capital A, small R?",What is the atomicity of argon capital A small r?
+500,500.mp3,00:38:26.414,00:38:30.016,3.60,100,,"What is the atomicity of chlorine, C L two?",What is the atomicity of chlorine cl2?
+501,501.mp3,00:38:30.496,00:38:33.724,3.23,100,,"What is the atomicity of ozone, O three?",What is the atomicity of ozone o3?
+502,502.mp3,00:38:34.249,00:38:38.075,3.83,100,,"What is the atomicity of phosphorus, P four?",What is the atomicity of phosphorus P4?
+503,503.mp3,00:38:38.576,00:38:45.136,6.56,100,,What is the molecular mass of H two O? Take H as one and O as sixteen.,What is the molecular mass of H2O? Take H as 1 and O as 16.
+504,504.mp3,00:38:45.616,00:38:51.753,6.14,100,,What is the molecular mass of C O two? Take C as twelve and O as sixteen.,What is the molecular mass of CO2? Take C as 12 and O as 16.
+505,505.mp3,00:38:52.254,00:38:58.222,5.97,100,,What is the molecular mass of N H three? Take N as fourteen and H as one.,What is the molecular mass of NH3? Take N as 14 and H as 1.
+506,506.mp3,00:38:58.735,00:39:07.957,9.22,100,,"What is the molecular mass of H two S O four? Take H as one, S as thirty-two and O as sixteen.","What is the molecular mass of H2SO4? Take H as 1, S as 32 and O as 16."
+507,507.mp3,00:39:08.490,00:39:16.432,7.94,97,,What is the formula unit mass of N A C L? Take sodium as twenty-three and chlorine as thirty-five point five.,What is the formula unit mass of NaCl? Take sodium as 23 and chlorine as 35 .5.
+508,508.mp3,00:39:16.897,00:39:23.917,7.02,94,,Lavoisier showed that mass is neither created nor destroyed in a chemical reaction.,Lavau's air showed that mass is neither created nor destroyed in a chemical reaction.
+509,509.mp3,00:39:24.453,00:39:30.995,6.54,88,,Five point three plus six point zero equals eleven point three grams. Mass is conserved.,5 .3 plus 6 .0 equals 11 .3 grams mass is conserved.
+510,510.mp3,00:39:30.995,00:39:40.326,9.33,95,,"Mass can neither be created nor destroyed, so the closed flask still weighs one hundred and fifty-two point three six grams.","Mass can neither be created nor destroyed, so the closed flask still weighs 152 .36 grams."
+511,511.mp3,00:39:40.828,00:39:44.968,4.14,100,,Twelve plus thirty-two equals forty-four grams of C O two.,12 plus 32 equals 44 grams of CO2.
+512,512.mp3,00:39:45.472,00:39:51.289,5.82,98,,Proust: a compound always has its elements in a fixed ratio by mass.,"Proost, a compound always has its elements in a fixed ratio by mass."
+513,513.mp3,00:39:51.791,00:39:59.459,7.67,100,,"Two to one is the ratio of atoms. By mass it is two times one to sixteen, which is one to eight.","2 to 1 is the ratio of atoms. By mass, it is 2 times 1 to 16, which is 1 to 8."
+514,514.mp3,00:39:59.946,00:40:04.459,4.51,100,,Three times eight equals twenty-four grams of oxygen.,3 times 8 equals 24 grams of oxygen.
+515,515.mp3,00:40:04.968,00:40:09.029,4.06,100,,This is the first postulate of Dalton's atomic theory.,This is the first postulate of Dalton's atomic theory.
+516,516.mp3,00:40:09.535,00:40:14.760,5.23,100,,Atoms are neither created nor destroyed. That is why mass is conserved.,Atoms are neither created nor destroyed. That is why mass is conserved.
+517,517.mp3,00:40:15.297,00:40:18.725,3.43,100,,This is a postulate of Dalton's atomic theory.,This is a postulate of Dalton's atomic theory.
+518,518.mp3,00:40:19.216,00:40:23.801,4.59,100,,Noble gases like argon exist as single atoms.,Noble gases like argon exist as single atoms.
+519,519.mp3,00:40:24.343,00:40:27.810,3.47,100,,C L two has two atoms in each molecule.,Cl2 has two atoms in each molecule.
+520,520.mp3,00:40:28.338,00:40:31.715,3.38,100,,One ozone molecule has three oxygen atoms.,One ozone molecule has three oxygen atoms.
+521,521.mp3,00:40:32.270,00:40:35.724,3.45,97,,P four has four atoms in each molecule.,V4 has four atoms in each molecule.
+522,522.mp3,00:40:36.270,00:40:40.351,4.08,100,,Two times one plus sixteen equals eighteen U.,"2 times 1 plus 16 equals 18u,"
+523,523.mp3,00:40:40.907,00:40:46.135,5.23,100,,Twelve plus two times sixteen equals forty-four U.,"12 plus 2 times 16 equals 44u,"
+524,524.mp3,00:40:46.669,00:40:50.727,4.06,100,,Fourteen plus three times one equals seventeen U.,14 plus 3 times 1 equals 17u.
+525,525.mp3,00:40:51.218,00:40:57.965,6.75,100,,Two times one plus thirty-two plus four times sixteen equals ninety-eight U.,2 times 1 plus 32 plus 4 times 16 equals 98 U.
+526,526.mp3,00:40:58.503,00:41:04.347,5.84,91,,Twenty-three plus thirty-five point five equals fifty-eight point five U.,23 plus 35 .5 equals 58 .5 U.
+527,527.mp3,00:41:04.833,00:41:08.629,3.80,100,,Proust gave the law of constant proportions.,Proust gave the law of constant proportions.
+528,528.mp3,00:41:09.134,00:41:11.309,2.18,100,,Dalton gave the atomic theory.,Dalton gave the atomic theory.
+529,529.mp3,00:41:11.767,00:41:16.096,4.33,97,,Berzelius suggested writing elements as letter symbols.,Barzellius suggested writing elements as letter symbols.
+530,530.mp3,00:41:16.578,00:41:21.845,5.27,100,,"Nothing new enters a closed flask, so the mass cannot increase.",Nothing new enters a closed flask so the mass cannot increase.
+531,531.mp3,00:41:22.352,00:41:27.130,4.78,100,,"Nothing escapes from a closed flask, so the mass cannot decrease.",Nothing escapes from a closed flask so the mass cannot decrease.
+532,532.mp3,00:41:27.613,00:41:32.709,5.10,100,,Matter never disappears. The flask and everything in it still have mass.,Matter never disappears. The flask and everything in it still have mass.
+533,533.mp3,00:41:33.216,00:41:36.944,3.73,100,,Lavoisier gave the law of conservation of mass.,Lavoisier gave the law of conservation of mass.
+534,534.mp3,00:41:37.464,00:41:43.326,5.86,99,,Avogadro is known for the Avogadro number and his law about gases.,Avogadro is known for the Avogadro number and is law about gases.
+535,535.mp3,00:41:43.868,00:41:49.696,5.83,100,,"Two to one is the ratio of the number of atoms in H two O, not of their mass.","2 to 1 is the ratio of the number of atoms in H2O, not of their mass."
+536,536.mp3,00:41:50.182,00:41:59.309,9.13,100,,"One oxygen atom weighs sixteen, but water has two hydrogen atoms: two to sixteen, which is one to eight.","One oxygen atom weighs 16, but water has two hydrogen atoms 2 to 16, which is 1 to 8."
+537,537.mp3,00:41:59.781,00:42:06.176,6.39,100,,"This is upside down. Oxygen is the heavier part, so hydrogen to oxygen is one to eight.","This is upside down. Oxygen is the heavier part, so hydrogen to oxygen is 1 to 8."
+538,538.mp3,00:42:06.653,00:42:13.385,6.73,100,,"Dalton said all matter is made of tiny particles called atoms, so the statement is true.","Dalton said, all matter is made of tiny particles called atoms, so the statement is true."
+539,539.mp3,00:42:13.854,00:42:20.025,6.17,97,,"Atoms are never created or destroyed in a chemical reaction, so the statement is false.","Atoms are never created later destroyed in a chemical reaction, so the statement is false."
+540,540.mp3,00:42:20.025,00:42:27.116,7.09,100,,"Dalton said atoms of one element are identical in mass and properties, so the statement is true.","Dalton said, atoms of one element are identical in mass and properties, so the statement is true."
+541,541.mp3,00:42:27.614,00:42:33.223,5.61,100,,"Atoms do combine in small whole-number ratios, so the statement is true.",Atoms do combine in small whole number ratios. So the statement is true.
+542,542.mp3,00:42:33.698,00:42:37.497,3.80,100,,Monoatomic means one atom in each molecule.,Monoatomic means one atom in each molecule.
+543,543.mp3,00:42:37.928,00:42:41.955,4.03,100,,Diatomic means two atoms in each molecule.,Diatomic means 2 atoms in each molecule.
+544,544.mp3,00:42:42.516,00:42:46.204,3.69,100,,Triatomic means three atoms in each molecule.,Triatomic means 3 atoms in each molecule.
+545,545.mp3,00:42:46.763,00:42:50.837,4.07,100,,Tetra-atomic means four atoms in each molecule.,Tetraatomic means 4 atoms in each molecule.
+546,546.mp3,00:42:51.374,00:42:54.240,2.87,100,,But argon has just one atom.,But argon has just 1 atom.
+547,547.mp3,00:42:54.739,00:42:57.090,2.35,100,,But chlorine has two atoms.,But chlorine has 2 atoms.
+548,548.mp3,00:42:57.620,00:43:00.040,2.42,100,,But ozone has three atoms.,But ozone has 3 atoms.
+549,549.mp3,00:43:00.575,00:43:03.124,2.55,100,,But phosphorus has four atoms.,But phosphorus has four atoms.
+550,550.mp3,00:43:03.608,00:43:11.587,7.98,100,,"Board A. Drag each Latin name to its element. Gold, Silver, Iron, Sodium, Potassium.","Board A. Drag each Latin name to its element. Gold, Silver, Iron, Sodium, Potassium."
+551,551.mp3,00:43:12.091,00:43:20.036,7.95,100,,"Board B. Drag each Latin name to its element. Copper, Mercury, Lead, Tin, Tungsten.","Board B. Drag each Latin name to its element. Copper, Mercury, Lead, Tin, Tungsten."
+552,552.mp3,00:43:20.580,00:43:24.149,3.57,100,,Aurum. Now tap the element box for Aurum.,Aurum. Now tap the element box for Aurum.
+553,553.mp3,00:43:24.667,00:43:28.952,4.29,100,,Argentum. Now tap the element box for Argentum.,Argentum. Now tap the element box for Argentum.
+554,554.mp3,00:43:29.486,00:43:32.864,3.38,100,,Ferrum. Now tap the element box for Ferrum.,Ferrum. Now tap the element box for Ferrum.
+555,555.mp3,00:43:33.370,00:43:38.142,4.77,100,,Natrium. Now tap the element box for Natrium.,"Natrium, now tap the element box for Natrium."
+556,556.mp3,00:43:38.674,00:43:42.404,3.73,94,,Kalium. Now tap the element box for Kalium.,Calium now tap the element box for Calium.
+557,557.mp3,00:43:42.893,00:43:51.718,8.82,39,"rebuilt: the recording spelled it out, so the clip joins Cuprum (line 577) and the tap phrase (line 559)",Cuprum. Now tap the element box for Cuprum.,C -U -B -B -R -E -M -B -S -O -R -M -B -O -A -O -M -B -U -B -R -R -M
+558,558.mp3,00:43:52.263,00:43:57.189,4.93,88,,Hydrargyrum. Now tap the element box for Hydrargyrum.,Hydrogerum. Now tap the element box for Hydrogerum.
+559,559.mp3,00:43:57.720,00:44:01.455,3.74,100,,Plumbum. Now tap the element box for Plumbum.,Plumbum. Now tap the element box for Plumbum.
+560,560.mp3,00:44:01.928,00:44:06.424,4.50,93,,Stannum. Now tap the element box for Stannum.,Stanham Now tap the element box for Stanum.
+561,561.mp3,00:44:06.977,00:44:11.355,4.38,100,,Wolfram. Now tap the element box for Wolfram.,Wolfram. Now tap the element box for Wolfram.
+562,562.mp3,00:44:11.858,00:44:18.439,6.58,93,,"Gold. In Latin it is called Aurum, so its symbol is capital A, small U.",In Latin it is called orum so its symbol is capital A small u.
+563,563.mp3,00:44:18.985,00:44:25.570,6.59,100,,"Silver. In Latin it is called Argentum, so its symbol is capital A, small G.","silver. In Latin it is called Argentum, so its symbol is capital A small G."
+564,564.mp3,00:44:26.098,00:44:32.956,6.86,94,,"Iron. In Latin it is called Ferrum, so its symbol is capital F, small E.","Iron. In Latin it is called pharum, so its symbol is capital F, small e."
+565,565.mp3,00:44:33.453,00:44:40.014,6.56,100,,"Sodium. In Latin it is called Natrium, so its symbol is capital N, small A.","Sodium. In Latin it is called Natrium, so its symbol is capital N small a."
+566,566.mp3,00:44:40.502,00:44:46.215,5.71,94,,"Potassium. In Latin it is called Kalium, so its symbol is capital K.","Potassium. In Latin it is called So, its symbol is capital K."
+567,567.mp3,00:44:46.746,00:44:54.029,7.28,100,,"Copper. In Latin it is called Cuprum, so its symbol is capital C, small U.","Copper. In Latin it is called cuprum so its symbol is capital C small u,"
+568,568.mp3,00:44:54.575,00:45:01.980,7.41,98,,"Mercury. In Latin it is called Hydrargyrum, so its symbol is capital H, small G.","mercury. In Latin it is called hydragirum so its symbol is capital H small g,"
+569,569.mp3,00:45:02.492,00:45:09.032,6.54,100,,"Lead. In Latin it is called Plumbum, so its symbol is capital P, small B.","lead. In Latin it is called plumbum So, its symbol is capital P small b."
+570,570.mp3,00:45:09.562,00:45:16.934,7.37,95,,"Tin. In Latin it is called Stannum, so its symbol is capital S, small N.","In Latin it is called stahnum, so its symbol is capital S small n."
+571,571.mp3,00:45:17.468,00:45:23.349,5.88,92,,"Tungsten. In Latin it is called Wolfram, so its symbol is capital W.","In Latin it is called wolfram, so its symbol is capital W."
+572,572.mp3,00:45:23.864,00:45:28.352,4.49,97,,Aurum belongs to gold. See the glowing box? Drag it there.,Orum belongs to gold. See the glowing box. Drag it there.
+573,573.mp3,00:45:28.895,00:45:33.235,4.34,100,,Argentum belongs to silver. See the glowing box? Drag it there.,Argentum belongs to silver. See the glowing box? Drag it there.
+574,574.mp3,00:45:33.235,00:45:37.981,4.75,100,,Ferrum belongs to iron. See the glowing box? Drag it there.,Ferrum belongs to iron. See the glowing box? Drag it there.
+575,575.mp3,00:45:38.488,00:45:43.552,5.06,100,,Natrium belongs to sodium. See the glowing box? Drag it there.,Natrium belongs to sodium. See the glowing box. Drag it there.
+576,576.mp3,00:45:44.108,00:45:49.155,5.05,98,,Kalium belongs to potassium. See the glowing box? Drag it there.,Calium belongs to potassium. See the glowing box. Drag it there.
+577,577.mp3,00:45:49.690,00:45:55.881,6.19,94,,Cuprum belongs to copper. See the glowing box? Drag it there.,QPPRAM belongs to copper. See the glowing box. Drag it there.
+578,578.mp3,00:45:56.418,00:46:02.633,6.21,96,,Hydrargyrum belongs to mercury. See the glowing box? Drag it there.,Hydragurgerum belongs to mercury. See the glowing box. Drag it there.
+579,579.mp3,00:46:03.143,00:46:07.465,4.32,99,,Plumbum belongs to lead. See the glowing box? Drag it there.,Lumbum belongs to lead. See the glowing box. Drag it there.
+580,580.mp3,00:46:07.933,00:46:12.519,4.59,100,,Stannum belongs to tin. See the glowing box? Drag it there.,Stannum belongs to tin. See the glowing box. Drag it there.
+581,581.mp3,00:46:13.055,00:46:18.604,5.55,100,,Wolfram belongs to tungsten. See the glowing box? Drag it there.,Wolfram belongs to Tungsten. See the glowing box. Drag it there.
+582,582.mp3,00:46:19.145,00:46:21.557,2.41,100,,Which Latin name belongs to it?,Which Latin name belongs to it?
+583,583.mp3,00:46:22.091,00:46:26.850,4.76,100,,Board complete! All five matched. Glitter stars for you!,Board complete. All five matched. Glitter stars for you.
+584,584.mp3,00:46:27.392,00:46:33.295,5.90,92,,"Pick a Latin name chip first. Drag it, or tap it and then tap a box.",Pick a Latin name chip first. Drag it. Lay the tap it and then tap a box.
+585,585.mp3,00:46:33.769,00:46:41.524,7.76,100,,Make the formula of Sodium chloride. N A plus has valency one. C L minus has valency one.,"Make the formula of sodium chloride. Na plus has valency 1, Cl minus has valency 1."
+586,586.mp3,00:46:42.016,00:46:49.962,7.95,100,,Make the formula of Potassium hydroxide. K plus has valency one. O H minus has valency one.,"Make the formula of potassium hydroxide. K plus has valency 1, OH minus has valency 1."
+587,587.mp3,00:46:50.495,00:46:58.883,8.39,100,,"Make the formula of Ammonium chloride. N H four, one plus has valency one. C L minus has valency one.","Make the formula of ammonium chloride. NH4, 1 plus has valency 1. Cl minus has valency 1."
+588,588.mp3,00:46:59.380,00:47:08.120,8.74,100,,Make the formula of Magnesium chloride. M G two plus has valency two. C L minus has valency one.,Make the formula of magnesium chloride. Mg2 plus has valency 2. Cl minus has valency 1.
+589,589.mp3,00:47:08.657,00:47:18.160,9.50,100,,Make the formula of Calcium hydroxide. C A two plus has valency two. O H minus has valency one.,"Make the formula of calcium hydroxide. Ca2 plus has valency 2, OH minus has valency 1."
+590,590.mp3,00:47:18.652,00:47:28.450,9.80,100,,"Make the formula of Zinc nitrate. Z N two plus has valency two. N O three, one minus has valency one.","Make the formula of zinc nitrate. Zn2 plus has valency 2, NO3, 1 minus has valency 1."
+591,591.mp3,00:47:28.984,00:47:37.875,8.89,99,,Make the formula of Aluminium chloride. A L three plus has valency three. C L minus has valency one.,"Make the formula of aluminum chloride. Al3 plus has valency 3, Cl minus has valency 1."
+592,592.mp3,00:47:38.416,00:47:47.116,8.70,99,,Make the formula of Aluminium hydroxide. A L three plus has valency three. O H minus has valency one.,"Make the formula of aluminum hydroxide. Al3 plus has valency 3, OH minus has valency 1."
+593,593.mp3,00:47:47.614,00:47:55.820,8.21,100,,Make the formula of Sodium oxide. N A plus has valency one. O two minus has valency two.,"Make the formula of sodium oxide. Na plus has valency 1, O2 minus has valency 2."
+594,594.mp3,00:47:56.338,00:48:05.010,8.67,100,,"Make the formula of Potassium sulphate. K plus has valency one. S O four, two minus has valency two.","Make the formula of potassium sulphate. K plus has valency 1, SO4 2 minus has valency 2."
+595,595.mp3,00:48:05.528,00:48:15.622,10.09,98,,"Make the formula of Ammonium sulphate. N H four, one plus has valency one. S O four, two minus has valency two.",Make the formula of ammonium sulfate NH4 1 plus has valency 1 SO4 2 minus has valency 2.
+596,596.mp3,00:48:16.093,00:48:24.692,8.60,100,,"Make the formula of Sodium carbonate. N A plus has valency one. C O three, two minus has valency two.","Make the formula of sodium carbonate Na plus has valency 1, CO3 2 minus has valency 2."
+597,597.mp3,00:48:25.213,00:48:33.205,7.99,100,,Make the formula of Calcium oxide. C A two plus has valency two. O two minus has valency two.,Make the formula of calcium oxide. Ca2 plus has valency 2. O2 minus has valency 2.
+598,598.mp3,00:48:33.205,00:48:42.758,9.55,98,,"Make the formula of Magnesium sulphate. M G two plus has valency two. S O four, two minus has valency two.",Make the formula of magnesium sulfate. Mg2 plus has valency 2. So4 2 minus has valency 2.
+599,599.mp3,00:48:43.287,00:48:52.780,9.49,100,,"Make the formula of Zinc carbonate. Z N two plus has valency two. C O three, two minus has valency two.","Make the formula of zinc carbonate Zn2 plus has valency 2, Co3 2 minus has valency 2."
+600,600.mp3,00:48:53.295,00:49:02.067,8.77,99,,Make the formula of Aluminium oxide. A L three plus has valency three. O two minus has valency two.,"Make the formula of aluminum oxide. Al3 plus has valency 3, O2 minus has valency 2."
+601,601.mp3,00:49:02.572,00:49:12.088,9.52,98,,"Make the formula of Aluminium sulphate. A L three plus has valency three. S O four, two minus has valency two.",Make the formula of aluminum sulfate Al3 plus has valency 3 So4 2 minus has valency 2.
+602,602.mp3,00:49:12.573,00:49:21.729,9.16,100,,"Make the formula of Calcium phosphate. C A two plus has valency two. P O four, three minus has valency three.",Make the formula of calcium phosphate Ca2 plus has valency 2 Po4 3 minus has valency 3.
+603,603.mp3,00:49:22.261,00:49:31.351,9.09,100,,"Make the formula of Sodium phosphate. N A plus has valency one. P O four, three minus has valency three.","Make the formula of sodium phosphate Na plus has valency 1, P O 4, 3 minus has valency 3."
+604,604.mp3,00:49:31.851,00:49:41.912,10.06,99,,"Make the formula of Aluminium phosphate. A L three plus has valency three. P O four, three minus has valency three.","Make the formula of aluminum phosphate Al 3 plus has valency 3, P O 4, 3 minus has valency 3."
+605,605.mp3,00:49:42.405,00:49:51.091,8.69,96,,"Drag each valency number along its glowing arrow to the other ion. Or tap a number, then tap a box.","Drag each valency number along its glowing arrow to the other ion. Leather, tap a number, then tap a box."
+606,606.mp3,00:49:51.609,00:49:57.405,5.80,100,,Drag each valency across to the other ion. This is the criss-cross.,Drag each valency across to the other ion. This is the crisscross.
+607,607.mp3,00:49:57.949,00:50:02.138,4.19,100,,Correct! That number goes under sodium. Now place the other one!,"Correct, that number goes under sodium. Now place the other one."
+608,608.mp3,00:50:02.668,00:50:07.357,4.69,100,,Correct! That number goes under potassium. Now place the other one!,"Correct, that number goes under potassium. Now place the other one."
+609,609.mp3,00:50:07.883,00:50:13.075,5.19,100,,Correct! That number goes under ammonium. Now place the other one!,Correct. That number goes under ammonium. Now place the other one.
+610,610.mp3,00:50:13.627,00:50:18.103,4.48,100,,Correct! That number goes under calcium. Now place the other one!,Correct. That number goes under calcium. Now place the other one.
+611,611.mp3,00:50:18.596,00:50:23.510,4.91,100,,Correct! That number goes under magnesium. Now place the other one!,Correct. That number goes under magnesium. Now place the other one.
+612,612.mp3,00:50:24.025,00:50:28.101,4.08,100,,Correct! That number goes under zinc. Now place the other one!,Correct. That number goes under zinc. Now place the other one.
+613,613.mp3,00:50:28.595,00:50:33.509,4.91,100,,Correct! That number goes under aluminium. Now place the other one!,correct that number goes under aluminium now place the other one
+614,614.mp3,00:50:34.022,00:50:38.460,4.44,100,,Correct! That number goes under chloride. Now place the other one!,correct that number goes under chloride now place the other one
+615,615.mp3,00:50:38.990,00:50:43.796,4.81,100,,Correct! That number goes under hydroxide. Now place the other one!,correct that number goes under hydroxide now place the other one
+616,616.mp3,00:50:44.340,00:50:48.633,4.29,100,,Correct! That number goes under nitrate. Now place the other one!,correct that number goes under nitrate now place the other one
+617,617.mp3,00:50:49.144,00:50:54.364,5.22,100,,Correct! That number goes under oxide. Now place the other one!,Correct. That number goes under oxide. Now place the other one.
+618,618.mp3,00:50:54.918,00:50:59.543,4.62,100,,Correct! That number goes under sulphate. Now place the other one!,Correct. That number goes under sulphate. Now place the other one.
+619,619.mp3,00:51:00.035,00:51:04.741,4.71,100,,Correct! That number goes under carbonate. Now place the other one!,Correct. That number goes under carbonate. Now place the other one.
+620,620.mp3,00:51:05.234,00:51:10.356,5.12,100,,Correct! That number goes under phosphate. Now place the other one!,Correct. That number goes under phosphate. Now place the other one.
+621,621.mp3,00:51:10.914,00:51:16.930,6.02,100,,"Cross over! The valency of sodium goes to the other ion, into the glowing box.","Cross over, the valency of sodium goes to the other ion into the glowing box."
+622,622.mp3,00:51:17.466,00:51:23.213,5.75,100,,"Cross over! The valency of potassium goes to the other ion, into the glowing box.","Cross over, the valency of potassium goes to the other ion into the glowing box."
+623,623.mp3,00:51:23.714,00:51:30.438,6.72,100,,"Cross over! The valency of ammonium goes to the other ion, into the glowing box.","Cross over, the valency of ammonium goes to the other ion into the glowing box."
+624,624.mp3,00:51:30.979,00:51:36.895,5.92,99,,"Cross over! The valency of calcium goes to the other ion, into the glowing box.",Cross over the valency of calcium goes to the other iron into the glowing box.
+625,625.mp3,00:51:37.395,00:51:43.815,6.42,99,,"Cross over! The valency of magnesium goes to the other ion, into the glowing box.",Cross over the valency of magnesium goes to the other iron into the glowing box.
+626,626.mp3,00:51:44.342,00:51:50.617,6.28,99,,"Cross over! The valency of zinc goes to the other ion, into the glowing box.",Cross over the valency of zinc goes to the other iron into the glowing box.
+627,627.mp3,00:51:51.145,00:51:57.819,6.67,100,,"Cross over! The valency of aluminium goes to the other ion, into the glowing box.",Cross over the valency of aluminium goes to the other ion into the glowing box.
+628,628.mp3,00:51:58.342,00:52:04.595,6.25,100,,"Cross over! The valency of chloride goes to the other ion, into the glowing box.",Cross over the valency of chloride goes to the other ion into the glowing box.
+629,629.mp3,00:52:05.139,00:52:11.444,6.30,100,,"Cross over! The valency of hydroxide goes to the other ion, into the glowing box.",Cross over the valency of hydroxide goes to the other ion into the glowing box.
+630,630.mp3,00:52:12.017,00:52:18.593,6.58,100,,"Cross over! The valency of nitrate goes to the other ion, into the glowing box.",Cross over the valency of nitrate goes to the other ion into the glowing box.
+631,631.mp3,00:52:19.147,00:52:25.646,6.50,100,,"Cross over! The valency of oxide goes to the other ion, into the glowing box.",Cross over the valency of oxide goes to the other ion into the glowing box.
+632,632.mp3,00:52:26.182,00:52:32.371,6.19,100,,"Cross over! The valency of sulphate goes to the other ion, into the glowing box.",Cross over the valency of sulphate goes to the other ion into the glowing box.
+633,633.mp3,00:52:32.907,00:52:39.576,6.67,100,,"Cross over! The valency of carbonate goes to the other ion, into the glowing box.",Cross over. The valency of carbonate goes to the other ion into the glowing box.
+634,634.mp3,00:52:40.101,00:52:46.553,6.45,100,,"Cross over! The valency of phosphate goes to the other ion, into the glowing box.",Cross over. The valency of phosphate goes to the other ion into the glowing box.
+635,635.mp3,00:52:47.048,00:52:53.255,6.21,100,,"Good crossing. Now: add brackets, cut down, or is the formula ready?",Good crossing. Now add brackets. Cut down. Leda is the formula ready.
+636,636.mp3,00:52:53.773,00:52:56.808,3.03,100,,Now tap the box where this number goes.,Now tap the box where this number goes.
+637,637.mp3,00:52:57.302,00:53:01.169,3.87,100,,"Pick a valency number first, then tap this box.",Pick a valency number first then tap this box.
+638,638.mp3,00:53:01.697,00:53:04.897,3.20,100,,Brackets added around the group. Anything more?,Brackets added around the group. Anything more?
+639,639.mp3,00:53:05.384,00:53:08.797,3.41,100,,Two to two becomes one to one. Anything more?,2 to 2 becomes 1 to 1. Anything more?
+640,640.mp3,00:53:09.309,00:53:12.750,3.44,100,,Three to three becomes one to one. Anything more?,3 to 3 becomes 1 to 1. Anything more?
+641,641.mp3,00:53:13.247,00:53:16.392,3.14,100,,First cut down: both numbers are the same.,First cut down. Both numbers are the same.
+642,642.mp3,00:53:16.889,00:53:19.101,2.21,100,,Brackets are already added.,Brackets are already added.
+643,643.mp3,00:53:19.617,00:53:26.381,6.76,98,,No brackets needed. Brackets are only for a group of atoms taken two or three times.,No brackets needed. Brackets are only for a group of atoms taken 2 -3 times.
+644,644.mp3,00:53:26.894,00:53:28.294,1.40,100,,Already cut down.,Already cut down.
+645,645.mp3,00:53:28.828,00:53:34.758,5.93,100,,"Cannot cut down. Cut down only when both numbers are the same, like two and two.","Cannot cut down. Cut down only when both numbers are the same, like 2 and 2."
+646,646.mp3,00:53:35.293,00:53:39.876,4.58,100,,"Not ready. Both numbers are the same, so cut down first.",Not ready. Both numbers are the same. So cut down first.
+647,647.mp3,00:53:40.412,00:53:46.296,5.88,100,,"Not ready. A group of atoms is taken more than once, so it needs brackets.",Not ready. A group of atoms is taken more than once so it needs brackets.
+648,648.mp3,00:53:46.813,00:53:48.756,1.94,100,,The number one is not written.,The number one is not written.
+649,649.mp3,00:53:49.296,00:53:55.351,6.06,98,,N A C L is Sodium chloride. Rule: ones are not written.,NacL is Sodium Chloride. Rule once are not written.
+650,650.mp3,00:53:55.866,00:54:01.530,5.66,98,,K O H is Potassium hydroxide. Rule: ones are not written.,KoH is Potassium Hydroxide. Rule once are not written.
+651,651.mp3,00:54:02.022,00:54:07.924,5.90,100,,N H four C L is Ammonium chloride. Rule: No bracket for one.,NH4Cl is ammonium chloride. Rule no bracket for 1.
+652,652.mp3,00:54:08.416,00:54:13.483,5.07,100,,M G C L two is Magnesium chloride. Rule: Direct.,MGCl2 is magnesium chloride. Rule direct.
+653,653.mp3,00:54:14.022,00:54:22.597,8.58,98,,"C A, open bracket, O H, close bracket, two is Calcium hydroxide. Rule: Add brackets.",CA open bracket OOH closed bracket 2 is calcium hydroxide. Rule add brackets.
+654,654.mp3,00:54:23.136,00:54:32.268,9.13,100,,"Z N, open bracket, N O three, close bracket, two is Zinc nitrate. Rule: Add brackets.",Zn open bracket NO3 close bracket 2 is zinc nitrate rule add brackets
+655,655.mp3,00:54:32.812,00:54:39.237,6.43,99,,A L C L three is Aluminium chloride. Rule: Direct.,AlCl3 is aluminum chloride rule direct
+656,656.mp3,00:54:39.774,00:54:48.086,8.31,99,,"A L, open bracket, O H, close bracket, three is Aluminium hydroxide. Rule: Add brackets.",Al open bracket OH close bracket 3 is aluminum hydroxide. Rule add brackets.
+657,657.mp3,00:54:48.657,00:54:53.556,4.90,100,,N A two O is Sodium oxide. Rule: Direct.,Na2O is sodium oxide. Rule direct.
+658,658.mp3,00:54:54.097,00:55:00.232,6.13,97,,K two S O four is Potassium sulphate. Rule: No bracket for one.,K2SO4 is potassium sulfate. Rule no bracket for 1.
+659,659.mp3,00:55:00.744,00:55:09.651,8.91,98,,"Open bracket, N H four, close bracket, two, S O four is Ammonium sulphate. Rule: Bracket on cation.","Open bracket NH4, close bracket 2. SO4 is ammonium sulfate. Rule bracket on cation."
+660,660.mp3,00:55:10.182,00:55:15.917,5.74,100,,N A two C O three is Sodium carbonate. Rule: Direct.,Na2CO3 is sodium carbonate. Rule direct.
+661,661.mp3,00:55:16.414,00:55:21.974,5.56,100,,C A O is Calcium oxide. Rule: Cut down two to two.,CaO is calcium oxide. Rule cut down 2 to 2.
+662,662.mp3,00:55:22.501,00:55:27.836,5.33,97,,M G S O four is Magnesium sulphate. Rule: Cut down two to two.,"MGSO4 is magnesium sulfate. Rule, cut down 2 to 2."
+663,663.mp3,00:55:28.330,00:55:33.870,5.54,100,,Z N C O three is Zinc carbonate. Rule: Cut down two to two.,ZnCO3 is zinc carbonate. Rule cut down 2 to 2.
+664,664.mp3,00:55:34.345,00:55:40.568,6.22,99,,A L two O three is Aluminium oxide. Rule: Direct.,Al2O3 is aluminum oxide. Rule direct.
+665,665.mp3,00:55:41.050,00:55:50.258,9.21,99,,"A L two, open bracket, S O four, close bracket, three is Aluminium sulphate. Rule: Add brackets.",AL2 open bracket SO4 closed bracket 3 is aluminum sulphate rule add brackets
+666,666.mp3,00:55:50.732,00:55:59.309,8.58,99,,"C A three, open bracket, P O four, close bracket, two is Calcium phosphate. Rule: Add brackets.",Ca3 open bracket PO4 closed bracket 2 is calcium phosphate. Rule add brackets.
+667,667.mp3,00:55:59.856,00:56:06.173,6.32,100,,N A three P O four is Sodium phosphate. Rule: No bracket for one.,Na3PO4 is Sodium Phosphate. Rule No Bracket for 1.
+668,668.mp3,00:56:06.653,00:56:13.269,6.62,100,,A L P O four is Aluminium phosphate. Rule: Cut down three to three.,AlPO4 is Aluminium Phosphate. Rule Cut down 3 to 3.
+669,669.mp3,00:56:13.775,00:56:26.442,12.67,100,,"Hydrogen. Symbol H. Atomic number one. Atomic mass one U. Non-metal, Gas. The lightest element. Stars like our Sun are mostly hydrogen!","Hydrogen, Symbol H, Atomic number 1, Atomic mass 1, U, Non -metal, Gas, The lightest element, Stars like our Sun are mostly hydrogen."
+670,670.mp3,00:56:26.914,00:56:39.463,12.55,100,,"Helium. Symbol capital H, small E. Atomic number two. Atomic mass four U. Noble gas, Gas. Lighter than air, so helium balloons float up.","Helium, symbol capital H, small e, atomic number 2, atomic mass 4u, noble gas, gas, lighter than air, so helium balloons float up."
+671,671.mp3,00:56:39.935,00:56:53.237,13.30,100,,"Lithium. Symbol capital L, small I. Atomic number three. Atomic mass seven U. Alkali metal, Solid. The lightest metal. It powers the battery in your phone.","Lithium, symbol capital L, small i, atomic number 3, atomic mass 7, U, alkali metal, solid. The lightest metal, it powers the battery in your phone."
+672,672.mp3,00:56:53.696,00:57:06.711,13.01,100,,"Beryllium. Symbol capital B, small E. Atomic number four. Atomic mass nine U. Alkaline earth metal, Solid. A light, strong metal used in space telescopes.","Beryllium. Symbol capital B, small e, atomic number 4, atomic mass 9u, alkaline earth metal solid, a light strong metal used in space telescopes."
+673,673.mp3,00:57:07.211,00:57:18.083,10.87,100,,"Boron. Symbol B. Atomic number five. Atomic mass eleven U. Metalloid, Solid. Boron is used to make heat-proof glass for labs.","Boron. Symbol B, atomic number 5, atomic mass 11U, metalloid, solid. Boron is used to make heat proof glass for labs."
+674,674.mp3,00:57:18.588,00:57:31.502,12.91,100,,"Carbon. Symbol C. Atomic number six. Atomic mass twelve U. Non-metal, solid. Pencil lead, which is graphite, and diamond are both pure carbon!",Carbon. Symbols C. Atomic number 6. Atomic mass 12U. Non -metal. Solid. Pencil lead which is graphite and diamond are both pure carbon.
+675,675.mp3,00:57:32.010,00:57:44.115,12.10,100,,"Nitrogen. Symbol N. Atomic number seven. Atomic mass fourteen U. Non-metal, Gas. About seventy-eight percent of the air we breathe is nitrogen.","Nitrogen, symbol N, atomic number 7, atomic mass 14U, non -metal, gas. About 78 % of the air we breathe is nitrogen."
+676,676.mp3,00:57:44.657,00:57:55.436,10.78,100,,"Oxygen. Symbol O. Atomic number eight. Atomic mass sixteen U. Non-metal, Gas. We need oxygen to breathe. Fire needs it to burn.","Oxygen, symbol O, atomic number 8, atomic mass 16U, non -metal, gas. We need oxygen to breathe. Fire needs it to burn."
+677,677.mp3,00:57:55.948,00:58:06.682,10.73,98,,"Fluorine. Symbol F. Atomic number nine. Atomic mass nineteen U. Halogen, Gas. Fluoride in toothpaste keeps your teeth strong.","Floring, Symbol F, Atomic Number 9, Atomic Mass 19, U, Halogen, Gas, Fluoride in Toothpaste keeps your teeth strong."
+678,678.mp3,00:58:07.129,00:58:20.173,13.04,97,,"Neon. Symbol capital N, small E. Atomic number ten. Atomic mass twenty U. Noble gas, Gas. Neon gives the bright red-orange glow of neon signs.","Neon, Symbol N, Small E, Atomic Number 10, Atomic Mass 20, U, Noble Gas, Gas, Neon gives the bright red orange glow of neon signs."
+679,679.mp3,00:58:20.661,00:58:34.533,13.87,99,,"Sodium. Symbol capital N, small A. Atomic number eleven. Atomic mass twenty-three U. Alkali metal, Solid. So soft you can cut it with a knife. Kept under oil!","Sodium, symbol capital N, small a, atomic number 11, atomic mass 23U, alkyl -I metal, solid. So soft you can cut it with a knife. Kept under oil."
+680,680.mp3,00:58:35.057,00:58:49.603,14.55,100,,"Magnesium. Symbol capital M, small G. Atomic number twelve. Atomic mass twenty-four U. Alkaline earth metal, Solid. Burns with a dazzling white flame, used in fireworks.","Magnesium, Symbol capital M, small g. Atomic number 12, Atomic mass 24U, Alkaline earth metal, solid, burns with a dazzling white flame used in fireworks."
+681,681.mp3,00:58:50.094,00:59:04.079,13.99,100,,"Aluminium. Symbol capital A, small L. Atomic number thirteen. Atomic mass twenty-seven U. Metal, Solid. Light and shiny: used for foil, cans and aeroplanes.","Aluminium, symbol capital A small L. Atomic number 13. Atomic mass 27 U. Metal, solid, light and shiny, used for foil, cans and aeroplanes."
+682,682.mp3,00:59:04.582,00:59:17.155,12.57,100,,"Silicon. Symbol capital S, small I. Atomic number fourteen. Atomic mass twenty-eight U. Metalloid, Solid. Computer chips are made from silicon.",Silicon. Symbol capital S. Small i. Atomic number 14. Atomic mass 28 U. Metalloid. Solid. Computer chips are made from silicon.
+683,683.mp3,00:59:17.724,00:59:28.818,11.09,99,,"Phosphorus. Symbol P. Atomic number fifteen. Atomic mass thirty-one U. Non-metal, Solid. Red phosphorus is on the side of every matchbox.",Phosphorus. Symbol P. Atomic number 15. Atomic mass 31. one u non -metal solid red phosphorus is on the side of every match box.
+684,684.mp3,00:59:29.292,00:59:40.523,11.23,99,,"Sulphur. Symbol S. Atomic number sixteen. Atomic mass thirty-two U. Non-metal, Solid. A bright yellow solid found near volcanoes.","Sulfur, Symbol S, Atomic number 16, Atomic mass 32U, Non -metal, Solid, A bright yellow solid found near volcanoes."
+685,685.mp3,00:59:41.063,00:59:54.806,13.74,98,,"Chlorine. Symbol capital C, small L. Atomic number seventeen. Atomic mass thirty-five point five U. Halogen, Gas. A yellow-green gas used to make drinking water safe.",chlorine symbol capital C small l atomic number 17 atomic mass 35 .5 u halogen gas yellow green gas used to make drinking water safe
+686,686.mp3,00:59:55.296,01:00:08.724,13.43,100,,"Argon. Symbol capital A, small R. Atomic number eighteen. Atomic mass forty U. Noble gas, Gas. Argon fills light bulbs so the filament does not burn.","Argon, symbol capital A, small r, atomic number 18, atomic mass 40u, noble gas, gas, Argon fills light bulbs so the filament does not burn."
+687,687.mp3,01:00:09.222,01:00:20.828,11.61,99,,"Potassium. Symbol K. Atomic number nineteen. Atomic mass thirty-nine U. Alkali metal, Solid. Bananas are rich in potassium, good for your muscles.",Potassium Symbol K Atomic number 19 Atomic mass 39 U Alkaline metal solid Bananas are rich in potassium Good for your muscles
+688,688.mp3,01:00:21.319,01:00:34.615,13.30,100,,"Calcium. Symbol capital C, small A. Atomic number twenty. Atomic mass forty U. Alkaline earth metal, Solid. Your bones and teeth are full of calcium.","Calcium, symbol capital C, small a, atomic number 20, atomic mass 40 U, alkaline earth metal, solid. Your bones and teeth are full of calcium."
+689,689.mp3,01:00:35.141,01:00:48.515,13.37,100,,"Scandium. Symbol capital S, small C. Atomic number twenty-one. Atomic mass forty-five U. Transition metal, Solid. Mixed with aluminium to make strong bicycle frames.","Scandium, Symbol capital S, small c, Atomic number 21, Atomic mass 45 U, Transition metal, solid, mixed with Aluminium to make strong bicycle frames."
+690,690.mp3,01:00:49.065,01:01:03.431,14.37,98,,"Titanium. Symbol capital T, small I. Atomic number twenty-two. Atomic mass forty-eight U. Transition metal, Solid. Strong and light, used in jets and bone implants.",Titanium Symbol Capital T Small i Atomic number 22 Atomic mass 48 U Transition Metal Solid Strong and light Use Dignits and Bone Implants
+691,691.mp3,01:01:03.940,01:01:15.970,12.03,100,,"Vanadium. Symbol V. Atomic number twenty-three. Atomic mass fifty-one U. Transition metal, Solid. Added to steel to make super-strong tools.",Vanadium Symbol V Atomic number 23 Atomic mass 51U Transition metal Solid added to steel to make super strong tools
+692,692.mp3,01:01:16.504,01:01:29.439,12.93,100,,"Chromium. Symbol capital C, small R. Atomic number twenty-four. Atomic mass fifty-two U. Transition metal, Solid. Gives the mirror-like shine to chrome-plated parts.",Chromium Symbol Capital C small r Atomic number 24 Atomic mass 52 U Transition metal solid gives the mirror like shine to chrome plated parts.
+693,693.mp3,01:01:29.932,01:01:43.525,13.59,100,,"Manganese. Symbol capital M, small N. Atomic number twenty-five. Atomic mass fifty-five U. Transition metal, Solid. Used to make steel tough, like in railway tracks.",Manganese symbol capital M small n atomic number 25 atomic mass 55 u transition metal solid used to make steel tough like in railway tracks
+694,694.mp3,01:01:44.014,01:01:58.090,14.08,100,,"Iron. Symbol capital F, small E. Atomic number twenty-six. Atomic mass fifty-six U. Transition metal, Solid. Iron in your blood carries oxygen around your body.",Iron. Symbol capital F. Small E. Atomic number 26. Atomic mass 56. U. Transition metal. Solid. Iron in your blood carries oxygen around your body.
+695,695.mp3,01:01:58.589,01:02:11.900,13.31,100,,"Cobalt. Symbol capital C, small O. Atomic number twenty-seven. Atomic mass fifty-nine U. Transition metal, Solid. Gives glass and pottery a deep blue colour.","Cobalt, symbol capital C, small O, atomic number 27, atomic mass 59, U, transition metal, solid, gives glass and pottery a deep blue color."
+696,696.mp3,01:02:12.414,01:02:25.224,12.81,100,,"Nickel. Symbol capital N, small I. Atomic number twenty-eight. Atomic mass fifty-nine U. Transition metal, Solid. Used in coins and in stainless steel.","Nickel, symbol capital N, small i, atomic number 28, atomic mass 59, u, transition metal, solid, used in coins and in stainless steel."
+697,697.mp3,01:02:25.707,01:02:40.362,14.66,98,,"Copper. Symbol capital C, small U. Atomic number twenty-nine. Atomic mass sixty-three point five U. Transition metal, Solid. Carries electricity in almost every wire at home.","Copper. Symbol capital C, small u. Atomic number 29. Atomic mass, 63 .5 u. Transition metal, solid, carries electricity in almost every wire at home."
+698,698.mp3,01:02:40.816,01:02:53.834,13.02,100,,"Zinc. Symbol capital Z, small N. Atomic number thirty. Atomic mass sixty-five U. Transition metal, Solid. A zinc coating stops iron from rusting.","Zinc. Symbol capital Z, small n. Atomic number 30. Atomic mass 65. U. Transition metal. Solid. A zinc coating stops iron from rusting."
+699,699.mp3,01:02:54.332,01:03:01.520,7.19,100,,"A hydrogen atom has one proton, no neutrons and one electron. Its only shell holds one.","A hydrogen atom has one proton, no neutrons and one electron. Its only shell holds one."
+700,700.mp3,01:03:02.015,01:03:10.056,8.04,100,,"A helium atom has two protons, two neutrons and two electrons. Its only shell holds two.","A helium atom has 2 protons, 2 neutrons and 2 electrons. Its only shell holds 2."
+701,701.mp3,01:03:10.583,01:03:19.504,8.92,100,,"A lithium atom has three protons, four neutrons and three electrons. Its shells hold two and one.","A lithium atom has 3 protons, 4 neutrons and 3 electrons. Its shells hold 2 and 1."
+702,702.mp3,01:03:20.012,01:03:28.790,8.78,100,,"A beryllium atom has four protons, five neutrons and four electrons. Its shells hold two and two.","A beryllium atom has 4 protons, 5 neutrons and 4 electrons. Its shells hold 2 and 2."
+703,703.mp3,01:03:29.294,01:03:37.452,8.16,100,,"A boron atom has five protons, six neutrons and five electrons. Its shells hold two and three.","A boron atom has 5 protons, 6 neutrons and 5 electrons. Its shells hold 2 and 3."
+704,704.mp3,01:03:37.949,01:03:46.133,8.18,100,,"A carbon atom has six protons, six neutrons and six electrons. Its shells hold two and four.","A carbon atom has 6 protons, 6 neutrons and 6 electrons. Its shells hold 2 and 4."
+705,705.mp3,01:03:46.648,01:03:55.456,8.81,100,,"A nitrogen atom has seven protons, seven neutrons and seven electrons. Its shells hold two and five.","A nitrogen atom has 7 protons, 7 neutrons and 7 electrons. Its shells hold 2 and 5."
+706,706.mp3,01:03:55.938,01:04:04.732,8.79,100,,"An oxygen atom has eight protons, eight neutrons and eight electrons. Its shells hold two and six.","An oxygen atom has 8 protons, 8 neutrons and 8 electrons. Its shells hold 2 and 6."
+707,707.mp3,01:04:05.212,01:04:13.246,8.03,100,,"A fluorine atom has nine protons, ten neutrons and nine electrons. Its shells hold two and seven.","A fluorine atom has 9 protons, 10 neutrons and 9 electrons. Its shells hold 2 and 7."
+708,708.mp3,01:04:13.775,01:04:22.774,9.00,100,,"A neon atom has ten protons, ten neutrons and ten electrons. Its shells hold two and eight.","A neon atom has 10 protons, 10 neutrons and 10 electrons. Its shells hold 2 and 8."
+709,709.mp3,01:04:23.291,01:04:32.460,9.17,100,,"A sodium atom has eleven protons, twelve neutrons and eleven electrons. Its shells hold two, eight and one.","A sodium atom has 11 protons, 12 neutrons and 11 electrons. Its shells hold 2, 8 and 1."
+710,710.mp3,01:04:32.985,01:04:42.872,9.89,99,,"A magnesium atom has twelve protons, twelve neutrons and twelve electrons. Its shells hold two, eight and two.","E magnesium atom has 12 protons, 12 neutrons and 12 electrons. Its shells hold 2, 8 and 2."
+711,711.mp3,01:04:43.376,01:04:53.398,10.02,99,,"An aluminium atom has thirteen protons, fourteen neutrons and thirteen electrons. Its shells hold two, eight and three.","An aluminum atom has 13 protons, 14 neutrons and 13 electrons. Its shells hold 2, 8 and 3."
+712,712.mp3,01:04:53.934,01:05:03.242,9.31,100,,"A silicon atom has fourteen protons, fourteen neutrons and fourteen electrons. Its shells hold two, eight and four.","A silicon atom has 14 protons, 14 neutrons and 14 electrons. Its shells hold 2, 8 and 4."
+713,713.mp3,01:05:03.781,01:05:13.597,9.82,100,,"A phosphorus atom has fifteen protons, sixteen neutrons and fifteen electrons. Its shells hold two, eight and five.","A phosphorus atom has 15 protons, 16 neutrons and 15 electrons. Its shells hold 2, 8 and 5."
+714,714.mp3,01:05:14.097,01:05:23.884,9.79,100,,"A sulphur atom has sixteen protons, sixteen neutrons and sixteen electrons. Its shells hold two, eight and six.","A sulphur atom has 16 protons, 16 neutrons and 16 electrons. Its shells hold 2, 8 and 6."
+715,715.mp3,01:05:24.427,01:05:34.743,10.32,100,,"A chlorine atom has seventeen protons, nineteen neutrons and seventeen electrons. Its shells hold two, eight and seven.","A chlorine atom has 17 protons, 19 neutrons and 17 electrons. Its shells hold 2, 8 and 7."
+716,716.mp3,01:05:35.212,01:05:45.957,10.74,100,,"An argon atom has eighteen protons, twenty-two neutrons and eighteen electrons. Its shells hold two, eight and eight.","An argon atom has 18 protons, 22 neutrons and 18 electrons. Its shells hold 2, 8 and 8."
+717,717.mp3,01:05:46.500,01:05:56.961,10.46,100,,"A potassium atom has nineteen protons, twenty neutrons and nineteen electrons. Its shells hold two, eight, eight and one.","A potassium atom has 19 protons, 20 neutrons and 19 electrons. Its shells hold 2, 8, 8 and 1."
+718,718.mp3,01:05:57.461,01:06:07.215,9.75,100,,"A calcium atom has twenty protons, twenty neutrons and twenty electrons. Its shells hold two, eight, eight and two.","A calcium atom has 20 protons, 20 neutrons and 20 electrons. Its shells hold 2, 8, 8 and 2."
+719,719.mp3,01:06:07.698,01:06:19.428,11.73,100,,"A scandium atom has twenty-one protons, twenty-four neutrons and twenty-one electrons. Its shells hold two, eight, nine and two.","A scandium atom has 21 protons, 24 neutrons and 21 electrons. Its shells hold 2, 8, 9 and 2."
+720,720.mp3,01:06:19.948,01:06:31.237,11.29,97,,"A titanium atom has twenty-two protons, twenty-six neutrons and twenty-two electrons. Its shells hold two, eight, ten and two.","8 titanium atom has 22 protons, 26 neutrons and 22 electrons. Its shells hold 2, 8, 10 and 2."
+721,721.mp3,01:06:31.783,01:06:42.832,11.05,100,,"A vanadium atom has twenty-three protons, twenty-eight neutrons and twenty-three electrons. Its shells hold two, eight, eleven and two.","A vanadium atom has 23 protons, 28 neutrons and 23 electrons. Its shells hold 2, 8, 11 and 2."
+722,722.mp3,01:06:43.379,01:06:53.677,10.30,100,,"A chromium atom has twenty-four protons, twenty-eight neutrons and twenty-four electrons. Its shells hold two, eight, thirteen and one.","A chromium atom has 24 protons, 28 neutrons and 24 electrons. Its shells hold 2, 8, 13 and 1."
+723,723.mp3,01:06:54.181,01:07:04.757,10.58,100,,"A manganese atom has twenty-five protons, thirty neutrons and twenty-five electrons. Its shells hold two, eight, thirteen and two.","A manganese atom has 25 protons, 30 neutrons and 25 electrons. Its shells hold 2, 8, 13 and 2."
+724,724.mp3,01:07:05.297,01:07:16.291,10.99,100,,"An iron atom has twenty-six protons, thirty neutrons and twenty-six electrons. Its shells hold two, eight, fourteen and two.","An iron atom has 26 protons, 30 neutrons and 26 electrons. Its shells hold 2, 8, 14 and 2."
+725,725.mp3,01:07:16.821,01:07:28.580,11.76,100,,"A cobalt atom has twenty-seven protons, thirty-two neutrons and twenty-seven electrons. Its shells hold two, eight, fifteen and two.","A cobalt atom has 27 protons, 32 neutrons and 27 electrons. Its shells hold 2, 8, 15 and 2."
+726,726.mp3,01:07:29.061,01:07:40.237,11.18,98,,"A nickel atom has twenty-eight protons, thirty-one neutrons and twenty-eight electrons. Its shells hold two, eight, sixteen and two.","Enical atom has 28 protons, 31 neutrons and 28 electrons. Its shells hold 2, 8, 16 and 2."
+727,727.mp3,01:07:40.731,01:07:51.251,10.52,100,,"A copper atom has twenty-nine protons, thirty-five neutrons and twenty-nine electrons. Its shells hold two, eight, eighteen and one.","A copper atom has 29 protons, 35 neutrons and 29 electrons. Its shells hold 2, 8, 18 and 1."
+728,728.mp3,01:07:51.774,01:08:02.302,10.53,100,,"A zinc atom has thirty protons, thirty-five neutrons and thirty electrons. Its shells hold two, eight, eighteen and two.","A zinc atom has 30 protons, 35 neutrons and 30 electrons. Its shells hold 2, 8, 18 and 2."
+729,729.mp3,01:08:02.845,01:08:05.975,3.13,100,,Fantastic! You earned three stars!,Fantastic! You earned 3 stars.
+730,730.mp3,01:08:06.489,01:08:08.399,1.91,100,,Great work! Two stars!,Great work! 2 stars.
+731,731.mp3,01:08:08.894,01:08:12.518,3.62,100,,Good try! One star. Play again to get more!,Good try! 1 star. Play again to get more.
+732,732.mp3,01:08:13.069,01:08:15.716,2.65,100,,"Keep practising, you will get better!",Keep practicing. You will get better.
+733,733.mp3,01:08:16.270,01:08:17.403,1.13,100,,"Total questions,",Total questions?
+734,734.mp3,01:08:17.940,01:08:19.215,1.28,88,,"Right the first time,",Write the first time.
+735,735.mp3,01:08:19.701,01:08:20.760,1.06,100,,"Correct answers,",Correct answers?
+736,736.mp3,01:08:21.309,01:08:22.933,1.62,100,,Superstar scientist!,Superstar scientist.
+737,737.mp3,01:08:23.453,01:08:24.270,0.82,100,,Great work!,Great work.
+738,738.mp3,01:08:24.812,01:08:27.195,2.38,100,,Good try. A little more practice!,Good try. A little more practice.
+739,739.mp3,01:08:27.693,01:08:30.016,2.32,100,,"Keep practising, you will get there!",Keep practicing. You will get there.
+740,740.mp3,01:08:30.506,01:08:36.215,5.71,94,,Tap Listen to all explanations to hear why each answer is right or wrong.,"Tap listen to all explanations to hear why each answer is right, leh, da, wrong."
+741,741.mp3,01:08:36.734,01:08:37.562,0.83,94,,"You chose,",You choose
+742,742.mp3,01:08:38.107,01:08:39.680,1.57,100,,"The right answer is,",the right answer is

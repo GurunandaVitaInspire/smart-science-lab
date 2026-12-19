@@ -1,14 +1,14 @@
 // Game 2: drag each Latin name to its element (2 boards of 5).
 // A wrong drop flies back and the right box glows; that pair then gives no points.
 import { icon } from '../icons.js';
-import { audio } from '../audio.js';
+import { audio, line } from '../audio.js';
 import { h, shuffle, autoNext } from '../ui.js';
 import { banner, rain, burst, centerOf } from '../fx.js';
 import { Stage } from '../three/engine.js';
 import { sampleModel } from '../three/models.js';
 import { lookFor } from '../data/elements.js';
 import { t } from '../i18n.js';
-import { narrate, hush, sayOption, readAloud } from '../narrate.js';
+import { narrate, narrateAll, hush, sayOption, readAloud } from '../narrate.js';
 
 export function mountLatin(body, { boards, session, onDone }) {
   const root = h(`<div class="latin">
@@ -81,11 +81,10 @@ export function mountLatin(body, { boards, session, onDone }) {
       if (sel === chip) sel = null;
       placed++;
       audio.pop();
-      const fact = t('{el} is {latin} in Latin, so its symbol is {sym}.', { el: t(p.el), latin: p.latin, sym: p.sym });
-      if (missed.has(i)) { session.learned(box, { quiet: true }); say('learn', `${icon('sparkles')} ${t('Yes.')} <b>${t(p.el)}</b> → <b>${p.latin} (${p.sym})</b>. ${t('No points for this one, but now you know it.')}`); }
-      else { const pts = session.correct(box, { small: true, quiet: true }); say('good', `${icon('check')} <b>${t(p.el)}</b> → <b>${p.latin} (${p.sym})</b> <span class="pts">+${pts}</span>`); }
-      narrate(t('{el} is {latin} in Latin, so its symbol is {sym}.', { el: t(p.el), latin: p.latin, sym: sayOption(p.sym) }), { clips: [`latin:${p.latin}`] });
-      void fact;
+      let lead;
+      if (missed.has(i)) { lead = session.learned(box); say('learn', `${icon('sparkles')} ${t('Yes.')} <b>${t(p.el)}</b> → <b>${p.latin} (${p.sym})</b>. ${t('No points for this one, but now you know it.')}`); }
+      else { const r = session.correct(box, { small: true }); lead = r.lead; say('good', `${icon('check')} <b>${t(p.el)}</b> → <b>${p.latin} (${p.sym})</b> <span class="pts">+${r.pts}</span>`); }
+      narrateAll([lead, { text: t('{el} is {latin} in Latin, so its symbol is {sym}.', { el: t(p.el), latin: p.latin, sym: sayOption(p.sym) }), clips: [`latin:${p.latin}`] }]);
       session.step();
       holdUntil = performance.now() + 2500;
       show(p, true);
@@ -95,11 +94,12 @@ export function mountLatin(body, { boards, session, onDone }) {
       box.classList.add('bad'); setTimeout(() => box.classList.remove('bad'), 450);
       const right = root.querySelector(`.drop[data-i="${i}"]`);
       right.classList.add('reveal');
-      if (!missed.has(i)) { missed.add(i); session.wrong(box, { quiet: true }); }
+      if (!missed.has(i)) { missed.add(i); session.wrong(box); }
       else audio.wrong();
       holdUntil = performance.now() + 2500;
-      say('bad', `${icon('x')} ${t('Not that one. {latin} belongs to {el}. See the glowing box? Drag it there.', { latin: `<b>${p.latin} (${p.sym})</b>`, el: `<b>${t(p.el)}</b>` })}`);
-      narrate(t('Not that one. {latin} belongs to {el}. See the glowing box? Drag it there.', { latin: p.latin, el: t(p.el) }), { clips: [`latinno:${p.latin}`] });
+      const w = line('wrong');
+      say('bad', `${icon('x')} ${w.text} ${t('{latin} belongs to {el}. See the glowing box? Drag it there.', { latin: `<b>${p.latin} (${p.sym})</b>`, el: `<b>${t(p.el)}</b>` })}`);
+      narrateAll([w, { text: t('{latin} belongs to {el}. See the glowing box? Drag it there.', { latin: p.latin, el: t(p.el) }), clips: [`latinno:${p.latin}`] }]);
       show(p, false);
     }
   }

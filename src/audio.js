@@ -278,11 +278,19 @@ speech.onSpeakChange(on => audio.duck(on));
 if (window.speechSynthesis) speechSynthesis.onvoiceschanged = () => {};
 
 const pick = a => a[(Math.random() * a.length) | 0];
-export const CHEERS = ['Awesome!', 'Brilliant!', 'Super!', 'Excellent!', 'You got it!', 'Fantastic!', 'Great job!', 'Wow, correct!', 'Perfect!', 'Superb!'];
-export const STREAK_CHEERS = ['You are on fire!', 'Unstoppable!', 'Chemistry champion!', 'Amazing streak!', 'Super scientist!'];
-export const WRONG_LINES = ['Oops! Look, this is the correct answer. Tap it!', 'Not quite! See the glowing answer? Tap it!', 'Almost! Here is the right one. Tap it to learn it.'];
-export const LEARN_LINES = ['Now you know it!', 'That\'s it! Remember it.', 'Good! Now you have learnt it.'];
-export const cheer = () => pick(CHEERS);
-export const streakCheer = () => pick(STREAK_CHEERS);
-export const wrongLine = () => pick(WRONG_LINES);
-export const learnLine = () => pick(LEARN_LINES);
+// Spoken variety, so the same reaction is not heard every time. Each line is recorded as `${pool}:${line}`.
+export const POOLS = {
+  cheer: ['Awesome!', 'Brilliant!', 'Super!', 'Excellent!', 'You got it!', 'Fantastic!', 'Great job!', 'Wow, correct!', 'Perfect!', 'Superb!'],
+  streak: ['You are on fire!', 'Unstoppable!', 'Chemistry champion!', 'Amazing streak!', 'Super scientist!'],
+  wrong: ['Not quite.', 'Oops, not this one.', 'Close, but that is not it.'],
+  known: ['Now you know it.', 'That\'s it! Remember it.', 'Good, now you have learnt it.'],
+  right: ['That is correct.', 'You got this one right.', 'Spot on, that is right.'],
+  calm: ['Take your time and read every choice before you tap.', 'Slow down a little and think about what the question asks.'],
+};
+/** A random line from a pool, ready to narrate: { text, clips }. */
+export const line = pool => { const s = pick(POOLS[pool]); return { text: t(s), clips: [`${pool}:${s}`] }; };
+/** "Where are we" before question i of n (first, halfway, last), or null. */
+export function progressLine(i, n) {
+  const s = i === 0 ? 'Let us begin.' : i === n - 1 ? 'Last one. Make it count!' : i === n >> 1 ? 'Halfway there, keep going!' : null;
+  return s && { text: t(s), clips: [`prog:${s}`] };
+}

@@ -7,10 +7,9 @@ import { audio } from '../audio.js';
 import { icon } from '../icons.js';
 import { t } from '../i18n.js';
 import { readAloud } from '../narrate.js';
+import { TOUR_KEY as KEY } from './steps.js';
 
-const KEY = 'ssl.tour.v1';
 if (import.meta.env.DEV) window.__gsap = gsap; // dev only: lets tests control the animation clock
-export function tourDone() { try { return localStorage.getItem(KEY) === 'done'; } catch { return false; } }
 function markDone() { try { localStorage.setItem(KEY, 'done'); } catch { /* private mode */ } }
 
 let active = null;

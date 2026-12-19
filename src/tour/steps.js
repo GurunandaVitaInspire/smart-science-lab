@@ -1,3 +1,7 @@
+export const TOUR_KEY = 'ssl.tour.v1';
+/** Has this browser finished or skipped the tour? (Here, so checking it doesn't load the tour and gsap.) */
+export function tourDone() { try { return localStorage.getItem(TOUR_KEY) === 'done'; } catch { return false; } }
+
 // What Ravi says on the home page, in order. `target` is a CSS selector to spotlight.
 export const HOME_TOUR = [
   { title: "Hi, I'm Ravi!", text: "I'm your lab buddy. Today we will learn Atoms and Molecules by playing games. Let me show you around!" },

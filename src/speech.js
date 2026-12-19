@@ -1,10 +1,11 @@
 // Speech for every line in the app, in English or Telugu.
-// Telugu plays recorded clips (public/voice/te, see voice-script/), English is spoken live.
+// Both play recorded clips (public/voice/en and public/voice/te); a line with no recording is spoken live.
 // Engines: the device's own voice, ElevenLabs (eleven_v3/v4 speak Telugu) or Bhashini.
 // Cloud clips are cached in the browser (Cache Storage), so a line costs credits only once.
 import { settings, hasEleven, hasBhashini, keyHeaders } from './settings.js';
-import { getLang } from './i18n.js';
-import TE_CLIPS from './i18n/te-voice.json'; // what is said → numbers of the recorded clips
+import { getLang, teClips } from './i18n.js';
+import EN_CLIPS from './i18n/en-voice.json'; // what is said → numbers of the recorded clips
+const clipMap = lang => (lang === 'en' ? EN_CLIPS : lang === 'te' ? teClips() : null);
 
 let enabled = true;
 export const setVoiceEnabled = on => { enabled = on; if (!on) stop(); };
@@ -86,22 +87,28 @@ export function speakable(text, lang = getLang()) {
 
 /* ---------- cloud audio with caching ---------- */
 const hash = s => { let h = 0x811c9dc5; for (let i = 0; i < s.length; i++) { h ^= s.charCodeAt(i); h = Math.imul(h, 16777619); } return (h >>> 0).toString(16); };
+// key → promise of its audio: shared while it loads, so a clip is fetched once. Once Cache Storage holds it,
+// it is dropped from memory; it is kept only if Cache Storage can't be used (so a paid line is fetched once).
 const memo = new Map();
-async function cached(key, make) {
+let store = null;
+function cached(key, make) {
   if (memo.has(key)) return memo.get(key);
   const url = `https://voice.cache/${key}`;
-  try {
-    const c = await caches.open('ssl-voice-v1');
-    const hit = await c.match(url);
-    if (hit) { const b = await hit.blob(); memo.set(key, b); return b; }
+  let keep = false;
+  const p = (async () => {
+    let c = null;
+    try {
+      c = await (store ??= caches.open('ssl-voice-v1'));
+      const hit = await c.match(url);
+      if (hit) return await hit.blob();
+    } catch { keep = true; c = null; }
     const b = await make();
-    await c.put(url, new Response(b, { headers: { 'Content-Type': b.type } }));
-    memo.set(key, b);
+    if (c) await c.put(url, new Response(b, { headers: { 'Content-Type': b.type } })).catch(() => { keep = true; });
     return b;
-  } catch (e) {
-    if (e?.message?.startsWith('API')) throw e;
-    const b = await make(); memo.set(key, b); return b;
-  }
+  })();
+  memo.set(key, p);
+  p.then(() => { if (!keep) memo.delete(key); }, () => memo.delete(key));
+  return p;
 }
 
 async function cloudClip(engine, text, lang) {
@@ -127,12 +134,21 @@ async function cloudClip(engine, text, lang) {
   });
 }
 
-/* ---------- recorded Telugu ---------- */
-/** The recorded clips for a line, or null when it has to be spoken live. */
-const recorded = (clips, lang) => (clips && lang === 'te' && settings.engine === 'auto' ? clips.flatMap(k => TE_CLIPS[k] || []) : null);
-// change "te1" when clips are re-recorded, so browsers fetch the new ones
-const clipBlob = n => cached(`te1/${n}`, async () => {
-  const r = await fetch(`/voice/te/${n}.mp3`);
+/* ---------- recorded voice ---------- */
+/** The recorded clips for a line ({ lang, n }), or null when it has to be spoken live. */
+function recorded(clips, lang) {
+  const map = clipMap(lang);
+  if (!clips || !map || settings.engine !== 'auto') return null;
+  const nums = clips.map(k => map[k]);
+  // English can always be spoken live, so a line missing any recording is said whole by the live voice
+  // (Telugu leaves the missing part out: most devices have no Telugu voice)
+  if (lang === 'en' && (!nums.length || nums.includes(undefined))) return null;
+  return nums.flatMap((x = []) => x.map(n => ({ lang, n })));
+}
+// change "te1" / "en1" when clips are re-recorded, so browsers fetch the new ones
+const VERSION = { te: 'te1', en: 'en1' };
+const clipBlob = ({ lang, n }) => cached(`${VERSION[lang]}/${n}`, async () => {
+  const r = await fetch(`/voice/${lang}/${n}.mp3`);
   if (!r.ok) throw new Error('API Recorded voice not found.');
   return r.blob();
 });
@@ -241,13 +257,16 @@ async function sayKeep({ text, clips }, lang, my) {
 
 /** Fetch clips ahead of time so the next lines start without a pause. */
 function prefetch(lines, lang, my) {
-  const engine = engineFor(lang);
   if (!enabled) return;
+  const engine = engineFor(lang), live = [];
+  // recorded clips are small static files: ask for all of them at once
+  for (const l of lines) { const nums = recorded(l.clips, lang); if (nums) nums.forEach(n => clipBlob(n).catch(() => {})); else live.push(l); }
+  if (engine === 'device') return;
+  // paid voices: one line at a time, and stop when the speech is interrupted
   (async () => {
-    for (const { text, clips } of lines) {
-      const nums = recorded(clips, lang);
-      if (my !== token || (!nums && engine === 'device')) return;
-      try { await (nums ? Promise.all(nums.map(clipBlob)) : cloudClip(engine, speakable(text, lang), lang)); } catch { return; }
+    for (const { text } of live) {
+      if (my !== token) return;
+      try { await cloudClip(engine, speakable(text, lang), lang); } catch { return; }
     }
   })();
 }

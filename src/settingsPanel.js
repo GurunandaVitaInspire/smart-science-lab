@@ -35,7 +35,7 @@ export async function openSettings() {
       <div class="seg" data-k="engine">
         ${[['auto', t('Auto')], ['device', t('Device voice')], ['eleven', 'ElevenLabs'], ['bhashini', 'Bhashini']].map(([k, v]) => `<button data-v="${k}" class="${settings.engine === k ? 'on' : ''}">${v}</button>`).join('')}
       </div>
-      <p class="hint">${t('Auto plays the recorded voice in Telugu. In English it uses ElevenLabs when it is set up, otherwise the device voice.')}</p>
+      <p class="hint">${t('Auto plays the recorded voice, in English and in Telugu. Pick another voice to hear it instead.')}</p>
       <button class="mbtn small" data-a="test">${icon('play')} ${t('Test the voice')}</button>
     </section>
 
@@ -70,7 +70,7 @@ export async function openSettings() {
       const k = segBtn.parentElement.dataset.k, v = segBtn.dataset.v;
       segBtn.parentElement.querySelectorAll('button').forEach(b => b.classList.toggle('on', b === segBtn));
       audio.tap();
-      if (k === 'lang') { setLang(v); close(); setTimeout(openSettings, 300); return; }
+      if (k === 'lang') { setLang(v).then(() => { close(); setTimeout(openSettings, 300); }); return; }
       saveSettings({ [k]: v });
       if (k === 'translate') document.dispatchEvent(new CustomEvent('langchange', { detail: getLang() }));
       return;

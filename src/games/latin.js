@@ -143,7 +143,10 @@ export function mountLatin(body, { boards, session, onDone }) {
       });
       chip.addEventListener('pointercancel', () => { st = null; moved = false; dragging = false; hot(null); back(chip); });
     });
-    root.querySelectorAll('.drop').forEach(d => d.addEventListener('click', () => {
+    root.querySelectorAll('.drop').forEach(d => d.addEventListener('click', e => {
+      // keep the tap from the row's own handler: placing empties the box, so the row can't tell it came from here
+      // (it would read the row aloud and cut off the cheer)
+      e.stopPropagation();
       if (d.disabled) return;
       if (sel) place(sel, d);
       else { say('', t('Pick a Latin name chip first (drag it, or tap it and then tap a box).')); narrate(t('Pick a Latin name chip first (drag it, or tap it and then tap a box).'), { clips: ['latin:pick'] }); }
